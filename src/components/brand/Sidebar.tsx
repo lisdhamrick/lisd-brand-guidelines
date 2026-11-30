@@ -27,7 +27,7 @@ export function Sidebar() {
         <a href="#intro" className="block" data-oid="afd362a13e">
           <Wordmark className="h-11" />
         </a>
-        <p className="type-label mt-ds-sm uppercase text-muted-foreground" data-oid="64b365b507">Brand Guidelines · 2026</p>
+        <p className="type-label mt-ds-sm uppercase text-muted-foreground" data-oid="64b365b507">Brand Guidelines</p>
       </div>
       <nav className="flex-1 overflow-y-auto py-ds-md" aria-label="Guideline sections" data-oid="35d884d6fb">
         <ul className="flex flex-col gap-ds-xs" data-oid="ee3d03625f">
@@ -48,8 +48,8 @@ export function Sidebar() {
       </nav>
       <div className="border-t border-border px-ds-lg py-ds-lg" data-oid="e11521e545">
         <p className="type-caption text-muted-foreground" data-oid="3bb783e0de">Questions about brand use?</p>
-        <a href="https://www.leanderisd.org/schoolcommunityrelations/" target="_blank" rel="noreferrer" className="mt-ds-xs inline-flex items-center gap-ds-xs font-heading text-[0.9375rem] font-bold text-primary hover:underline" data-oid="7ec678700f">
-          Contact Communications
+        <a href="mailto:design@leanderisd.org" target="_blank" rel="noreferrer" className="mt-ds-xs inline-flex items-center gap-ds-xs font-heading text-[0.9375rem] font-bold text-primary hover:underline" data-oid="7ec678700f">
+          Contact Leander ISD Design
           <ArrowUpRight className="h-4 w-4" data-oid="794209becd" />
         </a>
       </div>
