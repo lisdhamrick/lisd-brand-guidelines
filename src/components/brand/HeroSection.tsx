@@ -16,7 +16,7 @@ export function HeroSection() {
         <div className="flex flex-col justify-between gap-ds-2xl px-ds-xl py-ds-2xl xl:col-span-7 xl:px-ds-3xl xl:py-ds-3xl" data-oid="c44ddfddc7">
           <div className="flex items-center gap-ds-md" data-oid="5c44fd47c2">
             <span className="h-1 w-16 bg-secondary" data-oid="8a1ad2691c" />
-            <p className="type-label uppercase text-secondary" data-oid="9f80a3d7c1">Brand Guidelines · Edition 2026</p>
+            <p className="type-label uppercase text-secondary" data-oid="9f80a3d7c1">Brand Guidelines · 2026 Edition</p>
           </div>
           <div data-oid="93acd10fb8">
             <h1 className="type-display text-[clamp(3.6rem,6.25vw,7rem)] leading-[0.8] tracking-[-0.04em] uppercase" data-oid="5e4eb0ddf8">
@@ -35,7 +35,7 @@ export function HeroSection() {
               <ArrowDown className="h-4 w-4" data-oid="9f2dbcdb51" />
             </a>
             <div className="flex flex-wrap gap-x-ds-xl gap-y-ds-sm" aria-label="Quick links" data-oid="7105c015c6">
-              {[["Find a logo", "#logo"], ["Copy colors", "#color"], ["Check your work", "#checklist"]].map(([label, href]) => (
+              {[["Find the right logo", "#logo"], ["Copy brand colors", "#color"]].map(([label, href]) => (
                 <a key={href} href={href} className="inline-flex items-center gap-ds-xs font-heading text-[0.9375rem] font-bold uppercase tracking-[0.04em] text-primary-foreground hover:text-secondary">
                   {label}<ArrowRight className="h-4 w-4" />
                 </a>
