@@ -59,11 +59,11 @@ export function ChecklistSection() {
           <span><span className="type-label uppercase text-secondary">Assets</span><span className="type-body mt-ds-xs block">Download approved logos</span></span>
           <Download className="h-6 w-6" />
         </a>
-        <a href="https://www.leanderisd.org/schoolcommunityrelations/" target="_blank" rel="noreferrer" className="group flex items-center justify-between rounded-lg border border-primary-foreground/20 bg-primary-foreground/5 p-ds-lg hover:bg-primary-foreground/10">
-          <span><span className="type-label uppercase text-secondary">Support</span><span className="type-body mt-ds-xs block">Contact Communications</span></span>
+        <a href="mailto:design@leanderisd.org" target="_blank" rel="noreferrer" className="group flex items-center justify-between rounded-lg border border-primary-foreground/20 bg-primary-foreground/5 p-ds-lg hover:bg-primary-foreground/10">
+          <span><span className="type-label uppercase text-secondary">Support</span><span className="type-body mt-ds-xs block">Contact School & Community Relations</span></span>
           <ArrowUpRight className="h-6 w-6" />
         </a>
-        <a href="https://www.leanderisd.org/schoolcommunityrelations/" target="_blank" rel="noreferrer" className="group flex items-center justify-between rounded-lg border border-primary-foreground/20 bg-primary-foreground/5 p-ds-lg hover:bg-primary-foreground/10">
+        <a href="mailto:design@leanderisd.org" target="_blank" rel="noreferrer" className="group flex items-center justify-between rounded-lg border border-primary-foreground/20 bg-primary-foreground/5 p-ds-lg hover:bg-primary-foreground/10">
           <span><span className="type-label uppercase text-secondary">Review</span><span className="type-body mt-ds-xs block">Request help or report an outdated asset</span></span>
           <ArrowUpRight className="h-6 w-6" />
         </a>
@@ -71,8 +71,8 @@ export function ChecklistSection() {
 
       <footer className="mt-ds-3xl flex flex-wrap items-center justify-between gap-ds-lg border-t border-primary-foreground/20 pt-ds-xl" data-oid="ef74b9ee15">
         <Wordmark variant="white-gold2" className="h-12" />
-        <p className="type-body text-primary-foreground/80" data-oid="ed2cc8985b">Questions or asset requests? Contact the Leander ISD Communications Department.</p>
-        <p className="type-caption text-primary-foreground/60" data-oid="7e5ae594b3">Updated November 2026 · © Leander Independent School District</p>
+        <p className="type-body text-primary-foreground/80" data-oid="ed2cc8985b">Questions or asset requests? Contact <a href="mailto:design@leanderisd.org">Leander ISD School & Community Relations</a>.</p>
+        <p className="type-caption text-primary-foreground/60" data-oid="7e5ae594b3">Updated December 2026 · © Leander Independent School District</p>
       </footer>
     </section>
   )
