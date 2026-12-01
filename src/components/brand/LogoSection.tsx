@@ -20,33 +20,33 @@ const PREVIEW: Record<Bg, { two: LogoVariant; one: LogoVariant; note: string; la
 
 const LIBRARY: { variant: LogoVariant; name: string; rose: string; tile: string }[] = [
   { variant: "blue-gold2", name: "Blue + Gold", rose: "Two-color rose", tile: "bg-background" },
-  { variant: "blue-gold1", name: "Blue + Gold", rose: "One-color rose", tile: "bg-background" },
+  { variant: "blue-gold1", name: "Blue + Unigold", rose: "One-color rose", tile: "bg-background" },
   { variant: "black-gold2", name: "Black + Gold", rose: "Two-color rose", tile: "bg-background" },
-  { variant: "black-gold1", name: "Black + Gold", rose: "One-color rose", tile: "bg-background" },
+  { variant: "black-gold1", name: "Black + Unigold", rose: "One-color rose", tile: "bg-background" },
   { variant: "white-gold2", name: "White + Gold", rose: "Two-color rose", tile: "bg-primary" },
-  { variant: "white-gold1", name: "White + Gold", rose: "One-color rose", tile: "bg-primary" },
+  { variant: "white-gold1", name: "White + Unigold", rose: "One-color rose", tile: "bg-primary" },
   { variant: "black-black1", name: "All Black", rose: "One-color", tile: "bg-background" },
   { variant: "white-white1", name: "All White", rose: "One-color", tile: "bg-foreground" },
 ]
 
 const STACKED: { file: string; name: string; rose: string; tile: string }[] = [
   { file: "mercury-attachments/lisd-stacked-blue-gold2.svg", name: "Blue + Gold", rose: "Two-color rose", tile: "bg-background" },
-  { file: "mercury-attachments/lisd-stacked-blue-gold1.svg", name: "Blue + Gold", rose: "One-color rose", tile: "bg-background" },
+  { file: "mercury-attachments/lisd-stacked-blue-gold1.svg", name: "Blue + Unigold", rose: "One-color rose", tile: "bg-background" },
   { file: "mercury-attachments/lisd-stacked-black-gold2.svg", name: "Black + Gold", rose: "Two-color rose", tile: "bg-background" },
-  { file: "mercury-attachments/lisd-stacked-black-gold1.svg", name: "Black + Gold", rose: "One-color rose", tile: "bg-background" },
+  { file: "mercury-attachments/lisd-stacked-black-gold1.svg", name: "Black + Unigold", rose: "One-color rose", tile: "bg-background" },
   { file: "mercury-attachments/lisd-stacked-white-gold2.svg", name: "White + Gold", rose: "Two-color rose", tile: "bg-primary" },
-  { file: "mercury-attachments/lisd-stacked-white-gold1.svg", name: "White + Gold", rose: "One-color rose", tile: "bg-primary" },
+  { file: "mercury-attachments/lisd-stacked-white-gold1.svg", name: "White + Unigold", rose: "One-color rose", tile: "bg-primary" },
   { file: "mercury-attachments/lisd-stacked-black-black1.svg", name: "All Black", rose: "One-color", tile: "bg-background" },
   { file: "mercury-attachments/lisd-stacked-white-white1.svg", name: "All White", rose: "One-color", tile: "bg-foreground" },
 ]
 
 const SHORT: { file: string; name: string; rose: string; tile: string }[] = [
   { file: "mercury-attachments/lisd-short-blue-gold2.svg", name: "Blue + Gold", rose: "Two-color rose", tile: "bg-background" },
-  { file: "mercury-attachments/lisd-short-blue-gold1.svg", name: "Blue + Gold", rose: "One-color rose", tile: "bg-background" },
+  { file: "mercury-attachments/lisd-short-blue-gold1.svg", name: "Blue + Unigold", rose: "One-color rose", tile: "bg-background" },
   { file: "mercury-attachments/lisd-short-black-gold2.svg", name: "Black + Gold", rose: "Two-color rose", tile: "bg-background" },
-  { file: "mercury-attachments/lisd-short-black-gold1.svg", name: "Black + Gold", rose: "One-color rose", tile: "bg-background" },
+  { file: "mercury-attachments/lisd-short-black-gold1.svg", name: "Black + Unigold", rose: "One-color rose", tile: "bg-background" },
   { file: "mercury-attachments/lisd-short-white-gold2.svg", name: "White + Gold", rose: "Two-color rose", tile: "bg-primary" },
-  { file: "mercury-attachments/lisd-short-white-gold1.svg", name: "White + Gold", rose: "One-color rose", tile: "bg-primary" },
+  { file: "mercury-attachments/lisd-short-white-gold1.svg", name: "White + Unigold", rose: "One-color rose", tile: "bg-primary" },
   { file: "mercury-attachments/lisd-short-black-black1.svg", name: "All Black", rose: "One-color", tile: "bg-background" },
   { file: "mercury-attachments/lisd-short-white-white1.svg", name: "All White", rose: "One-color", tile: "bg-foreground" },
 ]
@@ -61,8 +61,8 @@ const TAGLINE: { file: string; name: string; rose: string; tile: string }[] = [
 
 const ROSES: { file: string; name: string; use: string; tile: string }[] = [
   { file: "mercury-attachments/lisd-rose-gold2.svg", name: "Gold · Two-color", use: "Primary mark for full-color print, web, and social", tile: "bg-background" },
-  { file: "mercury-attachments/lisd-rose-gold1-light.svg", name: "Gold · One-color", use: "For light backgrounds, spot-color, and embroidery", tile: "bg-background" },
-  { file: "mercury-attachments/lisd-rose-gold1-dark.svg", name: "Gold · One-color", use: "For LISD Blue and other dark backgrounds", tile: "bg-primary" },
+  { file: "mercury-attachments/lisd-rose-gold1-light.svg", name: "Unigold · One-color", use: "For light backgrounds, spot-color, and embroidery", tile: "bg-background" },
+  { file: "mercury-attachments/lisd-rose-gold1-dark.svg", name: "Unigold · One-color", use: "For LISD Blue and other dark backgrounds", tile: "bg-primary" },
   { file: "mercury-attachments/lisd-rose-white1.svg", name: "White", use: "For photography and dark fields where gold won’t read", tile: "bg-foreground" },
   { file: "mercury-attachments/lisd-rose-black1.svg", name: "Black", use: "For single-color black print, faxes, and gold fields", tile: "bg-secondary" },
 ]
@@ -199,7 +199,7 @@ export function LogoSection() {
             <h3 className="type-heading text-foreground" data-oid="ac8644d752">The Compass Rose</h3>
             <p className="type-body mt-ds-xs max-w-4xl text-muted-foreground" data-oid="4d32c875c5">The Compass Rose is the prominent and most recognizable anchor of our district brand. It can stand alone on apparel or social media and may be used strategically where the district identity is already established. Its uppermost point always uses the same directional lighting: the left face is illuminated and the right face is shaded. Never invert, mirror or reconstruct the artwork.</p>
           </div>
-          <p className="type-caption text-muted-foreground" data-oid="93bc3c6058">Minimum size: 0.375″ in print, 24px on screen.</p>
+          {/*}<p className="type-caption text-muted-foreground" data-oid="93bc3c6058">Minimum size: 0.375″ in print, 24px on screen.</p>{*/}
         </div>
         <ul className="mt-ds-lg grid grid-cols-[repeat(auto-fit,minmax(min(100%,14rem),1fr))] gap-ds-lg" data-oid="0cd5bed7ea">
           {ROSES.map((item, index) => (

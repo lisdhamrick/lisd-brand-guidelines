@@ -26,7 +26,7 @@ export function HeroSection() {
             </h1>
             <p className="type-display text-[clamp(3.6rem,6.25vw,7rem)] leading-[0.8] tracking-[-0.04em] uppercase text-[#FFC000]" data-oid="f0ff8fd14b">Always.</p>
             <p className="type-body mt-ds-xl max-w-2xl text-[1.375rem] text-primary-foreground/85" data-oid="38ed55c68d">
-              Every Leander ISD communication is part of the experience we create for students, families, staff and community. These standards ensure we show up clearly and consistently, building trust and familiarity with every social media post, branded T-shirt and board presentation.
+              Every Leander ISD communication is part of the experience we create for students, families, staff and community. These standards ensure we show up clearly and consistently, building trust and familiarity with every social media post, branded shirt and board presentation.
             </p>
           </div>
           <div className="flex flex-wrap items-end justify-between gap-ds-lg" data-oid="4fa4213179">

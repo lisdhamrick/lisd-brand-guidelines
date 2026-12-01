@@ -18,7 +18,7 @@ const DIAGRAMS: Diagram[] = [
   {
     id: "horizontal-logo-space",
     file: "Horizontal Logo Spacing.svg",
-    title: "Give the full logo room.",
+    title: "Give the full logo room",
     description: "X is the outside diameter of the Compass Rose’s ring. Keep X clear around the visual body: the lettering at the sides and the ring above and below. The points project into that space; don’t add another X beyond them.",
     alt: "Horizontal Leander ISD logo with protected space shown by diagonal hatching. X equals the ring’s outside diameter; the top and bottom spacing starts at the ring, not the projecting compass points.",
     width: 1600,
@@ -36,7 +36,7 @@ const DIAGRAMS: Diagram[] = [
   {
     id: "optical-alignment",
     file: "Optical Alighnment.svg",
-    title: "Align the ring, not the compass points.",
+    title: "Align the ring, not the compass points",
     description: "Align the ring with the layout margin or neighboring text. The points will enter the margin, but every point must remain intact inside the page or trim edge.",
     alt: "Comparison of ring-aligned and point-aligned Compass Roses above the same text. Aligning the ring brings the optical edge to the margin; aligning the compass points makes the Rose look inset.",
     width: 1600,
@@ -54,8 +54,8 @@ const DIAGRAMS: Diagram[] = [
   {
     id: "rose-light-background",
     file: "On Light Background.svg",
-    title: "On light backgrounds.",
-    description: "Use the light-background single-color Unigold export. The open faces let the light background complete the mark while preserving the top point’s illuminated left face.",
+    title: "On light backgrounds",
+    description: "Use the light-background single-color Unigold file. The open faces let the light background complete the mark illuminating the top point’s left face.",
     alt: "Approved single-color Unigold Compass Rose on white, using the light-background artwork to preserve left-side illumination.",
     width: 800,
     height: 700,
@@ -63,8 +63,8 @@ const DIAGRAMS: Diagram[] = [
   {
     id: "rose-dark-background",
     file: "On Dark Background.svg",
-    title: "On dark backgrounds.",
-    description: "Use the dark-background single-color Unigold export. Its gold and open faces are intentionally different from the light-background version, keeping the same apparent light source.",
+    title: "On dark backgrounds",
+    description: "Use the dark-background single-color Unigold file. Its gold and open faces are intentionally different, letting the bacground shade the top point's right face.",
     alt: "Approved single-color Unigold Compass Rose on a dark field, using the distinct dark-background artwork to preserve left-side illumination.",
     width: 800,
     height: 700,
@@ -77,7 +77,7 @@ export function LogoSpacing() {
   return (
     <div id="logo-spacing" className="mt-ds-2xl scroll-mt-24">
       <p className="type-label uppercase text-primary">Space, alignment & lighting</p>
-      <h3 className="type-display mt-ds-sm text-[clamp(2.25rem,5vw,4rem)] uppercase text-foreground">Space to be recognized.</h3>
+      <h3 className="type-display mt-ds-sm text-[clamp(2.25rem,5vw,4rem)] uppercase text-foreground">Space to be recognized</h3>
       <p className="type-body mt-ds-md max-w-4xl text-muted-foreground">Give the logo breathing room, then align it by what your eye sees. The Compass Rose’s ring anchors its visual weight; the points extend beyond it.</p>
       <p className="type-caption mt-ds-sm text-muted-foreground">Recommended clear space · X = the ring’s outside diameter</p>
 

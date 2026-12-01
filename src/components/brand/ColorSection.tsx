@@ -5,13 +5,13 @@ import { toast } from "sonner"
 type Format = "hex" | "rgb" | "cmyk"
 
 const COLORS = {
-  blue: { name: "LISD Blue", hex: "#005987", rgb: "0, 89, 135", cmyk: "100, 34, 0, 47" },
-  gold: { name: "LISD Unigold", hex: "#FFC000", rgb: "255, 192, 0", cmyk: "0, 25, 100, 0" },
-  deepGold: { name: "LISD Deep Gold", hex: "#FCB01A", rgb: "252, 176, 26", cmyk: "0, 30, 90, 1" },
-  brightYellow: { name: "LISD Bright Yellow", hex: "#FFCB0C", rgb: "255, 203, 12", cmyk: "0, 20, 95, 0" },
+  blue: { name: "LISD Blue", hex: "#005987", rgb: "0, 89, 135", cmyk: "96, 66, 25, 7" },
+  gold: { name: "LISD Unigold", hex: "#FFC000", rgb: "255, 192, 0", cmyk: "0, 26, 100, 0" },
+  deepGold: { name: "LISD Deep Gold", hex: "#FCB01A", rgb: "252, 176, 26", cmyk: "0, 35, 98, 0" },
+  brightYellow: { name: "LISD Bright Yellow", hex: "#FFCB0C", rgb: "255, 203, 12", cmyk: "0, 20, 99, 0" },
   black: { name: "Black", hex: "#000000", rgb: "0, 0, 0", cmyk: "0, 0, 0, 100" },
   white: { name: "White", hex: "#FFFFFF", rgb: "255, 255, 255", cmyk: "0, 0, 0, 0" },
-  gray: { name: "Cool Gray", hex: "#939598", rgb: "147, 149, 152", cmyk: "3, 2, 0, 40" },
+  gray: { name: "Cool Gray", hex: "#939598", rgb: "147, 149, 152", cmyk: "45, 36, 35, 1" },
 }
 
 type Key = keyof typeof COLORS
@@ -108,7 +108,7 @@ export function ColorSection() {
           <div className="rounded-lg bg-primary p-ds-lg" data-oid="a978b6fca9">
             <p className="font-display text-[2rem] font-bold text-secondary" data-oid="87dacb3db7">Aa</p>
             <p className="type-label mt-ds-sm text-primary-foreground" data-oid="afb2393a44">Unigold on LISD Blue</p>
-            <p className="type-caption mt-ds-xs inline-block rounded-sm bg-warning px-ds-sm text-warning-foreground" data-oid="0931537dc2">Large, bold text only</p>
+            <p className="type-caption mt-ds-xs inline-block rounded-sm bg-warning px-ds-sm text-warning-foreground" data-oid="0931537dc2">Large text only</p>
           </div>
           <div className="rounded-lg bg-secondary p-ds-lg" data-oid="4ee5c3b1f9">
             <p className="font-display text-[2rem] font-bold text-secondary-foreground" data-oid="d6369de92f">Aa</p>
@@ -123,7 +123,7 @@ export function ColorSection() {
           <div className="rounded-lg border border-border bg-background p-ds-lg" data-oid="d2abad5f8d">
             <p className="font-display text-[2rem] font-bold text-secondary" data-oid="96d020ee8e">Aa</p>
             <p className="type-label mt-ds-sm text-foreground" data-oid="8f01c5e9c2">Unigold on White</p>
-            <p className="type-caption mt-ds-xs inline-block rounded-sm bg-destructive px-ds-sm text-destructive-foreground" data-oid="5408e19dfb">Never for text</p>
+            <p className="type-caption mt-ds-xs inline-block rounded-sm bg-destructive px-ds-sm text-warning-foreground" data-oid="5408e19dfb">Large text only</p>
           </div>
         </div>
       </div>
