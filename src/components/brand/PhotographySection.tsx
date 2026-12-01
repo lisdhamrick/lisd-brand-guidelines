@@ -77,10 +77,10 @@ export function PhotographySection() {
             
             <figcaption className="type-label absolute bottom-ds-md left-ds-md rounded-sm bg-primary px-ds-sm py-ds-xs uppercase text-primary-foreground" data-oid="fee4778950">Fine Arts</figcaption>
           </figure>
-          <div className="col-span-4 flex items-center gap-ds-lg rounded-lg bg-primary p-ds-xl" data-oid="f94e681715">
+          {/*}<div className="col-span-4 flex items-center gap-ds-lg rounded-lg bg-primary p-ds-xl" data-oid="f94e681715">
             <p className="font-display text-[4rem] font-extrabold leading-none text-secondary" data-oid="26c6bf0cf6">“</p>
             <p className="font-heading text-[1.5rem] font-bold leading-tight text-primary-foreground" data-oid="05d232ff33">If it doesn’t look like a Tuesday at one of our schools, it doesn’t belong in our brand.</p>
-          </div>
+          </div>{*/}
         </div>
       </div>
     </section>);
