@@ -81,7 +81,7 @@ export function LogoSpacing() {
       <p className="type-body mt-ds-md max-w-4xl text-muted-foreground">Give the logo breathing room, then align it by what your eye sees. The Compass Rose’s ring anchors its visual weight; the points extend beyond it.</p>
       <p className="type-caption mt-ds-sm text-muted-foreground">Recommended clear space · X = the ring’s outside diameter</p>
 
-      <div className="mt-ds-xl mx-auto grid max-w-[50rem] grid-cols-1 items-start gap-ds-lg sm:grid-cols-2">
+      <div className="mt-ds-xl grid max-w-[100rem] grid-cols-1 items-start gap-ds-lg sm:grid-cols-2">
         {DIAGRAMS.map(({ id, file, title, description, alt, width, height }, index) => {
           const src = assetPath(`examples/logo-spacing/${file}`)
           return (

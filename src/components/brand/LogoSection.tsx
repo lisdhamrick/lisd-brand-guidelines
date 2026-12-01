@@ -185,7 +185,7 @@ export function LogoSection() {
           <h3 className="type-heading text-foreground" data-oid="cba5cb1e18">Horizontal District Logo</h3>
           <p className="type-caption max-w-xl text-muted-foreground" data-oid="a740a14acf">The default and primary district logo. Choose the two-color Compass Rose for full-color print and screens; use one-color artwork for embroidery, screen printing and smaller applications.</p>
         </div>
-        <ul className="mt-ds-lg grid grid-cols-[repeat(auto-fit,minmax(min(100%,16rem),1fr))] gap-ds-lg" data-oid="289648a2f8">
+        <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="289648a2f8">
           {LIBRARY.map((item, index) => (
             <li key={item.variant} data-index={index} className="overflow-hidden rounded-lg border border-border bg-background" data-oid="5e6ed90dab" data-oid-shared="true" data-oid-instance-targetable="true">
               <div className={`flex h-40 items-center justify-center px-ds-lg ${item.tile}`} data-oid="8826844f89" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-classname-dynamic="true">
@@ -232,7 +232,7 @@ export function LogoSection() {
           <h3 className="type-heading text-foreground" data-oid="c02b21722b">Stacked Lockups</h3>
           <p className="type-caption max-w-xl text-muted-foreground" data-oid="24410fc942">Use the stacked orientation for square and vertical spaces such as social avatars, signage, apparel and banners, where the horizontal logo would be forced to be too small.</p>
         </div>
-        <ul className="mt-ds-lg grid grid-cols-[repeat(auto-fit,minmax(min(100%,16rem),1fr))] gap-ds-lg" data-oid="7faf031f23">
+        <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="7faf031f23">
           {STACKED.map((item, index) => (
             <li key={item.file} data-index={index} className="overflow-hidden rounded-lg border border-border bg-background" data-oid="de938b1c0f" data-oid-shared="true" data-oid-instance-targetable="true">
               <div className={`flex h-56 items-center justify-center p-ds-lg ${item.tile}`} data-oid="f60b912b16" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-classname-dynamic="true">
@@ -265,7 +265,7 @@ export function LogoSection() {
             <p className="type-body mt-ds-xs max-w-4xl text-muted-foreground" data-oid="f1dfbf7c3b">Reserve the LISD lockup for internal materials, or for pieces where the full Leander ISD identity is already established nearby, such as a second page, a slide footer, or the back of a shirt that has the full logo on the front. Public-facing, first-impression, and official communications always use the full lockup.</p>
           </div>
         </div>
-        <ul className="mt-ds-lg grid grid-cols-[repeat(auto-fit,minmax(min(100%,16rem),1fr))] gap-ds-lg" data-oid="139b8769e0">
+        <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="139b8769e0">
           {SHORT.map((item, index) => (
             <li key={item.file} data-index={index} className="overflow-hidden rounded-lg border border-border bg-background" data-oid="1392234461" data-oid-shared="true" data-oid-instance-targetable="true">
               <div className={`flex h-40 items-center justify-center px-ds-xl py-ds-lg ${item.tile}`} data-oid="1ec89c2707" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-classname-dynamic="true">
