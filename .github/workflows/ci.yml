@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -36,6 +37,29 @@ jobs:
         with:
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: dist
+      - name: Wait for Pages artifact visibility
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          python3 - <<'PYTHON'
+          import json, os, time, urllib.request
+          base = f"{os.environ['GITHUB_API_URL']}/repos/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}/artifacts"
+          for attempt in range(24):
+              request = urllib.request.Request(
+                  f"{base}?per_page=100&visibility_check={time.time_ns()}",
+                  headers={"Authorization": f"Bearer {os.environ['GH_TOKEN']}", "Accept": "application/vnd.github+json", "Cache-Control": "no-cache"},
+              )
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  artifacts = json.load(response)["artifacts"]
+              if any(item["name"] == os.environ["ARTIFACT_NAME"] and not item["expired"] for item in artifacts):
+                  print("Pages artifact is visible; ready to deploy.")
+                  break
+              print(f"Waiting for Pages artifact visibility ({attempt + 1}/24).")
+              time.sleep(5)
+          else:
+              raise RuntimeError("Pages artifact did not become visible within two minutes.")
+          PYTHON
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
