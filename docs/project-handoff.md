@@ -1,6 +1,6 @@
 # Leander ISD Brand Guidelines: Project Handoff
 
-Last updated: November 17, 2026
+Last updated: December 1, 2026
 
 This document is the durable context for the Leander ISD brand guidelines website. It consolidates the foundational planning, editorial decisions, visual and asset standards, implementation history, and unresolved questions that previously lived across several ChatGPT and Codex conversations.
 
@@ -99,8 +99,8 @@ The current site has evolved into:
 
 1. Introduction
 2. Our Story
-3. District Logos
-4. Color
+3. Color
+4. District Logos
 5. Typography
 6. Photography
 7. Checklist & Resources
@@ -133,7 +133,7 @@ The three current pillars are:
 
 Avoid unsupported claims such as communicating `in every language` unless the guide also provides actual translation and language-access standards.
 
-### 02 — District Logos
+### 03 — District Logos
 
 The approved hierarchy is:
 
@@ -160,7 +160,7 @@ Clear-space and minimum-size values should not be presented as official requirem
 
 The current spacing unit X is the **outside diameter of the Compass Rose’s ring**, as clarified by Ryan on November 18, 2026. This replaces the earlier logotype cap-height unit and the standalone conversion. Measure X outward from the visual body: lettering at the sides of the horizontal logo and the implied outer ring above/below; for the standalone Rose, measure from the ring on every side. Align the ring, not the compass points, to margins or adjacent content. Points may enter the margin, but must remain intact within the page/trim edge.
 
-Ryan revised the Figma frames and pushed four final PNG exports on November 19, 2026. `LogoSpacing.tsx` now renders those exact files from `public/examples/logo-spacing/`: `horizontal-logo-space.png` (1600×600), `compass-rose-space.png` (784×784), `optical-alignment.png` (1600×700), and `compass-rose-light-source.png` (1600×640). The horizontal, alignment and lighting diagrams use wide layouts; the standalone Rose pairs its square diagram with explanatory copy. Captions use the revised Figma frames to the right in [the exploration file](https://www.figma.com/design/tKJ6FBwxWSVKcheefMit6n). Each image has descriptive alt text, a full-size view and a PNG download.
+Ryan revised the Figma frames and pushed four final PNG exports on November 19, 2026. `LogoSpacing.tsx` now renders those exact files from `public/examples/logo-spacing/`: `horizontal-logo-space.png` (1600×600), `compass-rose-space.png` (784×784), `optical-alignment.png` (1600×700), and `compass-rose-light-source.png` (1600×640). The diagrams use a single column, wrapping into two columns on wide screens. Wide PNGs are capped at 800 CSS pixels and the square Rose at 392 CSS pixels (half their native dimensions) for sharp high-density rendering. The older SVGs are not equivalent replacements. Captions use the revised Figma frames to the right in [the exploration file](https://www.figma.com/design/tKJ6FBwxWSVKcheefMit6n). Each image has descriptive alt text, a full-size view and a PNG download.
 
 The lighting model is explained positively here, including why the two single-color Unigold exports depend on the background. It replaces the overlapping mirror and wrong-background cards in Logo Misuse. The underlying misuse assets remain untouched. The original first-pass spacing SVGs and `scripts/generate-logo-spacing.mjs` are legacy, not the current site’s diagrams; do not regenerate or substitute them for Ryan’s exports. Spacing remains labeled recommended pending formal approval.
 
@@ -223,7 +223,7 @@ Do not put `Futura` in filenames. Typography is part of the approved artwork spe
 
 Public download labels should remain human-friendly. Filenames organize the library; labels help people choose the right file.
 
-### 03 — Color
+### 02 — Color
 
 Core colors:
 
@@ -318,6 +318,10 @@ The resource area links back to approved downloads and to the district School & 
 - `src/global.css` contains design tokens, font assignments, and component styles.
 - `public/mercury-attachments/` contains approved logo exports and district photography used by the site.
 - `docs/deployment.md` describes the hosting options.
+
+### Responsive logo controls
+
+The District Logos intro sits below its heading. Asset cards use content-based column sizing and place download buttons below labels to avoid squeezing captions. Background guidance overlays all four notes in one CSS grid cell, with inactive notes invisible and aria-hidden, reserving the tallest note at each width so selection changes never shift subsequent content.
 
 ### Hidden Voice & Tone section
 

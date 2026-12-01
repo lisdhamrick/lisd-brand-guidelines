@@ -68,10 +68,10 @@ const ROSES: { file: string; name: string; use: string; tile: string }[] = [
 
 function DownloadButtons({ file, label }: { file: string; label: string }) {
   const pngFile = file.replace(/\.svg$/, ".png")
-  const buttonClass = "inline-flex h-9 items-center justify-center gap-ds-xs rounded-md border border-border px-ds-sm font-label text-[0.75rem] font-semibold uppercase tracking-[0.08em] text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
+  const buttonClass = "inline-flex h-9 whitespace-nowrap items-center justify-center gap-ds-xs rounded-md border border-border px-ds-sm font-label text-[0.75rem] font-semibold uppercase tracking-[0.08em] text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
 
   return (
-    <div className="flex shrink-0 items-center gap-ds-xs">
+    <div className="flex flex-wrap items-center gap-ds-xs">
       <a href={assetPath(pngFile)} download aria-label={`Download ${label} (PNG)`} className={buttonClass}>
         <Download className="h-4 w-4" />
         PNG
@@ -94,12 +94,12 @@ export function LogoSection() {
 
   return (
     <section id="logo" className="bg-muted/40 px-ds-xl py-ds-3xl xl:px-ds-3xl" data-oid="cf8cbf8254" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
-      <div className="flex flex-wrap items-end justify-between gap-ds-lg" data-oid="077d296cdb">
+      <div className="flex flex-col items-start gap-ds-lg" data-oid="077d296cdb">
         <div data-oid="0921281e8b">
-          <p className="type-label uppercase text-primary" data-oid="58d260e93a">02 — Logos</p>
+          <p className="type-label uppercase text-primary" data-oid="58d260e93a">03 — Logos</p>
           <h2 className="type-display mt-ds-md text-[4rem] uppercase text-foreground" data-oid="0fa11d030d">District Logos</h2>
         </div>
-        <p className="type-body max-w-xl text-muted-foreground" data-oid="3ce48cd788">
+        <p className="type-body max-w-4xl text-muted-foreground" data-oid="3ce48cd788">
           Our primary logos pair the LEANDER ISD wordmark with the Compass Rose. Only use the approved files below. These marks are central to our brand; never redraw them or use AI to generate different versions of the Compass Rose or any brand letterforms.
         </p>
       </div>
@@ -165,7 +165,12 @@ export function LogoSection() {
             </div>
           </div></div>
 
-          <p className="type-body text-muted-foreground" data-oid="4096bb3fc6">{info.note}</p>
+          <div className="grid" data-oid="4096bb3fc6">
+            {/* Reserve the tallest note at this width so switching backgrounds never shifts the page. */}
+            {(Object.keys(PREVIEW) as Bg[]).map((background) => (
+              <p key={background} aria-hidden={bg !== background} className={`type-body col-start-1 row-start-1 text-muted-foreground ${bg === background ? "visible" : "invisible"}`}>{PREVIEW[background].note}</p>
+            ))}
+          </div>
           <div className="mt-auto border-t border-border pt-ds-lg" data-oid="b733fcbadc">
             <h4 className="type-label uppercase text-foreground" data-oid="19a4e3731c">Clear Space</h4>
             <p className="type-body mt-ds-xs text-muted-foreground" data-oid="c20516063b">Use the outside diameter of the Compass Rose’s ring as the recommended clear-space unit, X. Measure from the ring—not the projecting compass points.</p>
@@ -180,13 +185,13 @@ export function LogoSection() {
           <h3 className="type-heading text-foreground" data-oid="cba5cb1e18">Horizontal District Logo</h3>
           <p className="type-caption max-w-xl text-muted-foreground" data-oid="a740a14acf">The default and primary district logo. Choose the two-color Compass Rose for full-color print and screens; use one-color artwork for embroidery, screen printing and smaller applications.</p>
         </div>
-        <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="289648a2f8">
+        <ul className="mt-ds-lg grid grid-cols-[repeat(auto-fit,minmax(min(100%,16rem),1fr))] gap-ds-lg" data-oid="289648a2f8">
           {LIBRARY.map((item, index) => (
             <li key={item.variant} data-index={index} className="overflow-hidden rounded-lg border border-border bg-background" data-oid="5e6ed90dab" data-oid-shared="true" data-oid-instance-targetable="true">
               <div className={`flex h-40 items-center justify-center px-ds-lg ${item.tile}`} data-oid="8826844f89" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-classname-dynamic="true">
                 <Wordmark variant={item.variant} className="h-auto w-full max-w-[15rem]" />
               </div>
-              <div className="flex items-center justify-between gap-ds-sm border-t border-border p-ds-md" data-oid="6fe7c59082" data-oid-shared="true" data-oid-instance-targetable="true">
+              <div className="flex flex-col items-start gap-ds-md border-t border-border p-ds-md" data-oid="6fe7c59082" data-oid-shared="true" data-oid-instance-targetable="true">
                 <div data-oid="7c6e050b27" data-oid-shared="true" data-oid-instance-targetable="true">
                   <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="d49a42e036" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
                   <p className="type-caption text-muted-foreground" data-oid="5af4d7d77a" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
@@ -206,7 +211,7 @@ export function LogoSection() {
           </div>
           <p className="type-caption text-muted-foreground" data-oid="93bc3c6058">Minimum size: 0.375″ in print, 24px on screen.</p>
         </div>
-        <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-3 xl:grid-cols-5" data-oid="0cd5bed7ea">
+        <ul className="mt-ds-lg grid grid-cols-[repeat(auto-fit,minmax(min(100%,14rem),1fr))] gap-ds-lg" data-oid="0cd5bed7ea">
           {ROSES.map((item, index) => (
             <li key={item.file} data-index={index} className="flex flex-col overflow-hidden rounded-lg border border-border bg-background" data-oid="21fc7de784" data-oid-shared="true" data-oid-instance-targetable="true">
               <div className={`flex aspect-square items-center justify-center p-ds-xl ${item.tile}`} data-oid="1fa6f980ce" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-classname-dynamic="true">
@@ -227,13 +232,13 @@ export function LogoSection() {
           <h3 className="type-heading text-foreground" data-oid="c02b21722b">Stacked Lockups</h3>
           <p className="type-caption max-w-xl text-muted-foreground" data-oid="24410fc942">Use the stacked orientation for square and vertical spaces such as social avatars, signage, apparel and banners, where the horizontal logo would be forced to be too small.</p>
         </div>
-        <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="7faf031f23">
+        <ul className="mt-ds-lg grid grid-cols-[repeat(auto-fit,minmax(min(100%,16rem),1fr))] gap-ds-lg" data-oid="7faf031f23">
           {STACKED.map((item, index) => (
             <li key={item.file} data-index={index} className="overflow-hidden rounded-lg border border-border bg-background" data-oid="de938b1c0f" data-oid-shared="true" data-oid-instance-targetable="true">
               <div className={`flex h-56 items-center justify-center p-ds-lg ${item.tile}`} data-oid="f60b912b16" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-classname-dynamic="true">
                 <img src={assetPath(item.file)} alt={`Leander ISD stacked lockup, ${item.name}, ${item.rose}`} draggable={false} className="h-full w-full select-none object-contain" data-oid="bf28114731" data-oid-shared="true" data-oid-instance-targetable="true" />
               </div>
-              <div className="flex items-center justify-between gap-ds-sm border-t border-border p-ds-md" data-oid="e775d9972f" data-oid-shared="true" data-oid-instance-targetable="true">
+              <div className="flex flex-col items-start gap-ds-md border-t border-border p-ds-md" data-oid="e775d9972f" data-oid-shared="true" data-oid-instance-targetable="true">
                 <div data-oid="0869c39dbb" data-oid-shared="true" data-oid-instance-targetable="true">
                   <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="a6bceba7fd" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
                   <p className="type-caption text-muted-foreground" data-oid="e93519f577" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
@@ -260,13 +265,13 @@ export function LogoSection() {
             <p className="type-body mt-ds-xs max-w-4xl text-muted-foreground" data-oid="f1dfbf7c3b">Reserve the LISD lockup for internal materials, or for pieces where the full Leander ISD identity is already established nearby, such as a second page, a slide footer, or the back of a shirt that has the full logo on the front. Public-facing, first-impression, and official communications always use the full lockup.</p>
           </div>
         </div>
-        <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="139b8769e0">
+        <ul className="mt-ds-lg grid grid-cols-[repeat(auto-fit,minmax(min(100%,16rem),1fr))] gap-ds-lg" data-oid="139b8769e0">
           {SHORT.map((item, index) => (
             <li key={item.file} data-index={index} className="overflow-hidden rounded-lg border border-border bg-background" data-oid="1392234461" data-oid-shared="true" data-oid-instance-targetable="true">
               <div className={`flex h-40 items-center justify-center px-ds-xl py-ds-lg ${item.tile}`} data-oid="1ec89c2707" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-classname-dynamic="true">
                 <img src={assetPath(item.file)} alt={`LISD abbreviated lockup, ${item.name}, ${item.rose}`} draggable={false} className="h-full w-full select-none object-contain" data-oid="1af5709860" data-oid-shared="true" data-oid-instance-targetable="true" />
               </div>
-              <div className="flex items-center justify-between gap-ds-sm border-t border-border p-ds-md" data-oid="64c829f1db" data-oid-shared="true" data-oid-instance-targetable="true">
+              <div className="flex flex-col items-start gap-ds-md border-t border-border p-ds-md" data-oid="64c829f1db" data-oid-shared="true" data-oid-instance-targetable="true">
                 <div data-oid="eba618aecb" data-oid-shared="true" data-oid-instance-targetable="true">
                   <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="e398880564" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
                   <p className="type-caption text-muted-foreground" data-oid="ea69a50a1a" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
@@ -299,7 +304,7 @@ export function LogoSection() {
               <div className={`flex h-44 items-center justify-center px-ds-xl py-ds-lg ${item.tile}`} data-oid="1d10c1226a" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-classname-dynamic="true">
                 <img src={assetPath(item.file)} alt={`Leander ISD horizontal lockup with tagline, ${item.name}, ${item.rose}`} draggable={false} className="h-full w-full select-none object-contain" data-oid="ace5988219" data-oid-shared="true" data-oid-instance-targetable="true" />
               </div>
-              <div className="flex items-center justify-between gap-ds-sm border-t border-border p-ds-md" data-oid="ea60b1b964" data-oid-shared="true" data-oid-instance-targetable="true">
+              <div className="flex flex-col items-start gap-ds-md border-t border-border p-ds-md" data-oid="ea60b1b964" data-oid-shared="true" data-oid-instance-targetable="true">
                 <div data-oid="96fb8fe9e7" data-oid-shared="true" data-oid-instance-targetable="true">
                   <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="26f49c1551" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
                   <p className="type-caption text-muted-foreground" data-oid="ce686a03ae" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>

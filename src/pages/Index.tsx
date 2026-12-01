@@ -17,8 +17,8 @@ export default function Index() {
       <div className="lg:ml-72" data-oid="3cdebcab9a">
         <HeroSection />
         <StorySection />
-        <LogoSection />
         <ColorSection />
+        <LogoSection />
         <TypographySection />
         <PhotographySection />
         <ChecklistSection />

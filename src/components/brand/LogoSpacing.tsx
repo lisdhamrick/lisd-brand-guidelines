@@ -9,7 +9,6 @@ type Diagram = {
   alt: string
   width: number
   height: number
-  sideBySide?: boolean
 }
 
 const DIAGRAMS: Diagram[] = [
@@ -30,7 +29,6 @@ const DIAGRAMS: Diagram[] = [
     alt: "Standalone Compass Rose with X measured outward from the ring on all four sides. Dashed guides and hatched corners show the protected area; the points project beyond the ring while staying inside that area.",
     width: 784,
     height: 784,
-    sideBySide: true,
   },
   {
     id: "optical-alignment",
@@ -60,15 +58,15 @@ export function LogoSpacing() {
       <p className="type-body mt-ds-md max-w-4xl text-muted-foreground">Give the logo breathing room, then align it by what your eye sees. The Compass Rose’s ring anchors its visual weight; the points extend beyond it.</p>
       <p className="type-caption mt-ds-sm text-muted-foreground">Recommended clear space · X = the ring’s outside diameter</p>
 
-      <div className="mt-ds-xl flex flex-col gap-ds-xl">
-        {DIAGRAMS.map(({ id, file, title, description, alt, width, height, sideBySide }) => {
+      <div className="mt-ds-xl grid grid-cols-1 2xl:grid-cols-2 items-start gap-ds-lg max-w-[104rem]">
+        {DIAGRAMS.map(({ id, file, title, description, alt, width, height }) => {
           const src = assetPath(`examples/logo-spacing/${file}`)
           return (
-            <figure key={id} id={id} className={`scroll-mt-24 overflow-hidden rounded-sm border border-border bg-background ${sideBySide ? "grid grid-cols-1 lg:grid-cols-2" : ""}`}>
-              <a href={src} target="_blank" rel="noopener noreferrer" aria-label={`View ${title} diagram at full size (opens in a new tab)`} className="block bg-[#181818] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-secondary">
-                <img src={src} alt={alt} width={width} height={height} loading="lazy" decoding="async" className="block h-auto w-full" />
+            <figure key={id} id={id} className="w-full max-w-[50rem] justify-self-center scroll-mt-24 overflow-hidden rounded-sm border border-border bg-background">
+              <a href={src} target="_blank" rel="noopener noreferrer" aria-label={`View ${title} diagram at full size (opens in a new tab)`} className="flex items-center justify-center bg-[#181818] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-secondary">
+                <img src={src} alt={alt} width={width} height={height} loading="lazy" decoding="async" className={`block h-auto w-full ${width === height ? "max-w-[24.5rem]" : "max-w-[50rem]"}`} />
               </a>
-              <figcaption className={`flex flex-col items-start justify-center p-ds-lg sm:p-ds-xl ${sideBySide ? "border-t border-border lg:border-l lg:border-t-0" : "border-t border-border"}`}>
+              <figcaption className="flex flex-col items-start border-t border-border p-ds-lg sm:p-ds-xl">
                 <h4 className="font-heading text-2xl font-bold text-foreground sm:text-3xl">{title}</h4>
                 <p className="type-body mt-ds-sm max-w-4xl text-muted-foreground">{description}</p>
                 {id === "compass-rose-lighting" && (
