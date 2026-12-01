@@ -18,7 +18,7 @@ const DIAGRAMS: Diagram[] = [
   {
     id: "horizontal-logo-space",
     file: "Horizontal Logo Spacing.svg",
-    title: "Give the full logo room",
+    title: "Give the Full Logo Room",
     description: "X is the outside diameter of the Compass Rose’s ring. Keep X clear around the visual body: the lettering at the sides and the ring above and below. The points project into that space; don’t add another X beyond them.",
     alt: "Horizontal Leander ISD logo with protected space shown by diagonal hatching. X equals the ring’s outside diameter; the top and bottom spacing starts at the ring, not the projecting compass points.",
     width: 1600,
@@ -36,7 +36,7 @@ const DIAGRAMS: Diagram[] = [
   {
     id: "optical-alignment",
     file: "Optical Alighnment.svg",
-    title: "Align the ring, not the compass points",
+    title: "Align the Ring, Not the Compass Points",
     description: "Align the ring with the layout margin or neighboring text. The points will enter the margin, but every point must remain intact inside the page or trim edge.",
     alt: "Comparison of ring-aligned and point-aligned Compass Roses above the same text. Aligning the ring brings the optical edge to the margin; aligning the compass points makes the Rose look inset.",
     width: 1600,
@@ -45,7 +45,7 @@ const DIAGRAMS: Diagram[] = [
   {
     id: "compass-rose-lighting",
     file: "Compass Rose Lighting.svg",
-    title: "One light source. Always.",
+    title: "One Light Source. Always.",
     description: "The Compass Rose has a fixed lighting model. On its uppermost point, the left face is illuminated and the right face is shaded. This relationship is built into the approved artwork; it is not a shadow or effect to add. Never mirror, invert or rebuild the mark.",
     alt: "Enlarged Compass Rose with an upper-left hatched field and labeled leaders: the top point’s left face is illuminated, and its right face is shaded.",
     width: 1600,
@@ -54,7 +54,7 @@ const DIAGRAMS: Diagram[] = [
   {
     id: "rose-light-background",
     file: "On Light Background.svg",
-    title: "On light backgrounds",
+    title: "On Light Backgrounds",
     description: "Use the light-background single-color Unigold file. The open faces let the light background complete the mark illuminating the top point’s left face.",
     alt: "Approved single-color Unigold Compass Rose on white, using the light-background artwork to preserve left-side illumination.",
     width: 800,
@@ -63,7 +63,7 @@ const DIAGRAMS: Diagram[] = [
   {
     id: "rose-dark-background",
     file: "On Dark Background.svg",
-    title: "On dark backgrounds",
+    title: "On Dark Backgrounds",
     description: "Use the dark-background single-color Unigold file. Its gold and open faces are intentionally different, letting the bacground shade the top point's right face.",
     alt: "Approved single-color Unigold Compass Rose on a dark field, using the distinct dark-background artwork to preserve left-side illumination.",
     width: 800,
