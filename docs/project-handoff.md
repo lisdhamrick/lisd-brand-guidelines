@@ -323,6 +323,10 @@ The resource area links back to approved downloads and to the district School & 
 - `public/mercury-attachments/` contains approved logo exports and district photography used by the site.
 - `docs/deployment.md` describes the hosting options.
 
+### Logo preview geometry
+
+`LogoPreview.tsx` sizes the gallery frames and interactive preview from the approved SVG viewBoxes and the ring-based clear-space standard. X is 153 units in Ryan’s 1005×238 horizontal spacing diagram. Protected bounds start at the lettering or implied ring, with projecting tips inside that area. Stacked bounds include the bottom lettering; tagline bounds include the tagline; abbreviated and standalone Rose bounds follow the ring at exposed edges. Frames scale with card width instead of fixed heights or arbitrary padding. Approved SVG files and downloads remain unchanged.
+
 ### Responsive logo controls
 
 The District Logos intro sits below its heading. Horizontal, stacked and abbreviated asset grids use one column on phones, two at medium widths and four at wide widths; the Compass Rose grid keeps its content-based sizing. Asset cards and place download buttons below labels to avoid squeezing captions. Background guidance overlays all four notes in one CSS grid cell, with inactive notes invisible and aria-hidden, reserving the tallest note at each width so selection changes never shift subsequent content.

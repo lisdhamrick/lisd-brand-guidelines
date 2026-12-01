@@ -1,8 +1,9 @@
 import { useState } from "react"
 import { AlertTriangle, Download } from "lucide-react"
 import { assetPath } from "../../lib/assetPath"
-import { LOGO_FILES, Wordmark, type LogoVariant } from "./Wordmark"
+import { LOGO_FILES, type LogoVariant } from "./Wordmark"
 
+import { LogoPreview } from "./LogoPreview"
 import { LogoSpacing } from "./LogoSpacing"
 import { LogoMisuse } from "./LogoMisuse"
 
@@ -107,21 +108,12 @@ export function LogoSection() {
       <div className="mt-ds-2xl grid grid-cols-1 gap-ds-lg xl:grid-cols-12" data-oid="2f0cf81aa2">
         <div
           data-bg={bg}
-          className="relative flex min-h-[26rem] items-center justify-center rounded-lg border border-border bg-background px-ds-xl transition-colors duration-300 data-[bg=black]:bg-foreground data-[bg=blue]:bg-primary data-[bg=gold]:bg-secondary xl:col-span-8" data-oid="67d462b43c" data-oid-text-editable="false" data-oid-text-source="expression:06c3349982b5|element:p"
+          className="relative flex min-h-[26rem] flex-col items-center justify-center rounded-lg border border-border bg-background transition-colors duration-300 data-[bg=black]:bg-foreground data-[bg=blue]:bg-primary data-[bg=gold]:bg-secondary xl:col-span-8" data-oid="67d462b43c" data-oid-text-editable="false" data-oid-text-source="expression:06c3349982b5|element:p"
         >
-          {layout === "horizontal" ? (
-            <Wordmark variant={variant} className="h-auto w-full max-w-[40rem]" />
-          ) : (
-            <img
-              src={assetPath(`mercury-attachments/lisd-stacked-${variant}.svg`)}
-              alt="Leander ISD stacked lockup"
-              draggable={false}
-              className="h-auto max-h-[20rem] w-full max-w-[22rem] select-none object-contain py-ds-xl" data-oid="1d0343f0e7"
-            />
-          )}
+          <LogoPreview configuration={layout} file={layout === "horizontal" ? LOGO_FILES[variant] : `mercury-attachments/lisd-stacked-${variant}.svg`} alt={`Leander ISD ${layout} lockup`} className={layout === "stacked" ? "max-w-[28rem]" : ""} />
           <p
             data-bg={bg}
-            className="type-label absolute left-ds-lg top-ds-lg uppercase text-muted-foreground data-[bg=black]:text-background data-[bg=blue]:text-primary-foreground data-[bg=gold]:text-secondary-foreground" data-oid="4586902a03"
+            className="type-label order-first self-start px-ds-lg pb-ds-md pt-ds-lg uppercase text-muted-foreground data-[bg=black]:text-background data-[bg=blue]:text-primary-foreground data-[bg=gold]:text-secondary-foreground" data-oid="4586902a03"
           >
             {info.label}
           </p>
@@ -188,9 +180,7 @@ export function LogoSection() {
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="289648a2f8">
           {LIBRARY.map((item, index) => (
             <li key={item.variant} data-index={index} className="overflow-hidden rounded-lg border border-border bg-background" data-oid="5e6ed90dab" data-oid-shared="true" data-oid-instance-targetable="true">
-              <div className={`flex h-40 items-center justify-center px-ds-lg ${item.tile}`} data-oid="8826844f89" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-classname-dynamic="true">
-                <Wordmark variant={item.variant} className="h-auto w-full max-w-[15rem]" />
-              </div>
+              <LogoPreview configuration="horizontal" file={LOGO_FILES[item.variant]} alt={`${item.name}, ${item.rose} Leander ISD horizontal logo`} className={item.tile} />
               <div className="flex flex-col items-start gap-ds-md border-t border-border p-ds-md" data-oid="6fe7c59082" data-oid-shared="true" data-oid-instance-targetable="true">
                 <div data-oid="7c6e050b27" data-oid-shared="true" data-oid-instance-targetable="true">
                   <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="d49a42e036" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
@@ -214,9 +204,7 @@ export function LogoSection() {
         <ul className="mt-ds-lg grid grid-cols-[repeat(auto-fit,minmax(min(100%,14rem),1fr))] gap-ds-lg" data-oid="0cd5bed7ea">
           {ROSES.map((item, index) => (
             <li key={item.file} data-index={index} className="flex flex-col overflow-hidden rounded-lg border border-border bg-background" data-oid="21fc7de784" data-oid-shared="true" data-oid-instance-targetable="true">
-              <div className={`flex aspect-square items-center justify-center p-ds-xl ${item.tile}`} data-oid="1fa6f980ce" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-classname-dynamic="true">
-                <img src={assetPath(item.file)} alt={`Leander ISD compass rose, ${item.name}`} draggable={false} className="h-full w-full select-none object-contain" data-oid="e2d211a4cf" data-oid-shared="true" data-oid-instance-targetable="true" />
-              </div>
+              <LogoPreview configuration="rose" file={item.file} alt={`Leander ISD Compass Rose, ${item.name}`} className={item.tile} />
               <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="3d1ef414ea" data-oid-shared="true" data-oid-instance-targetable="true">
                 <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="c3868eeb26" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
                 <p className="type-caption flex-1 text-muted-foreground" data-oid="e8945bbddf" data-oid-shared="true" data-oid-instance-targetable="true">{item.use}</p>
@@ -235,9 +223,7 @@ export function LogoSection() {
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="7faf031f23">
           {STACKED.map((item, index) => (
             <li key={item.file} data-index={index} className="overflow-hidden rounded-lg border border-border bg-background" data-oid="de938b1c0f" data-oid-shared="true" data-oid-instance-targetable="true">
-              <div className={`flex h-56 items-center justify-center p-ds-lg ${item.tile}`} data-oid="f60b912b16" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-classname-dynamic="true">
-                <img src={assetPath(item.file)} alt={`Leander ISD stacked lockup, ${item.name}, ${item.rose}`} draggable={false} className="h-full w-full select-none object-contain" data-oid="bf28114731" data-oid-shared="true" data-oid-instance-targetable="true" />
-              </div>
+              <LogoPreview configuration="stacked" file={item.file} alt={`Leander ISD stacked lockup, ${item.name}, ${item.rose}`} className={item.tile} />
               <div className="flex flex-col items-start gap-ds-md border-t border-border p-ds-md" data-oid="e775d9972f" data-oid-shared="true" data-oid-instance-targetable="true">
                 <div data-oid="0869c39dbb" data-oid-shared="true" data-oid-instance-targetable="true">
                   <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="a6bceba7fd" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
@@ -268,9 +254,7 @@ export function LogoSection() {
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="139b8769e0">
           {SHORT.map((item, index) => (
             <li key={item.file} data-index={index} className="overflow-hidden rounded-lg border border-border bg-background" data-oid="1392234461" data-oid-shared="true" data-oid-instance-targetable="true">
-              <div className={`flex h-40 items-center justify-center px-ds-xl py-ds-lg ${item.tile}`} data-oid="1ec89c2707" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-classname-dynamic="true">
-                <img src={assetPath(item.file)} alt={`LISD abbreviated lockup, ${item.name}, ${item.rose}`} draggable={false} className="h-full w-full select-none object-contain" data-oid="1af5709860" data-oid-shared="true" data-oid-instance-targetable="true" />
-              </div>
+              <LogoPreview configuration="abbreviated" file={item.file} alt={`LISD abbreviated lockup, ${item.name}, ${item.rose}`} className={item.tile} />
               <div className="flex flex-col items-start gap-ds-md border-t border-border p-ds-md" data-oid="64c829f1db" data-oid-shared="true" data-oid-instance-targetable="true">
                 <div data-oid="eba618aecb" data-oid-shared="true" data-oid-instance-targetable="true">
                   <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="e398880564" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
@@ -301,9 +285,7 @@ export function LogoSection() {
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-3" data-oid="501f2718c8">
           {TAGLINE.map((item, index) => (
             <li key={item.file} data-index={index} className="overflow-hidden rounded-lg border border-border bg-background" data-oid="e5c9447832" data-oid-shared="true" data-oid-instance-targetable="true">
-              <div className={`flex h-44 items-center justify-center px-ds-xl py-ds-lg ${item.tile}`} data-oid="1d10c1226a" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-classname-dynamic="true">
-                <img src={assetPath(item.file)} alt={`Leander ISD horizontal lockup with tagline, ${item.name}, ${item.rose}`} draggable={false} className="h-full w-full select-none object-contain" data-oid="ace5988219" data-oid-shared="true" data-oid-instance-targetable="true" />
-              </div>
+              <LogoPreview configuration="tagline" file={item.file} alt={`Leander ISD horizontal lockup with tagline, ${item.name}, ${item.rose}`} className={item.tile} />
               <div className="flex flex-col items-start gap-ds-md border-t border-border p-ds-md" data-oid="ea60b1b964" data-oid-shared="true" data-oid-instance-targetable="true">
                 <div data-oid="96fb8fe9e7" data-oid-shared="true" data-oid-instance-targetable="true">
                   <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="26f49c1551" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
