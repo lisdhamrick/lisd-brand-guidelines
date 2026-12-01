@@ -123,7 +123,7 @@ export function ColorSection() {
           <div className="rounded-lg border border-border bg-background p-ds-lg" data-oid="d2abad5f8d">
             <p className="font-display text-[2rem] font-bold text-secondary" data-oid="96d020ee8e">Aa</p>
             <p className="type-label mt-ds-sm text-foreground" data-oid="8f01c5e9c2">Unigold on White</p>
-            <p className="type-caption mt-ds-xs inline-block rounded-sm bg-destructive px-ds-sm text-warning-foreground" data-oid="5408e19dfb">Large text only</p>
+            <p className="type-caption mt-ds-xs inline-block rounded-sm bg-warning px-ds-sm text-warning-foreground" data-oid="5408e19dfb">Large text only</p>
           </div>
         </div>
       </div>
