@@ -37,11 +37,11 @@ export function ExampleLightbox({ images, index, onChange, onClose }: {
 
   return (
     <dialog ref={dialog} aria-labelledby={titleId} aria-describedby={descriptionId}
-      className="fixed inset-0 m-auto h-[calc(100dvh-2rem)] max-h-[60rem] w-[calc(100%-2rem)] max-w-[100rem] overflow-hidden rounded-sm border border-white/20 bg-[#181818] p-ds-md text-white shadow-2xl backdrop:bg-black/85 sm:p-ds-lg"
+      className="fixed inset-0 m-auto h-[calc(100dvh-3rem)] sm:h-[calc(100dvh-5rem)] max-h-[60rem] w-[calc(100%-3rem)] sm:w-[calc(100%-5rem)] max-w-[100rem] overflow-hidden rounded-sm border border-white/20 bg-black p-ds-lg text-white shadow-2xl backdrop:bg-black/85 sm:p-ds-xl lg:p-12"
       onCancel={(event) => { event.preventDefault(); onClose() }}
       onClick={(event) => { if (event.target === event.currentTarget) { const rect = event.currentTarget.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) onClose() } }}
       onKeyDown={(event) => { if (event.key === "ArrowLeft") { event.preventDefault(); previous() } if (event.key === "ArrowRight") { event.preventDefault(); next() } }}>
-      <div className="grid h-full min-h-0 grid-rows-[auto_minmax(0,1fr)_minmax(0,8rem)_auto] gap-ds-md">
+      <div className="grid h-full min-h-0 grid-rows-[auto_minmax(0,1fr)_minmax(0,8rem)_auto] gap-ds-lg sm:gap-8">
       <div className="flex items-start justify-between gap-ds-md">
         <div className="min-w-0">
           <p className="font-label text-xs uppercase tracking-widest text-white/70">{index + 1} / {images.length}</p>

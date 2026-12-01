@@ -1,6 +1,6 @@
 import { useState } from "react"
 import { ExampleLightbox } from "./ExampleLightbox"
-import { Expand, X } from "lucide-react"
+import { X } from "lucide-react"
 import { assetPath } from "../../lib/assetPath"
 
 const EXAMPLES = [
@@ -34,7 +34,6 @@ export function LogoMisuse() {
           <li key={id} className="overflow-hidden rounded-lg border border-border bg-background">
             <button type="button" onClick={() => setActive(index)} aria-haspopup="dialog" aria-label={`Enlarge incorrect example: ${title}`} className="group relative block w-full cursor-zoom-in focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-primary">
               <img src={assetPath(`examples/logo-misuse/${id}.svg`)} alt={`Incorrect use: ${description}`} width={800} height={440} loading="lazy" className="block h-auto w-full" />
-              <span aria-hidden="true" className="absolute bottom-2 right-2 rounded-sm bg-background/90 p-2 text-primary"><Expand className="h-4 w-4" /></span>
             </button>
             <div className="border-t-4 border-destructive p-ds-lg">
               <h4 className="flex items-start gap-ds-sm font-heading text-xl font-bold text-foreground"><X aria-hidden="true" className="mt-1 h-5 w-5 shrink-0 text-destructive" />{title}</h4>

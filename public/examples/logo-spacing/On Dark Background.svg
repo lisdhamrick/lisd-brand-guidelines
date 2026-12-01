@@ -1,5 +1,5 @@
 <svg width="800" height="700" viewBox="0 0 800 700" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="800" height="700" fill="#181818"/>
+<rect width="800" height="700" fill="#000000"/>
 <g clip-path="url(#clip0_28_584)">
 <mask id="mask0_28_584" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="240" y="190" width="320" height="320">
 <path d="M560 190H240V510H560V190Z" fill="white"/>

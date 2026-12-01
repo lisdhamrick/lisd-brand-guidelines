@@ -110,10 +110,10 @@ export function LogoSection() {
           data-bg={bg}
           className="relative flex min-h-[26rem] flex-col items-center justify-center rounded-lg border border-border bg-background transition-colors duration-300 data-[bg=black]:bg-foreground data-[bg=blue]:bg-primary data-[bg=gold]:bg-secondary xl:col-span-8" data-oid="67d462b43c" data-oid-text-editable="false" data-oid-text-source="expression:06c3349982b5|element:p"
         >
-          <LogoPreview configuration={layout} file={layout === "horizontal" ? LOGO_FILES[variant] : `mercury-attachments/lisd-stacked-${variant}.svg`} alt={`Leander ISD ${layout} lockup`} className={layout === "stacked" ? "max-w-[28rem]" : ""} />
+          <LogoPreview configuration={layout} file={layout === "horizontal" ? LOGO_FILES[variant] : `mercury-attachments/lisd-stacked-${variant}.svg`} alt={`Leander ISD ${layout} lockup`} />
           <p
             data-bg={bg}
-            className="type-label order-first self-start px-ds-lg pb-ds-md pt-ds-lg uppercase text-muted-foreground data-[bg=black]:text-background data-[bg=blue]:text-primary-foreground data-[bg=gold]:text-secondary-foreground" data-oid="4586902a03"
+            className="type-label absolute left-ds-lg top-ds-lg max-w-[calc(100%-3rem)] uppercase text-muted-foreground data-[bg=black]:text-background data-[bg=blue]:text-primary-foreground data-[bg=gold]:text-secondary-foreground" data-oid="4586902a03"
           >
             {info.label}
           </p>
