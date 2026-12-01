@@ -97,7 +97,7 @@ export function LogoSection() {
       <div className="flex flex-col items-start gap-ds-lg" data-oid="077d296cdb">
         <div data-oid="0921281e8b">
           <p className="type-label uppercase text-primary" data-oid="58d260e93a">03 — Logos</p>
-          <h2 className="type-display mt-ds-md text-[4rem] uppercase text-foreground" data-oid="0fa11d030d">District Logos</h2>
+          <h2 className="type-display mt-ds-md text-[clamp(2.25rem,5vw,4rem)] uppercase text-foreground" data-oid="0fa11d030d">District Logos</h2>
         </div>
         <p className="type-body max-w-4xl text-muted-foreground" data-oid="3ce48cd788">
           Our primary logos pair the LEANDER ISD wordmark with the Compass Rose. Only use the approved files below. These marks are central to our brand; never redraw them or use AI to generate different versions of the Compass Rose or any brand letterforms.
@@ -127,8 +127,8 @@ export function LogoSection() {
           </p>
         </div>
         <div className="flex flex-col gap-ds-lg rounded-lg bg-background p-ds-xl xl:col-span-4" data-oid="395bfa290f">
-          <h3 className="type-heading text-foreground" data-oid="40a9d24d3b">Try a Background</h3>
-          <div className="grid grid-cols-2 gap-ds-sm" role="group" aria-label="Logo background" data-oid="41c7b51879">
+          <h3 className="type-heading text-[1.75rem] sm:text-heading text-foreground" data-oid="40a9d24d3b">Try a Background</h3>
+          <div className="grid grid-cols-1 min-[400px]:grid-cols-2 gap-ds-sm" role="group" aria-label="Logo background" data-oid="41c7b51879">
             <button type="button" aria-pressed={bg === "white"} onClick={() => setBg("white")} className="ds-button justify-start border-border bg-background text-foreground aria-pressed:border-primary aria-pressed:ring-2 aria-pressed:ring-primary" data-oid="62fd125af8">
               <span className="h-4 w-4 rounded-full border border-input bg-background" data-oid="c3fde88d1b" />
               White

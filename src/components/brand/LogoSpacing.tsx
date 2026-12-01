@@ -54,7 +54,7 @@ export function LogoSpacing() {
   return (
     <div id="logo-spacing" className="mt-ds-2xl scroll-mt-24">
       <p className="type-label uppercase text-primary">Space, alignment & lighting</p>
-      <h3 className="type-display mt-ds-sm text-[clamp(2.5rem,5vw,4rem)] uppercase text-foreground">Space to be recognized.</h3>
+      <h3 className="type-display mt-ds-sm text-[clamp(2.25rem,5vw,4rem)] uppercase text-foreground">Space to be recognized.</h3>
       <p className="type-body mt-ds-md max-w-4xl text-muted-foreground">Give the logo breathing room, then align it by what your eye sees. The Compass Rose’s ring anchors its visual weight; the points extend beyond it.</p>
       <p className="type-caption mt-ds-sm text-muted-foreground">Recommended clear space · X = the ring’s outside diameter</p>
 
