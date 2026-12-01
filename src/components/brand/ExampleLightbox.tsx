@@ -1,7 +1,8 @@
 import { useEffect, useId, useRef } from "react"
+import { SvgDiagram } from "./SvgDiagram"
 import { ChevronLeft, ChevronRight, X } from "lucide-react"
 
-export type ExampleImage = { src: string; title: string; description: string; alt: string }
+export type ExampleImage = { src: string; title: string; description: string; alt: string; file?: string }
 
 export function ExampleLightbox({ images, index, onChange, onClose }: {
   images: ExampleImage[]
@@ -47,7 +48,7 @@ export function ExampleLightbox({ images, index, onChange, onClose }: {
         </div>
         <button type="button" autoFocus onClick={onClose} aria-label="Close image viewer" className={control}><X aria-hidden="true" className="h-5 w-5" /></button>
       </div>
-      <img src={image.src} alt={image.alt} className="my-ds-md block h-[55dvh] w-full object-contain sm:h-[60dvh]" />
+      {image.file ? <SvgDiagram file={image.file} alt={image.alt} fit className="my-ds-md h-[55dvh] sm:h-[60dvh]" /> : <img src={image.src} alt={image.alt} className="my-ds-md block h-[55dvh] w-full object-contain sm:h-[60dvh]" />}
       <div className="flex flex-wrap items-start justify-between gap-ds-md">
         <p id={descriptionId} className="type-body max-w-4xl text-white/85">{image.description}</p>
         <div className="flex gap-ds-sm">
