@@ -4,14 +4,12 @@ import { Wordmark } from "./Wordmark"
 
 const ITEMS = [
   "I selected the correct horizontal, stacked, abbreviated or Compass Rose artwork for this use.",
+  "I have not altered the logo in any way, including color, spacing, orientation or proportions.",
+  "I have not added any effects to the logo, including drop shadows, gradients, outlines or glows.",
+  "I have not placed the logo over a busy background or an image that makes it hard to read.",
   "The logo has enough clear space and uses the correct light- or dark-background version.",
-  "LISD Blue is dominant, Unigold is an accent and every text pairing has sufficient contrast.",
-  "Headlines use Futura PT Bold or an approved equivalent; body copy uses Noto Serif.",
-  "Photos are candid, well-lit and follow district privacy and media-consent requirements.",
+  "I did not use AI to generate any brand assets, and if any were generated, I have replaced it with a real asset.",
   "Every meaningful image has alt text, and on-image text remains readable.",
-  "Names, dates, links and calls to action have been verified.",
-  "Translation and language-access needs have been considered.",
-  "The message leads with what people need to know and makes the next step easy to find.",
 ]
 
 export function ChecklistSection() {
