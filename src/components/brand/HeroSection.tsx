@@ -19,12 +19,12 @@ export function HeroSection() {
             <p className="type-label uppercase text-secondary" data-oid="9f80a3d7c1">Brand Guidelines · 2026 Edition</p>
           </div>
           <div data-oid="93acd10fb8">
-            <h1 className="type-display text-[clamp(3.6rem,6.25vw,7rem)] leading-[0.8] tracking-[-0.04em] uppercase" data-oid="5e4eb0ddf8">
+            <h1 className="type-display text-[clamp(3.6rem,6.25vw,7rem)] tracking-[-0.04em] uppercase" data-oid="5e4eb0ddf8">
               For Every
               <br data-oid="0b968033fc" />
               Student.
             </h1>
-            <p className="type-display text-[clamp(3.6rem,6.25vw,7rem)] leading-[0.8] tracking-[-0.04em] uppercase text-[#FFC000]" data-oid="f0ff8fd14b">Always.</p>
+            <p className="type-display text-[clamp(3.6rem,6.25vw,7rem)] tracking-[-0.04em] uppercase text-[#FFC000]" data-oid="f0ff8fd14b">Always.</p>
             <p className="type-body mt-ds-xl max-w-2xl text-[1.375rem] text-primary-foreground/85" data-oid="38ed55c68d">
               Every Leander ISD communication is part of the experience we create for students, families, staff and community. These standards ensure we show up clearly and consistently, building trust and familiarity with every social media post, branded shirt and board presentation.
             </p>

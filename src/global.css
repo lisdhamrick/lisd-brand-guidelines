@@ -106,7 +106,7 @@
   --font-display: var(--ds-font-futura);
   --font-style-display: normal;
   --text-heading: 2rem;
-  --text-heading--line-height: 1.15;
+  --text-heading--line-height: var(--text-display--line-height);
   --text-heading--letter-spacing: -0.02em;
   --font-heading: var(--ds-font-futura);
   --font-style-heading: normal;
@@ -471,5 +471,6 @@
   .type-heading,
   .font-bold:is(.font-display, .font-heading, .font-label) {
     font-family: "futura-pt-bold", var(--ds-font-futura);
+    line-height: var(--text-display--line-height);
   }
 }
