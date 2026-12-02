@@ -42,9 +42,7 @@
   --ds-space-xs: 0.25rem;
 
   --ds-font-futura: "futura-pt", sans-serif;
-  --ds-font-source-serif-4: "Noto Serif", serif;
-  --ds-font-Noto-Serif: "Noto Serif", serif;
-  --ds-front-Noto-Serif-Italic: "Noto Serif Italic", serif;
+  --ds-font-noto-serif: "Noto Serif", serif;
 }
 @theme inline {
   --color-background: var(--background);
@@ -94,9 +92,10 @@
   --text-body: 1.125rem;
   --text-body--line-height: 1.4;
   --text-body--letter-spacing: normal;
-  --font-body: var(--ds-font-source-serif-4);
+  --font-body: var(--ds-font-noto-serif);
   --font-style-body: normal;
-  --font-italic-body: var(--ds-front-Noto-Serif-Italic);
+  --font-italic: var(--ds-font-noto-serif);
+  --font-style-italic: italic;
   --text-caption: 0.8125rem;
   --text-caption--line-height: 1.2;
   --text-caption--letter-spacing: 0.05em;
@@ -437,12 +436,12 @@
     font-style: var(--font-style-body);
     font-weight: var(--font-weight-body);
   }
-  .type-italic-body {
-    font-family: var(--font-italic-body);
+  .type-italic {
+    font-family: var(--font-italic);
     font-size: var(--text-body);
     line-height: var(--text-body--line-height);
     letter-spacing: var(--text-body--letter-spacing);
-    font-style: italic;
+    font-style: var(--font-style-italic);
     font-weight: var(--font-weight-body);
   }
   .type-caption {
