@@ -87,12 +87,12 @@ export function TypographySection() {
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="1df865a8d5">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="8575779e97">Display</p>
               <p className="type-display md:col-span-7 max-lg:text-[clamp(2rem,7vw,5rem)] uppercase" data-oid="15a097c888">For Every Student. Always.</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="031cd51183">80px · 700 · 0.95</p>
+              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="031cd51183">80px · 700 · 0.85</p>
             </div>
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="3c95d87001">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="aa230b0a2c">Heading</p>
               <p className="type-heading md:col-span-7" data-oid="4a36be36fb">Critical and Creative Thinkers</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="39726472d3">32px · 700 · 0.95</p>
+              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="39726472d3">32px · 700 · 0.85</p>
             </div>
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="8b48c1a5de">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="aa65271ae0">Body</p>

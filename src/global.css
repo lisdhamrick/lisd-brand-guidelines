@@ -103,7 +103,7 @@
   --font-caption: var(--ds-font-futura);
   --font-style-caption: normal;
   --text-display: 5rem;
-  --text-display--line-height: 0.95;
+  --text-display--line-height: 0.85;
   --text-display--letter-spacing: -0.035em;
   --font-display: "futura-pt-bold", var(--ds-font-futura);
   --font-style-display: normal;

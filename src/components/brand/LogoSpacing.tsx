@@ -1,7 +1,6 @@
 import { useState } from "react"
 import { SvgDiagram } from "./SvgDiagram"
 import { ExampleLightbox } from "./ExampleLightbox"
-import { Expand, Download } from "lucide-react"
 import { assetPath } from "../../lib/assetPath"
 
 type Diagram = {
@@ -82,8 +81,7 @@ export function LogoSpacing() {
       <p className="type-caption mt-ds-sm text-muted-foreground">Recommended clear space · X = the ring’s outside diameter</p>
 
       <div className="mt-ds-xl grid max-w-[100rem] grid-cols-1 items-start gap-x-ds-lg gap-y-ds-xl sm:grid-cols-2">
-        {DIAGRAMS.map(({ id, file, title, description, alt, width, height }, index) => {
-          const src = assetPath(`examples/logo-spacing/${file}`)
+        {DIAGRAMS.map(({ id, file, title, description, alt, width }, index) => {
           return (
             <figure key={id} id={id} className={`w-full scroll-mt-24 overflow-hidden rounded-lg border border-border bg-background ${width === 1600 ? "sm:col-span-2" : id === "compass-rose-space" ? "sm:col-span-2 sm:grid sm:grid-cols-2" : ""}`}>
               <button type="button" onClick={() => setActive(index)} aria-haspopup="dialog" aria-label={`Enlarge ${title} diagram`} className="flex w-full cursor-zoom-in items-center justify-center self-start bg-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-secondary">
@@ -95,10 +93,6 @@ export function LogoSpacing() {
                 {id === "compass-rose-lighting" && (
                   <p className="type-body mt-ds-md max-w-4xl text-muted-foreground">In the single-color Unigold artwork, the background completes the light and dark faces. The light- and dark-background files are deliberately different: choose the approved export for your background to preserve the same lighting.</p>
                 )}
-                <div className="mt-ds-lg flex flex-wrap gap-x-ds-lg gap-y-ds-sm font-label text-sm font-semibold text-primary">
-                  <button type="button" onClick={() => setActive(index)} aria-haspopup="dialog" className="inline-flex items-center gap-ds-xs underline underline-offset-4" aria-label={`Enlarge ${title} diagram`}>View larger<Expand aria-hidden="true" className="h-4 w-4" /></button>
-                  <a href={src} download className="inline-flex items-center gap-ds-xs underline underline-offset-4" aria-label={`Download ${title} diagram (SVG)`}><Download aria-hidden="true" className="h-4 w-4" />Download diagram (SVG)</a>
-                </div>
               </figcaption>
             </figure>
           )

@@ -179,13 +179,11 @@ export function LogoSection() {
         </div>
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="289648a2f8">
           {LIBRARY.map((item, index) => (
-            <li key={item.variant} data-index={index} className="overflow-hidden rounded-lg border border-border bg-background" data-oid="5e6ed90dab" data-oid-shared="true" data-oid-instance-targetable="true">
+            <li key={item.variant} data-index={index} className="flex flex-col overflow-hidden rounded-lg border border-border bg-background" data-oid="5e6ed90dab" data-oid-shared="true" data-oid-instance-targetable="true">
               <LogoPreview configuration="horizontal" file={LOGO_FILES[item.variant]} alt={`${item.name}, ${item.rose} Leander ISD horizontal logo`} className={item.tile} />
-              <div className="flex flex-col items-start gap-ds-md border-t border-border p-ds-md" data-oid="6fe7c59082" data-oid-shared="true" data-oid-instance-targetable="true">
-                <div data-oid="7c6e050b27" data-oid-shared="true" data-oid-instance-targetable="true">
-                  <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="d49a42e036" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
-                  <p className="type-caption text-muted-foreground" data-oid="5af4d7d77a" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
-                </div>
+              <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="6fe7c59082" data-oid-shared="true" data-oid-instance-targetable="true">
+                <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="d49a42e036" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
+                <p className="type-caption flex-1 text-muted-foreground" data-oid="5af4d7d77a" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
                 <DownloadButtons file={LOGO_FILES[item.variant]} label={`${item.name}, ${item.rose}`} />
               </div>
             </li>
@@ -222,13 +220,11 @@ export function LogoSection() {
         </div>
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="7faf031f23">
           {STACKED.map((item, index) => (
-            <li key={item.file} data-index={index} className="overflow-hidden rounded-lg border border-border bg-background" data-oid="de938b1c0f" data-oid-shared="true" data-oid-instance-targetable="true">
+            <li key={item.file} data-index={index} className="flex flex-col overflow-hidden rounded-lg border border-border bg-background" data-oid="de938b1c0f" data-oid-shared="true" data-oid-instance-targetable="true">
               <LogoPreview configuration="stacked" file={item.file} alt={`Leander ISD stacked lockup, ${item.name}, ${item.rose}`} className={item.tile} />
-              <div className="flex flex-col items-start gap-ds-md border-t border-border p-ds-md" data-oid="e775d9972f" data-oid-shared="true" data-oid-instance-targetable="true">
-                <div data-oid="0869c39dbb" data-oid-shared="true" data-oid-instance-targetable="true">
-                  <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="a6bceba7fd" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
-                  <p className="type-caption text-muted-foreground" data-oid="e93519f577" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
-                </div>
+              <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="e775d9972f" data-oid-shared="true" data-oid-instance-targetable="true">
+                <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="a6bceba7fd" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
+                <p className="type-caption flex-1 text-muted-foreground" data-oid="e93519f577" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
                 <DownloadButtons file={item.file} label={`stacked ${item.name}, ${item.rose}`} />
               </div>
             </li>
@@ -253,13 +249,11 @@ export function LogoSection() {
         </div>
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="139b8769e0">
           {SHORT.map((item, index) => (
-            <li key={item.file} data-index={index} className="overflow-hidden rounded-lg border border-border bg-background" data-oid="1392234461" data-oid-shared="true" data-oid-instance-targetable="true">
+            <li key={item.file} data-index={index} className="flex flex-col overflow-hidden rounded-lg border border-border bg-background" data-oid="1392234461" data-oid-shared="true" data-oid-instance-targetable="true">
               <LogoPreview configuration="abbreviated" file={item.file} alt={`LISD abbreviated lockup, ${item.name}, ${item.rose}`} className={item.tile} />
-              <div className="flex flex-col items-start gap-ds-md border-t border-border p-ds-md" data-oid="64c829f1db" data-oid-shared="true" data-oid-instance-targetable="true">
-                <div data-oid="eba618aecb" data-oid-shared="true" data-oid-instance-targetable="true">
-                  <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="e398880564" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
-                  <p className="type-caption text-muted-foreground" data-oid="ea69a50a1a" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
-                </div>
+              <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="64c829f1db" data-oid-shared="true" data-oid-instance-targetable="true">
+                <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="e398880564" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
+                <p className="type-caption flex-1 text-muted-foreground" data-oid="ea69a50a1a" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
                 <DownloadButtons file={item.file} label={`LISD abbreviated ${item.name}, ${item.rose}`} />
               </div>
             </li>
@@ -284,13 +278,11 @@ export function LogoSection() {
         </div>
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-3" data-oid="501f2718c8">
           {TAGLINE.map((item, index) => (
-            <li key={item.file} data-index={index} className="overflow-hidden rounded-lg border border-border bg-background" data-oid="e5c9447832" data-oid-shared="true" data-oid-instance-targetable="true">
+            <li key={item.file} data-index={index} className="flex flex-col overflow-hidden rounded-lg border border-border bg-background" data-oid="e5c9447832" data-oid-shared="true" data-oid-instance-targetable="true">
               <LogoPreview configuration="tagline" file={item.file} alt={`Leander ISD horizontal lockup with tagline, ${item.name}, ${item.rose}`} className={item.tile} />
-              <div className="flex flex-col items-start gap-ds-md border-t border-border p-ds-md" data-oid="ea60b1b964" data-oid-shared="true" data-oid-instance-targetable="true">
-                <div data-oid="96fb8fe9e7" data-oid-shared="true" data-oid-instance-targetable="true">
-                  <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="26f49c1551" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
-                  <p className="type-caption text-muted-foreground" data-oid="ce686a03ae" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
-                </div>
+              <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="ea60b1b964" data-oid-shared="true" data-oid-instance-targetable="true">
+                <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="26f49c1551" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
+                <p className="type-caption flex-1 text-muted-foreground" data-oid="ce686a03ae" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
                 <DownloadButtons file={item.file} label={`tagline lockup, ${item.name}, ${item.rose}`} />
               </div>
             </li>
