@@ -74,16 +74,18 @@ export function MobileNav() {
   return (
     <>
       <header className="border-b border-border bg-background px-ds-md py-4 lg:hidden" data-oid="f3964978c7">
-        <a href="#intro" onClick={jumpTo("intro")} className="mx-auto flex max-w-lg items-center justify-between gap-4" aria-label="Leander ISD Brand Guidelines" data-oid="998f45642a">
-          <Wordmark className="h-auto w-[min(48%,12rem)] shrink-0" />
-          <span className="type-label text-right uppercase text-muted-foreground">Brand Guidelines</span>
+        <a href="#intro" onClick={jumpTo("intro")} className="mx-auto flex max-w-lg items-center gap-3" aria-label="Leander ISD Brand Guidelines" data-oid="998f45642a">
+          <div className="w-28 min-w-0 shrink sm:w-36">
+            <Wordmark className="h-auto! w-full!" />
+          </div>
+          <span className="type-label shrink-0 whitespace-nowrap uppercase text-muted-foreground">Brand Guidelines</span>
         </a>
       </header>
 
       <div className={`pointer-events-none sticky top-[max(0.5rem,env(safe-area-inset-top))] z-50 mx-auto w-[calc(100%-2rem)] max-w-lg py-2 transition-[translate,opacity] duration-200 motion-reduce:transition-none lg:hidden ${showSelector ? "translate-y-0 opacity-100" : "-translate-y-[calc(100%+2rem)] opacity-0"}`}>
         {open && <div className="pointer-events-auto absolute top-0 left-1/2 h-dvh w-screen -translate-x-1/2 bg-foreground/30" onClick={() => setOpen(false)} aria-hidden="true" />}
         <div className="relative isolate">
-          <div className={`relative isolate overflow-hidden rounded-lg bg-primary shadow-md ${showSelector ? "pointer-events-auto" : ""}`}>
+          <div className={`relative isolate overflow-hidden rounded-lg bg-primary shadow-[0_6px_20px_rgb(0_0_0/0.32)] ${showSelector ? "pointer-events-auto" : ""}`}>
             <button
               ref={buttonRef}
               type="button"
@@ -98,7 +100,7 @@ export function MobileNav() {
               <span className="min-w-0 flex-1 text-left font-heading text-base font-bold">{current.label}</span>
               {open ? <X className="size-4 shrink-0" aria-hidden="true" /> : <ChevronDown className="size-4 shrink-0" aria-hidden="true" />}
             </button>
-            <div className="h-1 bg-primary-foreground/20" role="progressbar" aria-label="Reading progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress * 100)}>
+            <div className="h-1 bg-black/20" role="progressbar" aria-label="Reading progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress * 100)}>
               <div className="h-full bg-secondary transition-[width] duration-150 motion-reduce:transition-none" style={{ width: `${progress * 100}%` }} />
             </div>
           </div>
