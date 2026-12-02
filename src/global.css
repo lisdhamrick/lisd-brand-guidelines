@@ -43,6 +43,8 @@
 
   --ds-font-futura: "futura-pt", sans-serif;
   --ds-font-source-serif-4: "Noto Serif", serif;
+  --ds-font-Noto-Serif: "Noto Serif", serif;
+  --ds-front-Noto-Serif-Italic: "Noto Serif Italic", serif;
 }
 @theme inline {
   --color-background: var(--background);
@@ -94,7 +96,7 @@
   --text-body--letter-spacing: normal;
   --font-body: var(--ds-font-source-serif-4);
   --font-style-body: normal;
-  --font-italic-body: var(--ds-font-source-serif-4-italic);
+  --font-italic-body: var(--ds-front-Noto-Serif-Italic);
   --text-caption: 0.8125rem;
   --text-caption--line-height: 1.2;
   --text-caption--letter-spacing: 0.05em;
