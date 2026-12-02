@@ -464,3 +464,12 @@
     font-weight: var(--font-weight-label);
   }
 }
+
+/* Adobe publishes Futura PT Bold separately from the main family's 700 face. */
+@layer utilities {
+  .type-display,
+  .type-heading,
+  .font-bold:is(.font-display, .font-heading, .font-label) {
+    font-family: "futura-pt-bold", var(--ds-font-futura);
+  }
+}
