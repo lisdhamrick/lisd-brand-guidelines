@@ -41,7 +41,7 @@
   --ds-space-xl: 2.5rem;
   --ds-space-xs: 0.25rem;
 
-  --ds-font-futura: "Futura PT", sans-serif;
+  --ds-font-futura: "futura-pt", "Futura PT", sans-serif;
   --ds-font-source-serif-4: "Noto Serif", serif;
 }
 @theme inline {

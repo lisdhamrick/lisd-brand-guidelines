@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react"
 import { ChevronDown, X } from "lucide-react"
 import { SECTIONS } from "./sections"
-import { Wordmark } from "./Wordmark"
+import { assetPath } from "../../lib/assetPath"
 
 /** Sticky header for screens below `lg`: shows the current section, scroll progress, and a jump menu. */
 export function MobileNav() {
@@ -63,7 +63,7 @@ export function MobileNav() {
     <header ref={headerRef} className="sticky top-0 z-50 border-b border-border bg-background lg:hidden" data-oid="f3964978c7" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true" data-oid-text-editable="false" data-oid-text-source="element:div|element:div|expression:5c3db5b4f7b7">
       <div className="flex items-center justify-between gap-ds-md px-ds-md py-ds-sm" data-oid="1caec4b1c0">
         <a href="#intro" onClick={jumpTo("intro")} className="block shrink-0" aria-label="Back to top" data-oid="998f45642a">
-          <Wordmark className="h-7" />
+          <img src={assetPath("mercury-attachments/lisd-rose-gold2.svg")} alt="" width={32} height={32} className="block" />
         </a>
         <button
           type="button"
@@ -73,7 +73,7 @@ export function MobileNav() {
           className="flex min-w-0 items-center gap-ds-sm rounded-md bg-primary px-ds-md py-ds-sm text-primary-foreground transition-colors hover:bg-accent-foreground aria-expanded:bg-foreground" data-oid="a0afe64aeb" data-oid-text-editable="false" data-oid-text-source="element:span|element:span|expression:d67934bf6c3f"
         >
           <span className="type-caption shrink-0 tabular-nums text-secondary" data-oid="0509dbe59c" data-oid-text-editable="false" data-oid-text-source="expression:28b89fb4f475|text">{current.number} / 07</span>
-          <span className="truncate font-heading text-[0.875rem] font-semibold" data-oid="a19bb36eea">{current.label}</span>
+          <span className="text-left leading-tight font-heading text-[0.875rem] font-semibold" data-oid="a19bb36eea">{current.label}</span>
           {open ? <X className="h-4 w-4 shrink-0" data-oid="910d5898e3" /> : <ChevronDown className="h-4 w-4 shrink-0" data-oid="8c8c65b2d5" />}
         </button>
       </div>
