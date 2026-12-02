@@ -8,7 +8,9 @@ export function MobileNav() {
   const [active, setActive] = useState<string>("intro")
   const [progress, setProgress] = useState(0)
   const [open, setOpen] = useState(false)
-  const [visible, setVisible] = useState(true)
+  const [visible, setVisible] = useState(false)
+  const mastheadRef = useRef<HTMLElement>(null)
+  const selectorRef = useRef<HTMLDivElement>(null)
   const buttonRef = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
@@ -24,15 +26,14 @@ export function MobileNav() {
       if (el) observer.observe(el)
     })
 
-    let lastScrollY = Math.max(0, window.scrollY)
     const onScroll = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight
       const scrollY = Math.max(0, Math.min(max, window.scrollY))
       setProgress(max > 0 ? scrollY / max : 0)
-      if (scrollY <= 64 || Math.abs(scrollY - lastScrollY) >= 8) {
-        setVisible(scrollY <= 64 || scrollY < lastScrollY)
-        lastScrollY = scrollY
-      }
+      const masthead = mastheadRef.current?.getBoundingClientRect()
+      const pastMasthead = Boolean(masthead && masthead.height > 0 && masthead.bottom <= 0)
+      setVisible(pastMasthead)
+      if (!pastMasthead) setOpen(false)
     }
     onScroll()
     window.addEventListener("scroll", onScroll, { passive: true })
@@ -52,8 +53,15 @@ export function MobileNav() {
         buttonRef.current?.focus({ preventScroll: true })
       }
     }
+    const onOutsidePress = (e: PointerEvent) => {
+      if (e.target instanceof Node && !selectorRef.current?.contains(e.target)) setOpen(false)
+    }
     window.addEventListener("keydown", onKey)
-    return () => window.removeEventListener("keydown", onKey)
+    document.addEventListener("pointerdown", onOutsidePress)
+    return () => {
+      window.removeEventListener("keydown", onKey)
+      document.removeEventListener("pointerdown", onOutsidePress)
+    }
   }, [open])
 
   const jumpTo = (id: string) => (e: React.MouseEvent<HTMLAnchorElement>) => {
@@ -73,7 +81,7 @@ export function MobileNav() {
 
   return (
     <>
-      <header className="border-b border-border bg-background px-ds-md py-4 lg:hidden" data-oid="f3964978c7">
+      <header ref={mastheadRef} className="border-b border-border bg-background px-ds-md py-4 lg:hidden" data-oid="f3964978c7">
         <a href="#intro" onClick={jumpTo("intro")} className="mx-auto flex max-w-lg items-center gap-3" aria-label="Leander ISD Brand Guidelines" data-oid="998f45642a">
           <div className="w-28 min-w-0 shrink sm:w-36">
             <Wordmark className="h-auto! w-full!" />
@@ -82,10 +90,13 @@ export function MobileNav() {
         </a>
       </header>
 
-      <div className={`pointer-events-none sticky top-[max(0.5rem,env(safe-area-inset-top))] z-50 mx-auto w-[calc(100%-2rem)] max-w-lg py-2 transition-[translate,opacity] duration-200 motion-reduce:transition-none lg:hidden ${showSelector ? "translate-y-0 opacity-100" : "-translate-y-[calc(100%+2rem)] opacity-0"}`}>
-        {open && <div className="pointer-events-auto absolute top-0 left-1/2 h-dvh w-screen -translate-x-1/2 bg-foreground/30" onClick={() => setOpen(false)} aria-hidden="true" />}
-        <div className="relative isolate">
-          <div className={`relative isolate overflow-hidden rounded-lg bg-primary shadow-[0_6px_20px_rgb(0_0_0/0.32)] ${showSelector ? "pointer-events-auto" : ""}`}>
+      <div className="pointer-events-none sticky top-[calc(1rem+env(safe-area-inset-top,0px))] z-50 h-0 lg:hidden">
+        <div
+          ref={selectorRef}
+          aria-hidden={!showSelector}
+          className={`relative isolate mx-auto w-[calc(100%-2rem)] max-w-lg transition-[translate,opacity,visibility] duration-200 motion-reduce:transition-none ${showSelector ? "visible translate-y-0 opacity-100" : "invisible translate-y-2 opacity-0"}`}
+        >
+          <div className={`relative isolate overflow-hidden rounded-t-lg bg-primary shadow-[0_6px_20px_rgb(0_0_0/0.32)] ${showSelector ? "pointer-events-auto" : ""} ${open ? "" : "rounded-b-lg"}`}>
             <button
               ref={buttonRef}
               type="button"
@@ -113,7 +124,7 @@ export function MobileNav() {
           >
             <div className="min-h-0 overflow-hidden">
               <div className="max-h-[65dvh] overflow-y-auto px-4 pb-2">
-                <ul className="flex flex-col" data-oid="bc090c7a34">
+                <ul className="flex flex-col divide-y divide-primary-foreground/15" data-oid="bc090c7a34">
                   {SECTIONS.map((s, index) => (
                     <li key={s.id} data-oid="72f1e09c1a" data-oid-shared="true" data-oid-instance-targetable="true">
                       <a
@@ -122,7 +133,7 @@ export function MobileNav() {
                         onClick={jumpTo(s.id)}
                         tabIndex={open ? 0 : -1}
                         aria-current={active === s.id ? "true" : undefined}
-                        className="flex items-center gap-ds-md border-b border-primary-foreground/15 px-ds-sm py-ds-md font-heading text-[1.125rem] font-bold text-primary-foreground transition-colors hover:text-secondary aria-[current=true]:text-secondary" data-oid="823f2a4fdd" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="element:span|expression:b66d107c5223|expression:8a0cb4bd42f2"
+                        className="flex items-center gap-ds-md px-ds-sm py-ds-md font-heading text-[1.125rem] font-bold text-primary-foreground transition-colors hover:text-secondary aria-[current=true]:text-secondary" data-oid="823f2a4fdd" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="element:span|expression:b66d107c5223|expression:8a0cb4bd42f2"
                       >
                         <span className="type-caption tabular-nums text-primary-foreground/60" data-oid="552da9a4ed" data-oid-shared="true" data-oid-instance-targetable="true">{s.number}</span>
                         {s.label}

@@ -54,7 +54,7 @@ export function HeroSection() {
             }} data-oid="5f7d89de18" />
             
           </div>
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-primary to-transparent to-65% xl:bg-gradient-to-r xl:from-primary/60 xl:via-transparent xl:to-100%" data-oid="f59e643db8" />
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-primary/60 to-transparent to-65% xl:bg-gradient-to-r xl:via-transparent xl:to-100%" data-oid="f59e643db8" />
           {/*<div className="absolute bottom-ds-2xl left-0 bg-secondary px-ds-lg py-ds-md text-secondary-foreground xl:-left-ds-2xl" data-oid="9dbfe3478d">
             <p className="type-label uppercase" data-oid="05dee4811f">Section 00</p>
             <p className="font-display text-[1.5rem] font-extrabold uppercase leading-tight" data-oid="47c503ccad">Start here</p>
