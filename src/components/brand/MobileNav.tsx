@@ -80,7 +80,7 @@ export function MobileNav() {
         </a>
       </header>
 
-      <div className={`pointer-events-none sticky top-[max(0.5rem,env(safe-area-inset-top))] z-50 mx-auto w-[calc(100%-2rem)] max-w-lg py-2 transition-[transform,opacity] duration-200 motion-reduce:transition-none lg:hidden ${showSelector ? "translate-y-0 opacity-100" : "-translate-y-[calc(100%+2rem)] opacity-0"}`}>
+      <div className={`pointer-events-none sticky top-[max(0.5rem,env(safe-area-inset-top))] z-50 mx-auto w-[calc(100%-2rem)] max-w-lg py-2 transition-[translate,opacity] duration-200 motion-reduce:transition-none lg:hidden ${showSelector ? "translate-y-0 opacity-100" : "-translate-y-[calc(100%+2rem)] opacity-0"}`}>
         {open && <div className="pointer-events-auto absolute top-0 left-1/2 h-dvh w-screen -translate-x-1/2 bg-foreground/30" onClick={() => setOpen(false)} aria-hidden="true" />}
         <div className="relative isolate">
           <div className={`relative isolate overflow-hidden rounded-lg bg-primary shadow-md ${showSelector ? "pointer-events-auto" : ""}`}>
