@@ -417,7 +417,7 @@
 
 @media (max-width: 1023px) {
   :root {
-    --mobile-nav-h: 81px;
+    --mobile-nav-h: calc(5rem + env(safe-area-inset-top, 0px));
   }
 
   section[id] {
