@@ -45,7 +45,7 @@ export function ExampleLightbox({ images, index, onChange, onClose }: {
       <div className="flex items-start justify-between gap-ds-md">
         <div className="min-w-0">
           <p className="font-label text-xs uppercase tracking-widest text-white/70">{index + 1} / {images.length}</p>
-          <h3 id={titleId} className="mt-ds-xs font-heading text-xl font-bold sm:text-2xl">{image.title}</h3>
+          <h3 id={titleId} className="mt-ds-xs font-heading text-xl extrabold sm:text-2xl">{image.title}</h3>
         </div>
         <button type="button" autoFocus onClick={onClose} aria-label="Close image viewer" className={control}><X aria-hidden="true" className="h-5 w-5" /></button>
       </div>

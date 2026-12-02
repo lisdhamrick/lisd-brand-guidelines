@@ -79,7 +79,7 @@ export function PhotographySection() {
           </figure>
           <div className="md:col-span-4 flex items-center gap-ds-lg rounded-lg bg-primary p-ds-md sm:p-ds-xl" data-oid="f94e681715">
             <p className="font-display text-[clamp(2.25rem,8vw,4rem)] font-extrabold leading-none text-secondary" data-oid="26c6bf0cf6">“</p>
-            <p className="font-heading text-[1.5rem] font-bold leading-tight text-primary-foreground" data-oid="05d232ff33">If it doesn’t look like a Tuesday at one of our schools, it doesn’t belong in our brand.</p>
+            <p className="font-heading text-[1.5rem] extrabold leading-tight text-primary-foreground" data-oid="05d232ff33">If it doesn’t look like a Tuesday at one of our schools, it doesn’t belong in our brand.</p>
           </div>
         </div>
       </div>

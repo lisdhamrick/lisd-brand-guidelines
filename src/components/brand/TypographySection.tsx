@@ -3,10 +3,10 @@ import { useState } from "react"
 type Style = "display" | "heading" | "body" | "label"
 
 const STYLE_META: Record<Style, { family: string; print: string; weight: string }> = {
-  display: { family: "font-display font-bold uppercase tracking-[-0.035em] leading-[0.95]", print: "Futura PT Bold", weight: "Futura PT Bold 700" },
-  heading: { family: "font-heading font-bold tracking-[-0.02em] leading-[1.15]", print: "Futura PT Bold", weight: "Futura PT Bold 700" },
+  display: { family: "font-display extrabold uppercase tracking-[-0.035em] leading-[0.95]", print: "Futura PT Bold", weight: "Futura PT Extra Bold 800" },
+  heading: { family: "font-heading extrabold tracking-[-0.02em] leading-[1.15]", print: "Futura PT Bold", weight: "Futura PT Extra Bold 800" },
   body: { family: "font-body font-normal leading-[1.65]", print: "Noto Serif Regular", weight: "Noto Serif Regular 400" },
-  label: { family: "font-label font-semibold uppercase tracking-[0.08em] leading-[1.3]", print: "Futura PT Demi", weight: "Futura PT Demi 600" },
+  label: { family: "font-label bold uppercase tracking-[0.08em] leading-[1.3]", print: "Futura PT Demi", weight: "Futura PT Bold 700" },
 }
 
 export function TypographySection() {
@@ -16,7 +16,7 @@ export function TypographySection() {
 
   return (
     <section id="typography" className="relative overflow-hidden bg-foreground px-ds-md sm:px-ds-xl py-ds-3xl text-background xl:px-ds-3xl" data-oid="2e130460f6" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
-      <div className="pointer-events-none absolute -right-24 top-ds-md sm:p-ds-xl select-none font-display text-[28rem] font-bold leading-none text-background/5" data-oid="6aa5c10a3e">Aa</div>
+      <div className="pointer-events-none absolute -right-24 top-ds-md sm:p-ds-xl select-none font-display text-[28rem] extrabold leading-none text-background/5" data-oid="6aa5c10a3e">Aa</div>
       <div className="relative" data-oid="d261227a0a">
         <p className="type-label uppercase text-secondary" data-oid="a9652e37e2">04 — Typography</p>
         <h2 className="type-display mt-ds-md text-[clamp(2.25rem,8vw,4rem)] uppercase" data-oid="46d91b560d">Bold Headings &amp; Clear Paragraphs</h2>
@@ -27,10 +27,10 @@ export function TypographySection() {
         <div className="mt-ds-2xl grid grid-cols-1 gap-ds-lg xl:grid-cols-2" data-oid="91c623d38a">
           <div className="rounded-lg border border-background/15 p-ds-md sm:p-ds-xl" data-oid="3cae886adf">
             <p className="type-label uppercase text-secondary" data-oid="9d701e917c">Headlines</p>
-            <p className="mt-ds-md font-display text-[clamp(5rem,18vw,9rem)] font-bold leading-none tracking-[-0.04em]" data-oid="c37192f2bd">Aa</p>
+            <p className="mt-ds-md font-display text-[clamp(5rem,18vw,9rem)] extrabold leading-none tracking-[-0.04em]" data-oid="c37192f2bd">Aa</p>
             <h3 className="type-heading mt-ds-md" data-oid="d43e1cd7ed">Futura PT Bold</h3>
             <p className="type-caption mt-ds-xs text-background/60" data-oid="f426fa7d38">Google Workspace: Geologica ExtraBold</p>
-            <p className="mt-ds-lg break-all font-display text-[1.5rem] font-bold tracking-[0.04em]" data-oid="e80ca4f947">ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789</p>
+            <p className="mt-ds-lg break-all font-display text-[1.5rem] extrabold tracking-[0.04em]" data-oid="e80ca4f947">ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789</p>
           </div>
           <div className="rounded-lg border border-background/15 p-ds-md sm:p-ds-xl" data-oid="d80f4d5b83">
             <p className="type-label uppercase text-secondary" data-oid="5e81f5b22f">Body Copy</p>
@@ -87,12 +87,12 @@ export function TypographySection() {
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="1df865a8d5">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="8575779e97">Display</p>
               <p className="type-display md:col-span-7 text-[clamp(2rem,7vw,5rem)] uppercase" data-oid="15a097c888">For Every Student. Always.</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="031cd51183">80px · 700 · 0.95</p>
+              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="031cd51183">up to 80px · 800 · 0.95</p>
             </div>
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="3c95d87001">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="aa230b0a2c">Heading</p>
               <p className="type-heading md:col-span-7" data-oid="4a36be36fb">Critical and Creative Thinkers</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="39726472d3">32px · 700 · 1.15</p>
+              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="39726472d3">32px · 800 · 1.15</p>
             </div>
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="8b48c1a5de">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="aa65271ae0">Body</p>
@@ -102,12 +102,12 @@ export function TypographySection() {
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="c9097ab7a3">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="16e4237bc7">Label</p>
               <p className="type-label md:col-span-7 uppercase" data-oid="3894a7fcb6">Athletics · Fine Arts · Academics</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="dee8bf0d99">13px · 600 · +8%</p>
+              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="dee8bf0d99">13px · 700 · +8%</p>
             </div>
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="2d6253b50c">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="660f00a511">Caption</p>
               <p className="type-caption md:col-span-7" data-oid="5e4b0dbfeb">Photo: Students at a district STEM night.</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="a9a508d7b0">12px · 400 · 1.45</p>
+              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="a9a508d7b0">13px · 700 · 1.3</p>
             </div>
           </div>
         </div>

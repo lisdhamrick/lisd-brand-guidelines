@@ -36,7 +36,7 @@ export function LogoMisuse() {
               <img src={assetPath(`examples/logo-misuse/${id}.svg`)} alt={`Incorrect use: ${description}`} width={800} height={440} loading="lazy" className="block h-auto w-full" />
             </button>
             <div className="border-t-4 border-destructive p-ds-lg">
-              <h4 className="flex items-start gap-ds-sm font-heading text-xl font-bold text-foreground"><X aria-hidden="true" className="mt-1 h-5 w-5 shrink-0 text-destructive" />{title}</h4>
+              <h4 className="flex items-start gap-ds-sm font-heading text-xl extrabold text-foreground"><X aria-hidden="true" className="mt-1 h-5 w-5 shrink-0 text-destructive" />{title}</h4>
               <p className="type-caption mt-ds-sm text-muted-foreground">{description}</p>
             </div>
           </li>

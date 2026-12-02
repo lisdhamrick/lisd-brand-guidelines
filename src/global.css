@@ -119,10 +119,10 @@
   --font-sans: var(--font-body);
 
   --font-weight-body: 400;
-  --font-weight-caption: 600;
-  --font-weight-display: 700;
-  --font-weight-heading: 700;
-  --font-weight-label: 600;
+  --font-weight-caption: 700;
+  --font-weight-display: 800;
+  --font-weight-heading: 800;
+  --font-weight-label: 700;
 
   --animate-accordion-down: accordion-down 0.2s ease-out;
   --animate-accordion-up: accordion-up 0.2s ease-out;
