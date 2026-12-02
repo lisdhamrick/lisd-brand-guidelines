@@ -120,6 +120,7 @@
 
   --font-sans: var(--font-body);
 
+  --font-weight-light: 300;
   --font-weight-body: 400;
   --font-weight-caption: 700;
   --font-weight-display: 700;
@@ -476,6 +477,9 @@
     letter-spacing: var(--text-label--letter-spacing);
     font-style: var(--font-style-label);
     font-weight: var(--font-weight-label);
+  }
+  .type-light {
+    font-weight: var(--font-weight-light);
   }
 }
 
