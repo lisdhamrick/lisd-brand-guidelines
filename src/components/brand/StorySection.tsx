@@ -3,7 +3,7 @@ export function StorySection() {
     <section id="story" className="relative scroll-mt-0 border-b border-border bg-background px-ds-xl py-ds-3xl xl:px-ds-3xl" data-oid="53361f3264" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <div className="grid grid-cols-1 gap-ds-2xl xl:grid-cols-12" data-oid="fe705d94ae">
         <div className="xl:col-span-4" data-oid="ccc49b843d">
-          <p className="type-label uppercase text-primary" data-oid="705f861120">01 — Our Story</p>
+          <p className="type-label uppercase text-primary" data-oid="705f861120">02 — Our Story</p>
           <h2 className="type-display mt-ds-md text-[4rem] uppercase text-foreground" data-oid="2d95ead4b8">Why the Brand Matters</h2>
           <div className="mt-ds-lg h-2 w-24 bg-secondary" data-oid="0b595b4a06" />
         </div>

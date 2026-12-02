@@ -97,7 +97,7 @@ export function LogoSection() {
     <section id="logo" className="bg-muted/40 px-ds-xl py-ds-3xl xl:px-ds-3xl" data-oid="cf8cbf8254" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <div className="flex flex-col items-start gap-ds-lg" data-oid="077d296cdb">
         <div data-oid="0921281e8b">
-          <p className="type-label uppercase text-primary" data-oid="58d260e93a">03 — Logos</p>
+          <p className="type-label uppercase text-primary" data-oid="58d260e93a">04 — Logos</p>
           <h2 className="type-display mt-ds-md text-[clamp(2.25rem,5vw,4rem)] uppercase text-foreground" data-oid="0fa11d030d">District Logos</h2>
         </div>
         <p className="type-body max-w-4xl text-muted-foreground" data-oid="3ce48cd788">

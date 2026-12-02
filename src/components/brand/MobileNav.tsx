@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react"
 import { ChevronDown, X } from "lucide-react"
-import { SECTIONS } from "./sections"
+import { SECTIONS, sectionNumber } from "./sections"
 import { assetPath } from "../../lib/assetPath"
 
 /** Sticky header for screens below `lg`: shows the current section, scroll progress, and a jump menu. */
@@ -56,36 +56,37 @@ export function MobileNav() {
     history.replaceState(null, "", `#${id}`)
   }
 
+  const floating = new URLSearchParams(window.location.search).get("mobile-header") === "floating"
   const current = SECTIONS.find((s) => s.id === active) ?? SECTIONS[0]
   const currentIndex = SECTIONS.findIndex((s) => s.id === current.id)
 
   return (
-    <header ref={headerRef} className="sticky top-0 z-50 border-b border-border bg-background lg:hidden" data-oid="f3964978c7" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true" data-oid-text-editable="false" data-oid-text-source="element:div|element:div|expression:5c3db5b4f7b7">
-      <div className="flex items-center justify-between gap-ds-md px-ds-md py-ds-sm" data-oid="1caec4b1c0">
-        <a href="#intro" onClick={jumpTo("intro")} className="block shrink-0" aria-label="Back to top" data-oid="998f45642a">
-          <img src={assetPath("mercury-attachments/lisd-rose-gold2.svg")} alt="" width={32} height={32} className="block" />
+    <header ref={headerRef} className={`sticky top-0 z-50 flex flex-col border-b lg:hidden ${floating ? "pointer-events-none border-transparent" : "border-border bg-background"}`} data-oid="f3964978c7" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true" data-oid-text-editable="false" data-oid-text-source="element:div|element:div|expression:5c3db5b4f7b7">
+      <div className="flex items-center justify-between gap-ds-md px-ds-md py-3" data-oid="1caec4b1c0">
+        <a href="#intro" onClick={jumpTo("intro")} className="pointer-events-auto block shrink-0" aria-label="Back to top" data-oid="998f45642a">
+          <img src={assetPath("mercury-attachments/lisd-rose-gold2.svg")} alt="" width={52} height={52} className={floating ? "block drop-shadow-md" : "block"} />
         </a>
         <button
           type="button"
           aria-expanded={open}
           aria-controls="mobile-section-menu"
           onClick={() => setOpen((o) => !o)}
-          className="flex min-w-0 items-center gap-ds-sm rounded-md bg-primary px-ds-md py-ds-sm text-primary-foreground transition-colors hover:bg-accent-foreground aria-expanded:bg-foreground" data-oid="a0afe64aeb" data-oid-text-editable="false" data-oid-text-source="element:span|element:span|expression:d67934bf6c3f"
+          className="pointer-events-auto flex min-w-0 items-center gap-ds-sm rounded-md bg-primary px-ds-md py-ds-sm text-primary-foreground transition-colors hover:bg-accent-foreground aria-expanded:bg-foreground" data-oid="a0afe64aeb" data-oid-text-editable="false" data-oid-text-source="element:span|element:span|expression:d67934bf6c3f"
         >
-          <span className="type-caption shrink-0 tabular-nums text-secondary" data-oid="0509dbe59c" data-oid-text-editable="false" data-oid-text-source="expression:28b89fb4f475|text">{current.number} / 07</span>
+          <span className="type-caption shrink-0 tabular-nums text-secondary" data-oid="0509dbe59c" data-oid-text-editable="false" data-oid-text-source="expression:28b89fb4f475|text">{current.number} / {sectionNumber(SECTIONS.length - 1)}</span>
           <span className="text-left leading-tight font-heading text-[0.875rem] font-semibold" data-oid="a19bb36eea">{current.label}</span>
           {open ? <X className="h-4 w-4 shrink-0" data-oid="910d5898e3" /> : <ChevronDown className="h-4 w-4 shrink-0" data-oid="8c8c65b2d5" />}
         </button>
       </div>
 
-      <div className="h-1 w-full bg-muted" role="progressbar" aria-label="Reading progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress * 100)} data-oid="82d1f718b5">
-        <div className="h-full bg-secondary transition-[width] duration-150" style={{ width: `${progress * 100}%` }} data-oid="f73a71b342" data-oid-style-dynamic="width" />
+      <div className={`h-1 w-full ${floating ? "order-first bg-foreground/10" : "bg-muted"}`} role="progressbar" aria-label="Reading progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress * 100)} data-oid="82d1f718b5">
+        <div className="h-full bg-secondary transition-[width] duration-150" style={{ width: `${progress * 100}%`}} data-oid="f73a71b342" data-oid-style-dynamic="width" />
       </div>
 
       {open && (
         <>
-          <div className="pointer-events-auto fixed inset-0 top-[var(--mobile-nav-h,4.5rem)] z-40 bg-foreground/40" onClick={() => setOpen(false)} aria-hidden="true" data-oid="07d17fe29f" />
-          <nav id="mobile-section-menu" aria-label="Guideline sections" className="absolute inset-x-0 top-full z-50 max-h-[70vh] overflow-y-auto border-b-4 border-secondary bg-primary px-ds-md py-ds-md shadow-lg" data-oid="ea16ca23c1">
+          <div className="pointer-events-auto fixed inset-0 top-[var(--mobile-nav-h)] z-40 bg-foreground/40" onClick={() => setOpen(false)} aria-hidden="true" data-oid="07d17fe29f" />
+          <nav id="mobile-section-menu" aria-label="Guideline sections" className="pointer-events-auto absolute inset-x-0 top-full z-50 max-h-[70vh] overflow-y-auto border-b-4 border-secondary bg-primary px-ds-md py-ds-md shadow-lg" data-oid="ea16ca23c1">
             <p className="type-label px-ds-sm uppercase text-secondary" data-oid="ec005206e3">Brand Guidelines · 2026</p>
             <ul className="mt-ds-sm flex flex-col" data-oid="bc090c7a34">
               {SECTIONS.map((s, index) => (

@@ -416,8 +416,12 @@
 }
 
 @media (max-width: 1023px) {
+  :root {
+    --mobile-nav-h: 81px;
+  }
+
   section[id] {
-    scroll-margin-top: 4.5rem;
+    scroll-margin-top: var(--mobile-nav-h);
   }
 }
 

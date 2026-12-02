@@ -31,7 +31,7 @@ export function ColorSection() {
     <section id="color" className="bg-background px-ds-xl py-ds-3xl xl:px-ds-3xl" data-oid="ad3db87488" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <div className="flex flex-wrap items-end justify-between gap-ds-lg" data-oid="cff3f95917">
         <div data-oid="206c545e25">
-          <p className="type-label uppercase text-primary" data-oid="b4e87f42b3">02 — Color</p>
+          <p className="type-label uppercase text-primary" data-oid="b4e87f42b3">03 — Color</p>
           <h2 className="type-display mt-ds-md text-[clamp(2.25rem,5vw,4rem)] uppercase text-foreground" data-oid="d70281e95a">Blue Builds Trust. Unigold Brings Energy.</h2>
           <p className="type-body mt-ds-md max-w-2xl text-muted-foreground" data-oid="d43510e623">
             LISD Blue is our dominant color. LISD Unigold is a sharp accent — use it to point, highlight and celebrate, never as a background for long text. Click any swatch below to copy its value, or switch between HEX, RGB and CMYK values.

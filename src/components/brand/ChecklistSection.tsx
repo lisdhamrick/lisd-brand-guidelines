@@ -21,7 +21,7 @@ export function ChecklistSection() {
     <section id="checklist" className="bg-primary px-ds-xl py-ds-3xl text-primary-foreground xl:px-ds-3xl" data-oid="59bb3bd6c6" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <div className="grid grid-cols-1 gap-ds-2xl xl:grid-cols-12" data-oid="70c145f669">
         <div className="xl:col-span-5" data-oid="fd3d799450">
-          <p className="type-label uppercase text-secondary" data-oid="f8e36d5050">06 — Checklist &amp; Resources</p>
+          <p className="type-label uppercase text-secondary" data-oid="f8e36d5050">07 — Checklist &amp; Resources</p>
           <h2 className="type-display mt-ds-md text-[4rem] uppercase" data-oid="62c8d64c6d">Before you hit send</h2>
           <p className="type-body mt-ds-lg text-primary-foreground/80" data-oid="95ee6c862b">Run through these checks before anything goes to print, social media or the website. Completion is a quality check, not a substitute for Communications approval when one is required.</p>
           <div className="mt-ds-2xl" data-oid="2099fd82f2">
