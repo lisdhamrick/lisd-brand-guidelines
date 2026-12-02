@@ -73,7 +73,7 @@ export function MobileNav() {
           className="flex min-w-0 items-center gap-ds-sm rounded-md bg-primary px-ds-md py-ds-sm text-primary-foreground transition-colors hover:bg-accent-foreground aria-expanded:bg-foreground" data-oid="a0afe64aeb" data-oid-text-editable="false" data-oid-text-source="element:span|element:span|expression:d67934bf6c3f"
         >
           <span className="type-caption shrink-0 tabular-nums text-secondary" data-oid="0509dbe59c" data-oid-text-editable="false" data-oid-text-source="expression:28b89fb4f475|text">{current.number} / 07</span>
-          <span className="text-left leading-tight font-heading text-[0.875rem] bold" data-oid="a19bb36eea">{current.label}</span>
+          <span className="text-left leading-tight font-heading text-[0.875rem] font-semibold" data-oid="a19bb36eea">{current.label}</span>
           {open ? <X className="h-4 w-4 shrink-0" data-oid="910d5898e3" /> : <ChevronDown className="h-4 w-4 shrink-0" data-oid="8c8c65b2d5" />}
         </button>
       </div>
@@ -95,7 +95,7 @@ export function MobileNav() {
                     data-index={index}
                     onClick={jumpTo(s.id)}
                     aria-current={active === s.id ? "true" : undefined}
-                    className="flex items-center gap-ds-md border-b border-primary-foreground/15 px-ds-sm py-ds-md font-heading text-[1.125rem] extrabold text-primary-foreground transition-colors hover:text-secondary aria-[current=true]:text-secondary" data-oid="823f2a4fdd" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="element:span|expression:b66d107c5223|expression:8a0cb4bd42f2"
+                    className="flex items-center gap-ds-md border-b border-primary-foreground/15 px-ds-sm py-ds-md font-heading text-[1.125rem] font-bold text-primary-foreground transition-colors hover:text-secondary aria-[current=true]:text-secondary" data-oid="823f2a4fdd" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="element:span|expression:b66d107c5223|expression:8a0cb4bd42f2"
                   >
                     <span className="type-caption tabular-nums text-primary-foreground/60" data-oid="552da9a4ed" data-oid-shared="true" data-oid-instance-targetable="true">{s.number}</span>
                     {s.label}

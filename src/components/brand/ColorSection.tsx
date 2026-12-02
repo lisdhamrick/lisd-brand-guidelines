@@ -51,8 +51,8 @@ export function ColorSection() {
           <span className="type-label uppercase text-secondary" data-oid="9c14fa203c">Primary</span>
           <span className="flex items-end justify-between gap-ds-md" data-oid="6e08659298">
             <span className="flex flex-col" data-oid="684515ce80">
-              <span className="font-display text-[3.5rem] extrabold uppercase leading-none tracking-[-0.03em]" data-oid="9146fed45e">LISD Blue</span>
-              <span className="mt-ds-sm font-label text-[1.125rem] bold tabular-nums" data-oid="278b17d673">{value("blue")}</span>
+              <span className="font-display text-[3.5rem] font-bold uppercase leading-none tracking-[-0.03em]" data-oid="9146fed45e">LISD Blue</span>
+              <span className="mt-ds-sm font-label text-[1.125rem] font-semibold tabular-nums" data-oid="278b17d673">{value("blue")}</span>
             </span>
             <Copy className="h-6 w-6 opacity-60 group-hover:opacity-100" data-oid="b45a29a9aa" />
           </span>
@@ -61,23 +61,23 @@ export function ColorSection() {
           <span className="type-label uppercase" data-oid="885994bf5f">Accent</span>
           <span className="flex items-end justify-between" data-oid="ee95611400">
             <span className="flex flex-col" data-oid="a11cc914bd">
-              <span className="font-display text-[2rem] extrabold uppercase leading-none" data-oid="552845b6d9">LISD Unigold</span>
-              <span className="mt-ds-xs font-label text-[1rem] bold tabular-nums" data-oid="d8415b5643">{value("gold")}</span>
+              <span className="font-display text-[2rem] font-bold uppercase leading-none" data-oid="552845b6d9">LISD Unigold</span>
+              <span className="mt-ds-xs font-label text-[1rem] font-semibold tabular-nums" data-oid="d8415b5643">{value("gold")}</span>
             </span>
             <Copy className="h-5 w-5 opacity-60 group-hover:opacity-100" data-oid="d0bb7e856b" />
           </span>
         </button>
         <div className="grid grid-cols-3 gap-ds-md md:col-span-2" data-oid="1eb300c58b">
           <button type="button" onClick={() => copy("black")} className="flex flex-col justify-end rounded-lg bg-foreground p-ds-md text-left text-background transition-transform hover:-translate-y-1" data-oid="47761cca3b">
-            <span className="font-label text-[0.9375rem] extrabold" data-oid="cb78838da0">Black</span>
+            <span className="font-label text-[0.9375rem] font-bold" data-oid="cb78838da0">Black</span>
             <span className="type-caption break-all tabular-nums opacity-80" data-oid="a5de7817a4">{value("black")}</span>
           </button>
           <button type="button" onClick={() => copy("white")} className="flex flex-col justify-end rounded-lg border border-border bg-background p-ds-md text-left text-foreground transition-transform hover:-translate-y-1" data-oid="c92e79154e">
-            <span className="font-label text-[0.9375rem] extrabold" data-oid="7beb32889d">White</span>
+            <span className="font-label text-[0.9375rem] font-bold" data-oid="7beb32889d">White</span>
             <span className="type-caption break-all tabular-nums text-muted-foreground" data-oid="29ecd50f14">{value("white")}</span>
           </button>
           <button type="button" onClick={() => copy("gray")} className="flex flex-col justify-end rounded-lg bg-chart-4 p-ds-md text-left text-foreground transition-transform hover:-translate-y-1" data-oid="9d9bce7305">
-            <span className="font-label text-[0.9375rem] extrabold" data-oid="9f2b538f66">Cool Gray</span>
+            <span className="font-label text-[0.9375rem] font-bold" data-oid="9f2b538f66">Cool Gray</span>
             <span className="type-caption break-all tabular-nums" data-oid="33d0385273">{value("gray")}</span>
           </button>
         </div>
@@ -89,7 +89,7 @@ export function ColorSection() {
         <div className="mt-ds-md grid grid-cols-1 gap-ds-md sm:grid-cols-2">
           {(["deepGold", "brightYellow"] as const).map((key) => (
             <button key={key} type="button" onClick={() => copy(key)} className="group flex items-center justify-between rounded-lg border border-border bg-background p-ds-md text-left transition-transform hover:-translate-y-1">
-              <span className="flex items-center gap-ds-md"><span className={`h-12 w-12 rounded-md ${key === "deepGold" ? "bg-[#FCB01A]" : "bg-[#FFCB0C]"}`} /><span><span className="font-heading extrabold text-foreground">{COLORS[key].name}</span><span className="type-caption block text-muted-foreground">{value(key)}</span></span></span>
+              <span className="flex items-center gap-ds-md"><span className={`h-12 w-12 rounded-md ${key === "deepGold" ? "bg-[#FCB01A]" : "bg-[#FFCB0C]"}`} /><span><span className="font-heading font-bold text-foreground">{COLORS[key].name}</span><span className="type-caption block text-muted-foreground">{value(key)}</span></span></span>
               <Copy className="h-5 w-5 text-muted-foreground group-hover:text-primary" />
             </button>
           ))}
@@ -101,27 +101,27 @@ export function ColorSection() {
         <p className="type-body mt-ds-xs text-muted-foreground" data-oid="a9e1a56f7a">Use high-contrast combinations for legible communications. Unigold is an accent, not a body-text color.</p>
         <div className="mt-ds-lg grid grid-cols-1 gap-ds-md md:grid-cols-5" data-oid="1a984a242b">
           <div className="rounded-lg bg-primary p-ds-lg" data-oid="d27f1af49a">
-            <p className="font-display text-[2rem] extrabold text-primary-foreground" data-oid="d79470b8c2">Aa</p>
+            <p className="font-display text-[2rem] font-bold text-primary-foreground" data-oid="d79470b8c2">Aa</p>
             <p className="type-label mt-ds-sm text-primary-foreground" data-oid="b7b29aa614">White on LISD Blue</p>
             <p className="type-caption mt-ds-xs inline-block rounded-sm bg-success px-ds-sm text-success-foreground" data-oid="9d382381c6">Good contrast</p>
           </div>
           <div className="rounded-lg bg-primary p-ds-lg" data-oid="a978b6fca9">
-            <p className="font-display text-[2rem] extrabold text-secondary" data-oid="87dacb3db7">Aa</p>
+            <p className="font-display text-[2rem] font-bold text-secondary" data-oid="87dacb3db7">Aa</p>
             <p className="type-label mt-ds-sm text-primary-foreground" data-oid="afb2393a44">Unigold on LISD Blue</p>
             <p className="type-caption mt-ds-xs inline-block rounded-sm bg-warning px-ds-sm text-warning-foreground" data-oid="0931537dc2">Large text only</p>
           </div>
           <div className="rounded-lg bg-secondary p-ds-lg" data-oid="4ee5c3b1f9">
-            <p className="font-display text-[2rem] extrabold text-secondary-foreground" data-oid="d6369de92f">Aa</p>
+            <p className="font-display text-[2rem] font-bold text-secondary-foreground" data-oid="d6369de92f">Aa</p>
             <p className="type-label mt-ds-sm text-secondary-foreground" data-oid="1029d270e5">Black on Unigold</p>
             <p className="type-caption mt-ds-xs inline-block rounded-sm bg-success px-ds-sm text-success-foreground" data-oid="941196bd82">Good contrast</p>
           </div>
           <div className="rounded-lg border border-border bg-background p-ds-lg" data-oid="6ee6ff3b4a">
-            <p className="font-display text-[2rem] extrabold text-chart-4" data-oid="08c2167449">Aa</p>
+            <p className="font-display text-[2rem] font-bold text-chart-4" data-oid="08c2167449">Aa</p>
             <p className="type-label mt-ds-sm text-foreground" data-oid="ed316aec21">Cool Gray on White</p>
             <p className="type-caption mt-ds-xs inline-block rounded-sm bg-warning px-ds-sm text-warning-foreground" data-oid="b104218bfd">Large text only</p>
           </div>
           <div className="rounded-lg border border-border bg-background p-ds-lg" data-oid="d2abad5f8d">
-            <p className="font-display text-[2rem] extrabold text-secondary" data-oid="96d020ee8e">Aa</p>
+            <p className="font-display text-[2rem] font-bold text-secondary" data-oid="96d020ee8e">Aa</p>
             <p className="type-label mt-ds-sm text-foreground" data-oid="8f01c5e9c2">Unigold on White</p>
             <p className="type-caption mt-ds-xs inline-block rounded-sm bg-warning px-ds-sm text-warning-foreground" data-oid="5408e19dfb">Large text only</p>
           </div>

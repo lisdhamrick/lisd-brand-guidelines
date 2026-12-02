@@ -30,27 +30,27 @@ export function VoiceSection() {
           {tab === "we-are" ? (
             <div className="mt-ds-xl grid grid-cols-1 gap-ds-md md:grid-cols-2" data-oid="e819fc93cb">
               <div className="flex items-center justify-between rounded-md bg-accent px-ds-lg py-ds-md" data-oid="eee36635b6">
-                <p className="font-heading text-[1.25rem] extrabold text-primary" data-oid="be9ce6f40d">Confident</p>
+                <p className="font-heading text-[1.25rem] font-bold text-primary" data-oid="be9ce6f40d">Confident</p>
                 <p className="type-caption text-muted-foreground" data-oid="dc2e950883">not boastful</p>
               </div>
               <div className="flex items-center justify-between rounded-md bg-accent px-ds-lg py-ds-md" data-oid="c70f5a6701">
-                <p className="font-heading text-[1.25rem] extrabold text-primary" data-oid="71e474a3ce">Warm</p>
+                <p className="font-heading text-[1.25rem] font-bold text-primary" data-oid="71e474a3ce">Warm</p>
                 <p className="type-caption text-muted-foreground" data-oid="9b824575ad">not casual</p>
               </div>
               <div className="flex items-center justify-between rounded-md bg-accent px-ds-lg py-ds-md" data-oid="d63a208194">
-                <p className="font-heading text-[1.25rem] extrabold text-primary" data-oid="e225f076d9">Clear</p>
+                <p className="font-heading text-[1.25rem] font-bold text-primary" data-oid="e225f076d9">Clear</p>
                 <p className="type-caption text-muted-foreground" data-oid="33d9dcb0f8">not bureaucratic</p>
               </div>
               <div className="flex items-center justify-between rounded-md bg-accent px-ds-lg py-ds-md" data-oid="089c7cbbf0">
-                <p className="font-heading text-[1.25rem] extrabold text-primary" data-oid="f885842364">Spirited</p>
+                <p className="font-heading text-[1.25rem] font-bold text-primary" data-oid="f885842364">Spirited</p>
                 <p className="type-caption text-muted-foreground" data-oid="0c7bff441d">not loud</p>
               </div>
               <div className="flex items-center justify-between rounded-md bg-accent px-ds-lg py-ds-md" data-oid="81fc735017">
-                <p className="font-heading text-[1.25rem] extrabold text-primary" data-oid="c9a0e9c429">Inclusive</p>
+                <p className="font-heading text-[1.25rem] font-bold text-primary" data-oid="c9a0e9c429">Inclusive</p>
                 <p className="type-caption text-muted-foreground" data-oid="37bfd6caae">not generic</p>
               </div>
               <div className="flex items-center justify-between rounded-md bg-accent px-ds-lg py-ds-md" data-oid="0f2224f9f1">
-                <p className="font-heading text-[1.25rem] extrabold text-primary" data-oid="83490c94d1">Honest</p>
+                <p className="font-heading text-[1.25rem] font-bold text-primary" data-oid="83490c94d1">Honest</p>
                 <p className="type-caption text-muted-foreground" data-oid="5ee17f6794">not defensive</p>
               </div>
             </div>

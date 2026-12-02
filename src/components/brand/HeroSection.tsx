@@ -36,7 +36,7 @@ export function HeroSection() {
             </a>
             <div className="flex flex-wrap gap-x-ds-xl gap-y-ds-sm" aria-label="Quick links" data-oid="7105c015c6">
               {[["Find the right logo", "#logo"], ["Copy brand colors", "#color"]].map(([label, href]) => (
-                <a key={href} href={href} className="inline-flex items-center gap-ds-xs font-heading text-[0.9375rem] extrabold uppercase tracking-[0.04em] text-primary-foreground hover:text-secondary">
+                <a key={href} href={href} className="inline-flex items-center gap-ds-xs font-heading text-[0.9375rem] font-bold uppercase tracking-[0.04em] text-primary-foreground hover:text-secondary">
                   {label}<ArrowRight className="h-4 w-4" />
                 </a>
               ))}
