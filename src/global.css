@@ -104,12 +104,12 @@
   --text-display: 5rem;
   --text-display--line-height: 0.95;
   --text-display--letter-spacing: -0.035em;
-  --font-display: var(--ds-font-futura);
+  --font-display: "futura-pt-bold", var(--ds-font-futura);
   --font-style-display: normal;
   --text-heading: 2rem;
   --text-heading--line-height: var(--text-display--line-height);
   --text-heading--letter-spacing: -0.035em;
-  --font-heading: var(--ds-font-futura);
+  --font-heading: "futura-pt-bold", var(--ds-font-futura);
   --font-style-heading: normal;
   --text-label: 0.8125rem;
   --text-label--line-height: 1.2;
@@ -120,10 +120,10 @@
   --font-sans: var(--font-body);
 
   --font-weight-body: 400;
-  --font-weight-caption: 600;
+  --font-weight-caption: 700;
   --font-weight-display: 700;
   --font-weight-heading: 700;
-  --font-weight-label: 600;
+  --font-weight-label: 700;
 
   --animate-accordion-down: accordion-down 0.2s ease-out;
   --animate-accordion-up: accordion-up 0.2s ease-out;
@@ -482,7 +482,7 @@
 @layer utilities {
   .type-display,
   .type-heading,
-  .font-bold:is(.font-display, .font-heading, .font-label) {
+  .font-bold:is(.font-display, .font-heading) {
     font-family: "futura-pt-bold", var(--ds-font-futura);
     line-height: var(--text-display--line-height);
   }
