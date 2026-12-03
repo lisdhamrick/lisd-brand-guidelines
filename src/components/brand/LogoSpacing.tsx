@@ -21,7 +21,7 @@ const DIAGRAMS: Diagram[] = [
     description: "X is the outside diameter of the Compass Rose’s ring. Keep X clear around the visual body: the lettering at the sides and the ring above and below. The points project into that space; don’t add another X beyond them.",
     alt: "Horizontal Leander ISD logo with protected space shown by diagonal hatching. X equals the ring’s outside diameter; the top and bottom spacing starts at the ring, not the projecting compass points.",
     width: 1600,
-    height: 700,
+    height: 560,
   },
   {
     id: "compass-rose-space",
@@ -29,7 +29,7 @@ const DIAGRAMS: Diagram[] = [
     title: "Same Rose. Same X.",
     description: "For the Rose alone, X is still the ring’s full outside diameter. Measure X outward from the ring on every side. No logotype reference is needed. Keep other text, graphics and page edges outside the protected area.",
     alt: "Standalone Compass Rose with X measured outward from the ring on all four sides. Dashed guides and hatched corners show the protected area; the points project beyond the ring while staying inside that area.",
-    width: 800,
+    width: 700,
     height: 700,
   },
   {
@@ -63,7 +63,7 @@ const DIAGRAMS: Diagram[] = [
     id: "rose-dark-background",
     file: "On Dark Background.svg",
     title: "On Dark Backgrounds",
-    description: "Use the dark-background single-color Unigold file. Its gold and open faces are intentionally different, letting the bacground shade the top point's right face.",
+    description: "Use the dark-background single-color Unigold file. Its gold and open faces are intentionally different, letting the background shade the top point's right face.",
     alt: "Approved single-color Unigold Compass Rose on a dark field, using the distinct dark-background artwork to preserve left-side illumination.",
     width: 800,
     height: 700,
@@ -80,7 +80,7 @@ export function LogoSpacing() {
       <p className="type-body mt-ds-md max-w-4xl text-muted-foreground">Give the logo breathing room, then align it by what your eye sees. The Compass Rose’s ring anchors its visual weight; the points extend beyond it.</p>
       <p className="type-caption mt-ds-sm text-muted-foreground">Recommended clear space · X = the ring’s outside diameter</p>
 
-      <div className="mt-ds-xl grid max-w-[100rem] grid-cols-1 items-start gap-x-ds-lg gap-y-ds-xl sm:grid-cols-2">
+      <div className="mt-ds-xl grid max-w-[100rem] grid-cols-1 items-start gap-x-ds-lg gap-y-ds-2xl sm:grid-cols-2">
         {DIAGRAMS.map(({ id, file, title, description, alt, width }, index) => {
           return (
             <figure key={id} id={id} className={`w-full scroll-mt-24 overflow-hidden rounded-lg border border-border bg-background ${width === 1600 ? "sm:col-span-2" : id === "compass-rose-space" ? "sm:col-span-2 sm:grid sm:grid-cols-2" : ""}`}>
