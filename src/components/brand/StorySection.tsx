@@ -4,8 +4,8 @@ export function StorySection() {
       <div className="grid grid-cols-1 gap-ds-2xl xl:grid-cols-12" data-oid="fe705d94ae">
         <div className="xl:col-span-4" data-oid="ccc49b843d">
           <p className="type-label uppercase text-primary" data-oid="705f861120">02 — Our Story</p>
-          <h2 className="type-display mt-ds-md text-[4rem] uppercase text-foreground" data-oid="2d95ead4b8">Why the Brand Matters</h2>
-          <div className="mt-ds-sm h-2 w-100% bg-secondary" data-oid="0b595b4a06" />
+          <h2 className="type-display mt-ds-md text-[4rem] uppercase text-foreground border-b-2 border-secondary" data-oid="2d95ead4b8">Why the Brand Matters</h2>
+          {/*}<div className="mt-ds-sm h-2 w-100% bg-secondary" data-oid="0b595b4a06" />{*/}
         </div>
         <div className="xl:col-span-7 xl:col-start-6 mt-ds-lg" data-oid="f4ec57ca93">
           <p className="type-italic text-[2rem] leading-none tracking-[-0.02em] text-primary" data-oid="a558ec511c">
@@ -13,6 +13,7 @@ export function StorySection() {
           </p>
           <p className="type-body mt-ds-lg text-muted-foreground" data-oid="bce5f0f82e">
             Our identity helps those communities recognize us as one district, clear in its purpose, consistent in its presence and focused on meaningful learning for every student.
+            <br />
             <br />
             Given that profoundly important function, it's crucial that we protect the brand and use it consistently. These standards are designed to help us do that, and in cases where the right solution isn't clear, the School & Community Relations team is responsible for all determinations and available to help find or create the right solution.
           </p>
