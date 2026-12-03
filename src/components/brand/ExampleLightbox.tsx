@@ -49,7 +49,7 @@ export function ExampleLightbox({ images, index, onChange, onClose }: {
         </div>
         <button type="button" autoFocus onClick={onClose} aria-label="Close image viewer" className={control}><X aria-hidden="true" className="h-5 w-5" /></button>
       </div>
-      {image.file ? <SvgDiagram key={image.file} file={image.file} alt={image.alt} fit className="h-full min-h-0" /> : <img src={image.src} alt={image.alt} className="block h-full min-h-0 w-full object-contain" />}
+      {image.file ? <SvgDiagram key={image.file} file={image.file} alt={image.alt} className="h-full min-h-0" /> : <img src={image.src} alt={image.alt} className="block h-full min-h-0 w-full object-contain" />}
       <p id={descriptionId} tabIndex={0} className="type-body min-h-0 overflow-y-auto text-white/85">{image.description}</p>
       <div className="flex justify-end gap-ds-sm border-t border-white/20 pt-ds-md">
           <button type="button" onClick={previous} aria-label="Previous example" className={control}><ChevronLeft aria-hidden="true" className="h-5 w-5" /></button>

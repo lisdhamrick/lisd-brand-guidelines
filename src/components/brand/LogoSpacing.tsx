@@ -29,8 +29,8 @@ const DIAGRAMS: Diagram[] = [
     title: "Same Spacing for the Compass Rose by Itself",
     description: "For the CompassRose alone, X is still the ring’s full outside diameter. Measure X outward from the ring on every side. No logotype reference is needed. Keep other text, graphics and page edges outside the protected area. Again, don't start that spacing from the points, but from the ring.",
     alt: "Standalone Compass Rose with X measured outward from the ring on all four sides. Dashed guides and hatched corners show the protected area; the points project beyond the ring while staying inside that area.",
-    width: 700,
-    height: 700,
+    width: 800,
+    height: 800,
   },
   {
     id: "optical-alignment",
@@ -81,11 +81,11 @@ export function LogoSpacing() {
       <p className="type-caption mt-ds-sm text-muted-foreground">Recommended clear space · X = the ring’s outside diameter</p>
 
       <div className="mt-ds-xl grid max-w-[100rem] grid-cols-1 items-start gap-x-ds-lg gap-y-ds-2xl sm:grid-cols-2">
-        {DIAGRAMS.map(({ id, file, title, description, alt, width }, index) => {
+        {DIAGRAMS.map(({ id, file, title, description, alt, width, height }, index) => {
           return (
             <figure key={id} id={id} className={`w-full scroll-mt-24 overflow-hidden rounded-lg border border-border bg-background ${width === 1600 ? "sm:col-span-2" : id === "compass-rose-space" ? "sm:col-span-2 sm:grid sm:grid-cols-2" : ""}`}>
               <button type="button" onClick={() => setActive(index)} aria-haspopup="dialog" aria-label={`Enlarge ${title} diagram`} className="flex w-full cursor-zoom-in items-center justify-center self-start bg-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-secondary">
-                <SvgDiagram file={file} alt={alt} />
+                <SvgDiagram file={file} alt={alt} aspectRatio={width / height} />
               </button>
               <figcaption className={`flex flex-col items-start border-t border-border p-ds-lg sm:p-ds-xl ${id === "compass-rose-space" ? "sm:border-l sm:border-t-0" : ""}`}>
                 <h4 className="font-heading text-2xl font-bold text-foreground sm:text-3xl">{title}</h4>
