@@ -5,19 +5,21 @@ export function StorySection() {
         <div className="xl:col-span-4" data-oid="ccc49b843d">
           <p className="type-label uppercase text-primary" data-oid="705f861120">02 — Our Story</p>
           <h2 className="type-display mt-ds-md text-[4rem] uppercase text-foreground" data-oid="2d95ead4b8">Why the Brand Matters</h2>
-          <div className="mt-ds-lg h-2 w-24 bg-secondary" data-oid="0b595b4a06" />
+          <div className="mt-ds-sm h-2 w-100% bg-secondary" data-oid="0b595b4a06" />
         </div>
-        <div className="xl:col-span-7 xl:col-start-6" data-oid="f4ec57ca93">
-          <p className="font-heading text-[2rem] font-bold tracking-[-0.02em] text-primary" data-oid="a558ec511c">
+        <div className="xl:col-span-7 xl:col-start-6 mt-ds-lg" data-oid="f4ec57ca93">
+          <p className="type-italic text-[2rem] leading-none tracking-[-0.02em] text-primary" data-oid="a558ec511c">
             Leander ISD serves many distinct communities, united by one shared commitment: knowing and appreciating each student.
           </p>
           <p className="type-body mt-ds-lg text-muted-foreground" data-oid="bce5f0f82e">
             Our identity helps those communities recognize us as one district, clear in its purpose, consistent in its presence and focused on meaningful learning for every student.
+            <br />
+            Given that profoundly important function, it's crucial that we protect the brand and use it consistently. These standards are designed to help us do that, and in cases where the right solution isn't clear, the School & Community Relations team is responsible for all determinations and available to help find or create the right solution.
           </p>
         </div>
       </div>
 
-      <div className="mt-ds-3xl grid grid-cols-1 border-t-4 border-foreground md:grid-cols-3" data-oid="bfd4e912ba">
+      <div className="mt-ds-3xl grid grid-cols-1 md:grid-cols-3" data-oid="bfd4e912ba">
         <div className="border-border py-ds-xl md:border-r md:pr-ds-xl" data-oid="a5beedf9b3">
           <p className="font-display text-[4.5rem] font-extrabold leading-none text-secondary" data-oid="4612c0589e">01</p>
           <h3 className="type-heading mt-ds-md text-foreground" data-oid="83aec6b742">For Every Student</h3>
