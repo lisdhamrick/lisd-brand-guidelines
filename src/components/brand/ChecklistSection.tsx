@@ -59,11 +59,11 @@ export function ChecklistSection() {
           <span><span className="type-label uppercase text-secondary">Assets</span><span className="type-body mt-ds-xs block">Download approved logos</span></span>
           <Download className="h-6 w-6" />
         </a>
-        <a href="mailto:design@leanderisd.org" target="_blank" rel="noreferrer" className="group flex items-center justify-between rounded-lg border border-primary-foreground/20 bg-primary-foreground/5 p-ds-lg hover:bg-primary-foreground/10">
+        <a href="mailto:design@leanderisd.org?subject=Questions%20About%20the%20Leander%20ISD%20Brand" target="_blank" rel="noreferrer" className="group flex items-center justify-between rounded-lg border border-primary-foreground/20 bg-primary-foreground/5 p-ds-lg hover:bg-primary-foreground/10">
           <span><span className="type-label uppercase text-secondary">Support</span><span className="type-body mt-ds-xs block">Contact School & Community Relations</span></span>
           <ArrowUpRight className="h-6 w-6" />
         </a>
-        <a href="mailto:design@leanderisd.org" target="_blank" rel="noreferrer" className="group flex items-center justify-between rounded-lg border border-primary-foreground/20 bg-primary-foreground/5 p-ds-lg hover:bg-primary-foreground/10">
+        <a href="mailto:design@leanderisd.org?subject=Help%20Me%20Protect%20Leander%20ISD%20Brand%20Integrity" target="_blank" rel="noreferrer" className="group flex items-center justify-between rounded-lg border border-primary-foreground/20 bg-primary-foreground/5 p-ds-lg hover:bg-primary-foreground/10">
           <span><span className="type-label uppercase text-secondary">Review</span><span className="type-body mt-ds-xs block">Request help or report an outdated asset</span></span>
           <ArrowUpRight className="h-6 w-6" />
         </a>
