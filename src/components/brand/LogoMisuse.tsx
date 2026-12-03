@@ -21,17 +21,17 @@ const EXAMPLES = [
 ] as const
 
 const AI_EXAMPLES = [
-  ["LISD-athletics-AI-generation.jpg", "Leander ISD Athletics header", "col-span-2 aspect-[4.4] sm:col-span-4"],
-  ["LISD-ignite-AI-generation.png", "Ignite graphic with a blue compass", "col-span-2 aspect-[2.2]"],
-  ["fine-arts-AI-generation.jpeg", "Fine Arts shirt with a decorative star", "aspect-square"],
-  ["retirement-AI-generation.jpeg", "Retirement graphic with an LISD badge", "aspect-square"],
+  ["LISD-ignite-AI-generation.png", "Ignite graphic with a blue compass", "", "object-center"],
+  ["LISD-athletics-AI-generation.jpg", "Leander ISD Athletics header", "col-span-2", "origin-top scale-125"],
+  ["fine-arts-AI-generation.jpeg", "Fine Arts shirt with a decorative star", "col-span-2", "object-top"],
+  ["retirement-AI-generation.jpeg", "Retirement graphic with an LISD badge", "", "object-[center_74%]"],
 ] as const
 
 const misuseImages = EXAMPLES.map(([id, title, description]) => ({
   src: assetPath(`examples/logo-misuse/${id}.svg`), title, description, alt: `Incorrect use: ${description}`,
 }))
-const aiImages = AI_EXAMPLES.map(([file, alt, tile]) => ({
-  src: assetPath(`examples/logo-misuse/${file}`), alt, tile,
+const aiImages = AI_EXAMPLES.map(([file, alt, tile, crop]) => ({
+  src: assetPath(`examples/logo-misuse/${file}`), alt, tile, crop,
 }))
 
 export function LogoMisuse() {
@@ -64,10 +64,10 @@ export function LogoMisuse() {
         <h4 className="type-heading text-foreground">Use the Current Artwork — Don’t Recreate It</h4>
         <p className="type-body mt-ds-sm max-w-4xl text-muted-foreground">Retire older Compass Rose files, even if they look familiar. Don’t substitute a similar star or compass, retype the wordmark in another font, or ask AI to redraw, embellish or “improve” the logo. Download the current approved files above.</p>
         <p id="ai-logo-examples" className="type-label mt-ds-lg uppercase text-muted-foreground">AI-generated examples to avoid</p>
-        <ul aria-labelledby="ai-logo-examples" className="mt-ds-sm grid max-w-xl grid-cols-2 gap-ds-sm sm:grid-cols-4">
-          {aiImages.map(({ src, alt, tile }) => (
+        <ul aria-labelledby="ai-logo-examples" className="mt-ds-sm grid aspect-[92/62] w-full max-w-[920px] grid-cols-3 grid-rows-2 gap-x-[1.74%] gap-y-[2.58%]">
+          {aiImages.map(({ src, alt, tile, crop }) => (
             <li key={src} className={`relative min-w-0 overflow-hidden rounded-lg border border-border ${tile}`}>
-              <img src={src} alt={alt} loading="lazy" className="absolute inset-0 block h-full w-full object-cover" />
+              <img src={src} alt={alt} loading="lazy" className={`absolute inset-0 block h-full w-full object-cover ${crop}`} />
               <span aria-hidden="true" className="absolute bottom-2 right-2 grid size-7 place-items-center rounded-full bg-destructive text-white shadow-sm">
                 <X className="size-4" />
               </span>
