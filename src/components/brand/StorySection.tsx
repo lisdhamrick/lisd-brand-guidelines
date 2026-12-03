@@ -7,7 +7,7 @@ export function StorySection() {
           <h2 className="type-display mt-ds-md pb-2 text-[4rem] uppercase text-foreground border-b-8 border-secondary" data-oid="2d95ead4b8">Why the Brand Matters</h2>
           {/*}<div className="mt-ds-sm h-2 w-100% bg-secondary" data-oid="0b595b4a06" />{*/}
         </div>
-        <div className="xl:col-span-7 xl:col-start-6 mt-ds-lg" data-oid="f4ec57ca93">
+        <div className="xl:col-span-5 xl:col-start-7 mt-ds-lg" data-oid="f4ec57ca93">
           <p className="type-italic text-[2rem] leading-none tracking-[-0.02em] text-primary" data-oid="a558ec511c">
             Leander ISD serves many distinct communities, united by one shared commitment: knowing and appreciating each student.
           </p>
