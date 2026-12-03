@@ -4,7 +4,7 @@ export function StorySection() {
       <div className="grid grid-cols-1 gap-ds-2xl xl:grid-cols-12" data-oid="fe705d94ae">
         <div className="xl:col-span-4" data-oid="ccc49b843d">
           <p className="type-label uppercase text-primary" data-oid="705f861120">02 — Our Story</p>
-          <h2 className="type-display mt-ds-md text-[4rem] uppercase text-foreground border-b-2 border-secondary" data-oid="2d95ead4b8">Why the Brand Matters</h2>
+          <h2 className="type-display mt-ds-md pb-2 text-[4rem] uppercase text-foreground border-b-8 border-secondary" data-oid="2d95ead4b8">Why the Brand Matters</h2>
           {/*}<div className="mt-ds-sm h-2 w-100% bg-secondary" data-oid="0b595b4a06" />{*/}
         </div>
         <div className="xl:col-span-7 xl:col-start-6 mt-ds-lg" data-oid="f4ec57ca93">
