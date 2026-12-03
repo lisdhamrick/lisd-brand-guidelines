@@ -30,10 +30,9 @@ const AI_EXAMPLES = [
 const misuseImages = EXAMPLES.map(([id, title, description]) => ({
   src: assetPath(`examples/logo-misuse/${id}.svg`), title, description, alt: `Incorrect use: ${description}`,
 }))
-const aiImages = AI_EXAMPLES.map(([file, description, tile]) => ({
-  src: assetPath(`examples/logo-misuse/${file}`), title: "AI-generated logo misuse", description, alt: description, tile,
+const aiImages = AI_EXAMPLES.map(([file, alt, tile]) => ({
+  src: assetPath(`examples/logo-misuse/${file}`), alt, tile,
 }))
-const images = [...misuseImages, ...aiImages]
 
 export function LogoMisuse() {
   const [active, setActive] = useState<number | null>(null)
@@ -65,20 +64,18 @@ export function LogoMisuse() {
         <h4 className="type-heading text-foreground">Use the Current Artwork — Don’t Recreate It</h4>
         <p className="type-body mt-ds-sm max-w-4xl text-muted-foreground">Retire older Compass Rose files, even if they look familiar. Don’t substitute a similar star or compass, retype the wordmark in another font, or ask AI to redraw, embellish or “improve” the logo. Download the current approved files above.</p>
         <p id="ai-logo-examples" className="type-label mt-ds-lg uppercase text-muted-foreground">AI-generated examples to avoid</p>
-        <ul aria-labelledby="ai-logo-examples" className="mt-ds-sm grid grid-cols-2 gap-ds-sm sm:grid-cols-4">
-          {aiImages.map(({ src, alt, tile }, index) => (
-            <li key={src} className={`relative min-w-0 rounded-lg border border-border bg-muted ${tile}`}>
-              <button type="button" onClick={() => setActive(misuseImages.length + index)} aria-haspopup="dialog" aria-label={`Enlarge AI-generated example to avoid: ${alt}`} className="absolute inset-0 block w-full cursor-zoom-in overflow-hidden rounded-[inherit] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-primary">
-                <img src={src} alt={alt} loading="lazy" className="block h-full w-full object-contain" />
-                <span aria-hidden="true" className="absolute bottom-2 right-2 grid size-7 place-items-center rounded-full bg-destructive text-white shadow-sm">
-                  <X className="size-4" />
-                </span>
-              </button>
+        <ul aria-labelledby="ai-logo-examples" className="mt-ds-sm grid max-w-xl grid-cols-2 gap-ds-sm sm:grid-cols-4">
+          {aiImages.map(({ src, alt, tile }) => (
+            <li key={src} className={`relative min-w-0 overflow-hidden rounded-lg border border-border ${tile}`}>
+              <img src={src} alt={alt} loading="lazy" className="absolute inset-0 block h-full w-full object-cover" />
+              <span aria-hidden="true" className="absolute bottom-2 right-2 grid size-7 place-items-center rounded-full bg-destructive text-white shadow-sm">
+                <X className="size-4" />
+              </span>
             </li>
           ))}
         </ul>
       </div>
-      {active !== null && <ExampleLightbox images={images} index={active} onChange={setActive} onClose={() => setActive(null)} />}
+      {active !== null && <ExampleLightbox images={misuseImages} index={active} onChange={setActive} onClose={() => setActive(null)} />}
     </div>
   )
 }
