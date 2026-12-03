@@ -22,17 +22,17 @@ export function StorySection() {
 
       <div className="mt-ds-3xl grid grid-cols-1 md:grid-cols-3" data-oid="bfd4e912ba">
         <div className="border-border py-ds-xl md:border-r md:pr-ds-xl" data-oid="a5beedf9b3">
-          <p className="font-display text-[4.5rem] font-extrabold leading-none text-secondary" data-oid="4612c0589e">01</p>
+          <p className="font-label text-[4.5rem] font-extrabold leading-none text-secondary" data-oid="4612c0589e">01</p>
           <h3 className="type-heading mt-ds-md text-foreground" data-oid="83aec6b742">For Every Student</h3>
           <p className="type-body mt-ds-sm text-muted-foreground" data-oid="a95c000863">Each student is at the heart of our decisions, communications and design.</p>
         </div>
         <div className="border-border py-ds-xl md:border-r md:px-ds-xl" data-oid="265ac55904">
-          <p className="font-display text-[4.5rem] font-extrabold leading-none text-secondary" data-oid="ffc488612a">02</p>
+          <p className="font-label text-[4.5rem] font-extrabold leading-none text-secondary" data-oid="ffc488612a">02</p>
           <h3 className="type-heading mt-ds-md text-foreground" data-oid="05d6e94a81">One District, Many Communities</h3>
           <p className="type-body mt-ds-sm text-muted-foreground" data-oid="90cfdf26cd">Every campus has its own character. The district identity connects them through a shared purpose.</p>
         </div>
         <div className="py-ds-xl md:pl-ds-xl" data-oid="49cba658b5">
-          <p className="font-display text-[4.5rem] font-extrabold leading-none text-secondary" data-oid="943139d159">03</p>
+          <p className="font-label text-[4.5rem] font-extrabold leading-none text-secondary" data-oid="943139d159">03</p>
           <h3 className="type-heading mt-ds-md text-foreground" data-oid="a9ce3a5010">Clear, Human and Useful</h3>
           <p className="type-body mt-ds-sm text-muted-foreground" data-oid="c21afffcd3">We respect people&apos;s time, make information easy to understand and help families know what comes next.</p>
         </div>

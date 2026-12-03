@@ -26,7 +26,7 @@ export function ChecklistSection() {
           <p className="type-body mt-ds-lg text-primary-foreground/80" data-oid="95ee6c862b">Run through these checks before anything goes to print, social media or the website. Completion is a quality check, not a substitute for Communications approval when one is required.</p>
           <div className="mt-ds-2xl" data-oid="2099fd82f2">
             <div className="flex items-end justify-between" data-oid="9412de3bfa">
-              <p className="font-display text-[6rem] font-extrabold leading-none text-secondary tabular-nums" data-oid="226ffae786" data-oid-text-editable="false" data-oid-text-source="expression:7e9aaa26d6b0|text">{pct}%</p>
+              <p className="font-label text-[6rem] font-extrabold leading-none text-secondary tabular-nums" data-oid="226ffae786" data-oid-text-editable="false" data-oid-text-source="expression:7e9aaa26d6b0|text">{pct}%</p>
               <p className="type-label uppercase" data-oid="4459d771f7" data-oid-text-editable="false" data-oid-text-source="expression:ee9f38e186ba|text|expression:84722b8f5f4c|text">{count} of {ITEMS.length} complete</p>
             </div>
             <div className="mt-ds-md h-3 overflow-hidden rounded-full bg-primary-foreground/15" data-oid="86b83f7f3a">
