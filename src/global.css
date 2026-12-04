@@ -104,12 +104,12 @@
   --font-style-caption: normal;
   --text-display: 5rem;
   --text-display--line-height: 0.85;
-  --text-display--letter-spacing: -0.035em;
+  --text-display--letter-spacing: -0.04em;
   --font-display: "futura-pt-bold", var(--ds-font-futura);
   --font-style-display: normal;
   --text-heading: 2rem;
   --text-heading--line-height: var(--text-display--line-height);
-  --text-heading--letter-spacing: -0.035em;
+  --text-heading--letter-spacing: -0.04em;
   --font-heading: "futura-pt-bold", var(--ds-font-futura);
   --font-style-heading: normal;
   --text-label: 0.8125rem;

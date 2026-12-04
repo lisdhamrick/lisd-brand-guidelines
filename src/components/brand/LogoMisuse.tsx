@@ -45,7 +45,7 @@ export function LogoMisuse() {
             <img src={src} alt={alt} width={800} height={440} loading="lazy" className="block h-auto w-full" />
           </button>
           <div className="border-t-4 border-destructive p-ds-lg">
-            <h4 className="font-heading text-xl font-bold text-foreground">{title}</h4>
+            <h4 className="type-heading text-xl font-bold text-foreground">{title}</h4>
             <p className="type-body mt-ds-sm text-foreground">{description}</p>
           </div>
         </li>

@@ -88,7 +88,7 @@ export function LogoSpacing() {
                 <SvgDiagram file={file} alt={alt} aspectRatio={width / height} />
               </button>
               <figcaption className={`flex flex-col items-start border-t border-border p-ds-lg sm:p-ds-xl ${id === "compass-rose-space" ? "sm:border-l sm:border-t-0" : ""}`}>
-                <h4 className="font-heading text-2xl font-bold text-foreground sm:text-3xl">{title}</h4>
+                <h4 className="type-heading text-2xl font-bold text-foreground sm:text-3xl">{title}</h4>
                 <p className="type-body mt-ds-sm max-w-4xl text-muted-foreground">{description}</p>
                 {id === "compass-rose-lighting" && (
                   <p className="type-body mt-ds-md max-w-4xl text-muted-foreground">In the single-color Unigold artwork, the background completes the light and dark faces. The light- and dark-background files are deliberately different: choose the approved export for your background to preserve the same lighting.</p>
