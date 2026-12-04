@@ -100,7 +100,7 @@ export function LogoSection() {
           <p className="type-label uppercase text-primary" data-oid="58d260e93a">04 — Logos</p>
           <h2 className="type-display mt-ds-md text-[clamp(2.25rem,5vw,4rem)] uppercase text-foreground" data-oid="0fa11d030d">District Logos</h2>
         </div>
-        <p className="type-body max-w-4xl text-muted-foreground" data-oid="3ce48cd788">
+        <p className="type-body max-w-4xl text-foreground" data-oid="3ce48cd788">
           Our primary logos pair the LEANDER ISD wordmark with the Compass Rose. Only use the approved files below. These marks are central to our brand; never redraw them or use AI to generate different versions of the Compass Rose or any brand letterforms.
         </p>
       </div>
@@ -113,7 +113,7 @@ export function LogoSection() {
           <LogoPreview configuration={layout} file={layout === "horizontal" ? LOGO_FILES[variant] : `mercury-attachments/lisd-stacked-${variant}.svg`} alt={`Leander ISD ${layout} lockup`} />
           <p
             data-bg={bg}
-            className="type-label absolute left-ds-lg top-ds-lg max-w-[calc(100%-3rem)] uppercase text-muted-foreground data-[bg=black]:text-background data-[bg=blue]:text-primary-foreground data-[bg=gold]:text-secondary-foreground" data-oid="4586902a03"
+            className="type-label absolute left-ds-lg top-ds-lg max-w-[calc(100%-3rem)] uppercase text-foreground data-[bg=black]:text-background data-[bg=blue]:text-primary-foreground data-[bg=gold]:text-secondary-foreground" data-oid="4586902a03"
           >
             {info.label}
           </p>
@@ -140,7 +140,7 @@ export function LogoSection() {
           </div>
 
           <div className="border-t border-border pt-ds-lg">
-            <p className="type-label mb-ds-sm uppercase text-muted-foreground">Logo orientation</p>
+            <p className="type-label mb-ds-sm uppercase text-foreground">Logo orientation</p>
           <div className="ds-tabs" data-oid="1b3da310b1">
             <div className="ds-tab-list" role="tablist" aria-label="Lockup layout" data-oid="9b80e81a15">
               <button type="button" role="tab" className="ds-tab uppercase" aria-selected={layout === "horizontal"} onClick={() => setLayout("horizontal")} data-oid="a890d62286">Horizontal</button>
@@ -149,7 +149,7 @@ export function LogoSection() {
           </div></div>
 
           <div className="border-t border-border pt-ds-lg">
-            <p className="type-label mb-ds-sm uppercase text-muted-foreground">Compass Rose artwork</p>
+            <p className="type-label mb-ds-sm uppercase text-foreground">Compass Rose artwork</p>
           <div className="ds-tabs" data-oid="53e1395670">
             <div className="ds-tab-list" role="tablist" aria-label="Compass rose version" data-oid="013251b873">
               <button type="button" role="tab" className="ds-tab uppercase disabled:opacity-40" aria-selected={rose === "two" && !oneColorOnly} disabled={oneColorOnly} onClick={() => setRose("two")} data-oid="7465e18488">Two-Color Rose</button>
@@ -160,13 +160,13 @@ export function LogoSection() {
           <div className="mt-auto grid items-end" data-oid="4096bb3fc6">
             {/* Reserve the tallest note at this width so switching backgrounds never shifts the page. */}
             {(Object.keys(PREVIEW) as Bg[]).map((background) => (
-              <p key={background} aria-hidden={bg !== background} className={`type-body col-start-1 row-start-1 text-muted-foreground ${bg === background ? "visible" : "invisible"}`}>{PREVIEW[background].note}</p>
+              <p key={background} aria-hidden={bg !== background} className={`type-body col-start-1 row-start-1 text-foreground ${bg === background ? "visible" : "invisible"}`}>{PREVIEW[background].note}</p>
             ))}
           </div>
           {/*<div className="mt-auto border-t border-border pt-ds-lg" data-oid="b733fcbadc">
             <h4 className="type-label uppercase text-foreground" data-oid="19a4e3731c">Clear Space</h4>
-            <p className="type-body mt-ds-xs text-muted-foreground" data-oid="c20516063b">Use the outside diameter of the Compass Rose’s ring as the recommended clear-space unit, X. Measure from the ring—not the projecting compass points.</p>
-            <p className="type-body mt-ds-xs text-muted-foreground">Recommended minimum width: 1.5″ in print, 180px on screen.</p>
+            <p className="type-body mt-ds-xs text-foreground" data-oid="c20516063b">Use the outside diameter of the Compass Rose’s ring as the recommended clear-space unit, X. Measure from the ring—not the projecting compass points.</p>
+            <p className="type-body mt-ds-xs text-foreground">Recommended minimum width: 1.5″ in print, 180px on screen.</p>
             <a href="#logo-spacing" className="mt-ds-sm inline-block font-label text-sm font-semibold text-primary underline underline-offset-4">See spacing &amp; alignment diagrams</a>
           </div>*/}
         </div>
@@ -175,7 +175,7 @@ export function LogoSection() {
       <div className="mt-ds-2xl" data-oid="fea4a0c648">
         <div className="flex flex-wrap items-end justify-between gap-ds-md" data-oid="9864b2dfb7">
           <h3 className="type-heading text-foreground" data-oid="cba5cb1e18">Horizontal District Logo</h3>
-          <p className="type-caption max-w-xl text-muted-foreground" data-oid="a740a14acf">The default and primary district logo. Choose the two-color Compass Rose for full-color print and screens; use one-color artwork for embroidery, screen printing and smaller applications.</p>
+          <p className="type-caption max-w-xl text-foreground" data-oid="a740a14acf">The default and primary district logo. Choose the two-color Compass Rose for full-color print and screens; use one-color artwork for embroidery, screen printing and smaller applications.</p>
         </div>
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="289648a2f8">
           {LIBRARY.map((item, index) => (
@@ -183,7 +183,7 @@ export function LogoSection() {
               <LogoPreview configuration="horizontal" file={LOGO_FILES[item.variant]} alt={`${item.name}, ${item.rose} Leander ISD horizontal logo`} className={item.tile} />
               <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="6fe7c59082" data-oid-shared="true" data-oid-instance-targetable="true">
                 <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="d49a42e036" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
-                <p className="type-caption flex-1 text-muted-foreground" data-oid="5af4d7d77a" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
+                <p className="type-caption flex-1 text-foreground" data-oid="5af4d7d77a" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
                 <DownloadButtons file={LOGO_FILES[item.variant]} label={`${item.name}, ${item.rose}`} />
               </div>
             </li>
@@ -195,9 +195,9 @@ export function LogoSection() {
         <div className="flex flex-wrap items-end justify-between gap-ds-md" data-oid="83b368fcba">
           <div data-oid="a46ddedb69">
             <h3 className="type-heading text-foreground" data-oid="ac8644d752">The Compass Rose</h3>
-            <p className="type-body mt-ds-xs max-w-4xl text-muted-foreground" data-oid="4d32c875c5">The Compass Rose is the prominent and most recognizable anchor of our district brand. It can stand alone on apparel or social media and may be used strategically where the district identity is already established. Its uppermost point always uses the same directional lighting: the left face is illuminated and the right face is shaded. Never invert, mirror or reconstruct the artwork.</p>
+            <p className="type-body mt-ds-xs max-w-4xl text-foreground" data-oid="4d32c875c5">The Compass Rose is the prominent and most recognizable anchor of our district brand. It can stand alone on apparel or social media and may be used strategically where the district identity is already established. Its uppermost point always uses the same directional lighting: the left face is illuminated and the right face is shaded. Never invert, mirror or reconstruct the artwork.</p>
           </div>
-          {/*}<p className="type-caption text-muted-foreground" data-oid="93bc3c6058">Minimum size: 0.375″ in print, 24px on screen.</p>{*/}
+          {/*}<p className="type-caption text-foreground" data-oid="93bc3c6058">Minimum size: 0.375″ in print, 24px on screen.</p>{*/}
         </div>
         <ul className="mt-ds-lg grid grid-cols-[repeat(auto-fit,minmax(min(100%,14rem),1fr))] gap-ds-lg" data-oid="0cd5bed7ea">
           {ROSES.map((item, index) => (
@@ -205,7 +205,7 @@ export function LogoSection() {
               <LogoPreview configuration="rose" file={item.file} alt={`Leander ISD Compass Rose, ${item.name}`} className={item.tile} />
               <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="3d1ef414ea" data-oid-shared="true" data-oid-instance-targetable="true">
                 <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="c3868eeb26" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
-                <p className="type-caption flex-1 text-muted-foreground" data-oid="e8945bbddf" data-oid-shared="true" data-oid-instance-targetable="true">{item.use}</p>
+                <p className="type-caption flex-1 text-foreground" data-oid="e8945bbddf" data-oid-shared="true" data-oid-instance-targetable="true">{item.use}</p>
                 <DownloadButtons file={item.file} label={`compass rose, ${item.name}`} />
               </div>
             </li>
@@ -216,7 +216,7 @@ export function LogoSection() {
       <div className="mt-ds-2xl" data-oid="8bf8162681">
         <div className="flex flex-wrap items-end justify-between gap-ds-md" data-oid="ee821448c0">
           <h3 className="type-heading text-foreground" data-oid="c02b21722b">Stacked Lockups</h3>
-          <p className="type-caption max-w-xl text-muted-foreground" data-oid="24410fc942">Use the stacked orientation for square and vertical spaces such as social avatars, signage, apparel and banners, where the horizontal logo would be forced to be too small.</p>
+          <p className="type-caption max-w-xl text-foreground" data-oid="24410fc942">Use the stacked orientation for square and vertical spaces such as social avatars, signage, apparel and banners, where the horizontal logo would be forced to be too small.</p>
         </div>
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="7faf031f23">
           {STACKED.map((item, index) => (
@@ -224,7 +224,7 @@ export function LogoSection() {
               <LogoPreview configuration="stacked" file={item.file} alt={`Leander ISD stacked lockup, ${item.name}, ${item.rose}`} className={item.tile} />
               <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="e775d9972f" data-oid-shared="true" data-oid-instance-targetable="true">
                 <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="a6bceba7fd" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
-                <p className="type-caption flex-1 text-muted-foreground" data-oid="e93519f577" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
+                <p className="type-caption flex-1 text-foreground" data-oid="e93519f577" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
                 <DownloadButtons file={item.file} label={`stacked ${item.name}, ${item.rose}`} />
               </div>
             </li>
@@ -235,16 +235,16 @@ export function LogoSection() {
       <div className="mt-ds-2xl" data-oid="b36c02a479">
         <div className="flex flex-wrap items-end justify-between gap-ds-md" data-oid="13ab3b7abc">
           <div data-oid="53da656b34">
-            <p className="type-label uppercase text-muted-foreground" data-oid="82726cff0e">Special Use Only</p>
+            <p className="type-label uppercase text-foreground" data-oid="82726cff0e">Special Use Only</p>
             <h3 className="type-heading mt-ds-xs text-foreground" data-oid="e94b0f4085">LISD Abbreviated Lockup</h3>
           </div>
-          <p className="type-caption max-w-xl text-muted-foreground" data-oid="f01724d0c5">A shorthand version of our identity. It is not a substitute for the full LEANDER ISD lockup.</p>
+          <p className="type-caption max-w-xl text-foreground" data-oid="f01724d0c5">A shorthand version of our identity. It is not a substitute for the full LEANDER ISD lockup.</p>
         </div>
-        <div className="mt-ds-lg flex items-start gap-ds-md rounded-lg bg-background p-ds-lg" data-oid="4659274b43">
+        <div className="mt-ds-lg flex items-start gap-ds-md rounded-lg border-l-4 border-l-secondary bg-background p-ds-lg" data-oid="4659274b43">
           <Info aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-foreground" data-oid="9fcb4d5019" />
           <div data-oid="c9a1adb653">
             <h4 className="type-label uppercase text-foreground" data-oid="d55546cef5">Use Sparingly</h4>
-            <p className="type-body mt-ds-xs max-w-4xl text-muted-foreground" data-oid="f1dfbf7c3b">Reserve the LISD lockup for internal materials, or for pieces where the full Leander ISD identity is already established nearby, such as a second page, a slide footer, or the back of a shirt that has the full logo on the front. Public-facing, first-impression, and official communications always use the full lockup.</p>
+            <p className="type-body mt-ds-xs max-w-4xl text-foreground" data-oid="f1dfbf7c3b">Reserve the LISD lockup for internal materials, or for pieces where the full Leander ISD identity is already established nearby, such as a second page, a slide footer, or the back of a shirt that has the full logo on the front. Public-facing, first-impression, and official communications always use the full lockup.</p>
           </div>
         </div>
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="139b8769e0">
@@ -253,7 +253,7 @@ export function LogoSection() {
               <LogoPreview configuration="abbreviated" file={item.file} alt={`LISD abbreviated lockup, ${item.name}, ${item.rose}`} className={item.tile} />
               <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="64c829f1db" data-oid-shared="true" data-oid-instance-targetable="true">
                 <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="e398880564" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
-                <p className="type-caption flex-1 text-muted-foreground" data-oid="ea69a50a1a" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
+                <p className="type-caption flex-1 text-foreground" data-oid="ea69a50a1a" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
                 <DownloadButtons file={item.file} label={`LISD abbreviated ${item.name}, ${item.rose}`} />
               </div>
             </li>
@@ -264,16 +264,16 @@ export function LogoSection() {
       <div className="mt-ds-2xl" data-oid="310c8b4c1e">
         <div className="flex flex-wrap items-end justify-between gap-ds-md" data-oid="0014dda7f8">
           <div data-oid="552ecbd147">
-            <p className="type-label uppercase text-muted-foreground" data-oid="fa53442053">Legacy · Limited Use</p>
+            <p className="type-label uppercase text-foreground" data-oid="fa53442053">Legacy · Limited Use</p>
             <h3 className="type-heading mt-ds-xs text-foreground" data-oid="6f3e5e643d">Horizontal Lockup with Tagline</h3>
           </div>
-          <p className="type-caption max-w-xl text-muted-foreground" data-oid="3d65b63e35">Includes our tagline, “Leading to a Bright Future.” Kept on file for existing materials and approved requests.</p>
+          <p className="type-caption max-w-xl text-foreground" data-oid="3d65b63e35">Includes our tagline, “Leading to a Bright Future.” Kept on file for existing materials and approved requests.</p>
         </div>
-        <div className="mt-ds-lg flex items-start gap-ds-md rounded-lg bg-background p-ds-lg" data-oid="e1acb1b1fe">
-          <Info aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-muted-foreground" data-oid="2c4eb42fe1" />
+        <div className="mt-ds-lg flex items-start gap-ds-md rounded-lg border-l-4 border-l-input bg-background p-ds-lg" data-oid="e1acb1b1fe">
+          <Info aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-foreground" data-oid="2c4eb42fe1" />
           <div data-oid="ca7de3bdd1">
             <h4 className="type-label uppercase text-foreground" data-oid="215ce4de86">De-Prioritized</h4>
-            <p className="type-body mt-ds-xs max-w-4xl text-muted-foreground" data-oid="466c308a6d">Going forward, default to the lockup without the tagline for all new work. The tagline version is still allowed, but only for updating materials that already use it, or when Communications specifically approves it. Don’t add the tagline to new designs on your own, and never set the tagline as separate text next to the logo.</p>
+            <p className="type-body mt-ds-xs max-w-4xl text-foreground" data-oid="466c308a6d">Going forward, default to the lockup without the tagline for all new work. The tagline version is still allowed, but only for updating materials that already use it, or when Communications specifically approves it. Don’t add the tagline to new designs on your own, and never set the tagline as separate text next to the logo.</p>
           </div>
         </div>
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-3" data-oid="501f2718c8">
@@ -282,7 +282,7 @@ export function LogoSection() {
               <LogoPreview configuration="tagline" file={item.file} alt={`Leander ISD horizontal lockup with tagline, ${item.name}, ${item.rose}`} className={item.tile} />
               <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="ea60b1b964" data-oid-shared="true" data-oid-instance-targetable="true">
                 <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="26f49c1551" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
-                <p className="type-caption flex-1 text-muted-foreground" data-oid="ce686a03ae" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
+                <p className="type-caption flex-1 text-foreground" data-oid="ce686a03ae" data-oid-shared="true" data-oid-instance-targetable="true">{item.rose}</p>
                 <DownloadButtons file={item.file} label={`tagline lockup, ${item.name}, ${item.rose}`} />
               </div>
             </li>

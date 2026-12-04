@@ -245,7 +245,7 @@
     border: 0;
     border-bottom: 2px solid transparent;
     background: transparent;
-    color: var(--muted-foreground);
+    color: var(--foreground);
     cursor: pointer;
     font-family: var(--font-label);
     font-size: var(--text-label);
@@ -261,7 +261,7 @@
   .ds-tab-panel {
     min-height: 1lh;
     margin: 0;
-    color: var(--muted-foreground);
+    color: var(--foreground);
     font-family: var(--font-body);
     font-size: var(--text-body);
     font-style: var(--font-style-body, normal);
@@ -297,7 +297,7 @@
     font-weight: var(--font-weight-body);
     line-height: var(--text-body--line-height);
   }
-  .ds-input::placeholder { color: var(--muted-foreground); }
+  .ds-input::placeholder { color: var(--foreground); }
   .ds-input:hover {
     border-color: color-mix(in srgb, var(--input) 65%, var(--foreground));
   }
@@ -360,7 +360,7 @@
     display: flex;
     align-items: center;
     gap: var(--ds-space-xs);
-    color: var(--muted-foreground);
+    color: var(--foreground);
     cursor: pointer;
     font-family: var(--font-body);
     font-size: var(--text-body);

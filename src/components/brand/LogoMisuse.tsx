@@ -57,12 +57,12 @@ export function LogoMisuse() {
     <div id="logo-misuse" className="mt-ds-2xl scroll-mt-24">
       <p className="type-label uppercase text-primary">Protect the Identity</p>
       <h3 className="type-display mt-ds-sm text-[clamp(2.5rem,5vw,4rem)] uppercase text-foreground">Treatments to Avoid</h3>
-      <p className="type-body mt-ds-md max-w-3xl text-muted-foreground">Small changes add up to a different identity. These are deliberately incorrect examples, made from our official artwork to show what to avoid.</p>
+      <p className="type-body mt-ds-md max-w-3xl text-foreground">Small changes add up to a different identity. These are deliberately incorrect examples, made from our official artwork to show what to avoid.</p>
       {renderExamples()}
       <div className="mt-ds-lg max-w-[calc(920px+2*var(--spacing-ds-lg))] rounded-lg bg-background p-ds-lg">
         <h4 className="type-heading text-foreground">Use the Current Artwork — Don’t Recreate It</h4>
-        <p className="type-body mt-ds-sm max-w-4xl text-muted-foreground">Retire older Compass Rose files, even if they look familiar. Don’t substitute a similar star or compass, retype the wordmark in another font, or ask AI to redraw, embellish or “improve” the logo. Download the current approved files above.</p>
-        <p id="ai-logo-examples" className="type-label mt-ds-lg uppercase text-muted-foreground">AI-generated examples to avoid</p>
+        <p className="type-body mt-ds-sm max-w-4xl text-foreground">Retire older Compass Rose files, even if they look familiar. Don’t substitute a similar star or compass, retype the wordmark in another font, or ask AI to redraw, embellish or “improve” the logo. Download the current approved files above.</p>
+        <p id="ai-logo-examples" className="type-label mt-ds-lg uppercase text-foreground">AI-generated examples to avoid</p>
         <ul aria-labelledby="ai-logo-examples" className="mt-ds-sm grid aspect-[92/62] w-full max-w-[920px] grid-cols-3 grid-rows-2 gap-x-[1.74%] gap-y-[2.58%]">
           {aiImages.map(({ src, alt, tile, crop }) => (
             <li key={src} className={`relative min-w-0 overflow-hidden rounded-lg ${tile}`}>

@@ -86,7 +86,7 @@ export function MobileNav() {
           <div className="w-28 min-w-0 shrink sm:w-36">
             <Wordmark className="h-auto! w-full!" />
           </div>
-          <span className="type-label shrink-0 whitespace-nowrap uppercase text-muted-foreground">Brand Guidelines</span>
+          <span className="type-label shrink-0 whitespace-nowrap uppercase text-foreground">Brand Guidelines</span>
         </a>
       </header>
 
@@ -135,9 +135,9 @@ export function MobileNav() {
                         aria-current={active === s.id ? "true" : undefined}
                         className="flex items-center gap-ds-md px-ds-sm py-ds-md font-heading text-[1.125rem] font-bold text-primary-foreground transition-colors hover:text-secondary aria-[current=true]:text-secondary" data-oid="823f2a4fdd" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="element:span|expression:b66d107c5223|expression:8a0cb4bd42f2"
                       >
-                        <span className="type-caption tabular-nums text-primary-foreground/60" data-oid="552da9a4ed" data-oid-shared="true" data-oid-instance-targetable="true">{s.number}</span>
+                        <span className="type-caption tabular-nums text-primary-foreground" data-oid="552da9a4ed" data-oid-shared="true" data-oid-instance-targetable="true">{s.number}</span>
                         {s.label}
-                        {index < currentIndex && <span className="type-caption ml-auto uppercase text-primary-foreground/50" data-oid="3eabce4bc6" data-oid-shared="true">Read</span>}
+                        {index < currentIndex && <span className="type-caption ml-auto uppercase text-primary-foreground" data-oid="3eabce4bc6" data-oid-shared="true">Read</span>}
                       </a>
                     </li>
                   ))}

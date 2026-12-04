@@ -77,8 +77,8 @@ export function LogoSpacing() {
     <div id="logo-spacing" className="mt-ds-2xl scroll-mt-24">
       <p className="type-label uppercase text-primary">Space, alignment & lighting</p>
       <h3 className="type-display mt-ds-sm text-[clamp(2.25rem,5vw,4rem)] uppercase text-foreground">Space to be recognized</h3>
-      <p className="type-body mt-ds-md max-w-4xl text-muted-foreground">Give the logo breathing room, then align it by what your eye sees. The Compass Rose’s ring anchors its visual weight; the points extend beyond it.</p>
-      <p className="type-caption mt-ds-sm text-muted-foreground">Recommended clear space · X = the ring’s outside diameter</p>
+      <p className="type-body mt-ds-md max-w-4xl text-foreground">Give the logo breathing room, then align it by what your eye sees. The Compass Rose’s ring anchors its visual weight; the points extend beyond it.</p>
+      <p className="type-caption mt-ds-sm text-foreground">Recommended clear space · X = the ring’s outside diameter</p>
 
       <div className="mt-ds-xl grid max-w-[100rem] grid-cols-1 items-start gap-x-ds-lg gap-y-ds-2xl sm:grid-cols-2">
         {DIAGRAMS.map(({ id, file, title, description, alt, width, height }, index) => {
@@ -89,9 +89,9 @@ export function LogoSpacing() {
               </button>
               <figcaption className={`flex flex-col items-start border-t border-border p-ds-lg sm:p-ds-xl ${id === "compass-rose-space" ? "sm:border-l sm:border-t-0" : ""}`}>
                 <h4 className="type-heading text-2xl font-bold text-foreground sm:text-3xl">{title}</h4>
-                <p className="type-body mt-ds-sm max-w-4xl text-muted-foreground">{description}</p>
+                <p className="type-body mt-ds-sm max-w-4xl text-foreground">{description}</p>
                 {id === "compass-rose-lighting" && (
-                  <p className="type-body mt-ds-md max-w-4xl text-muted-foreground">In the single-color Unigold artwork, the background completes the light and dark faces. The light- and dark-background files are deliberately different: choose the approved export for your background to preserve the same lighting.</p>
+                  <p className="type-body mt-ds-md max-w-4xl text-foreground">In the single-color Unigold artwork, the background completes the light and dark faces. The light- and dark-background files are deliberately different: choose the approved export for your background to preserve the same lighting.</p>
                 )}
               </figcaption>
             </figure>

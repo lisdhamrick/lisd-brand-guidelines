@@ -23,7 +23,7 @@ export function ChecklistSection() {
         <div className="xl:col-span-5" data-oid="fd3d799450">
           <p className="type-label uppercase text-secondary" data-oid="f8e36d5050">07 — Checklist &amp; Resources</p>
           <h2 className="type-display mt-ds-md text-[4rem] uppercase" data-oid="62c8d64c6d">Before you hit send</h2>
-          <p className="type-body mt-ds-lg text-primary-foreground/80" data-oid="95ee6c862b">Run through these checks before anything goes to print, social media or the website. Completion is a quality check, not a substitute for Communications approval when one is required.</p>
+          <p className="type-body mt-ds-lg text-primary-foreground" data-oid="95ee6c862b">Run through these checks before anything goes to print, social media or the website. Completion is a quality check, not a substitute for Communications approval when one is required.</p>
           <div className="mt-ds-2xl" data-oid="2099fd82f2">
             <div className="flex items-end justify-between" data-oid="9412de3bfa">
               <p className="font-label text-[6rem] font-extrabold leading-none text-secondary tabular-nums" data-oid="226ffae786" data-oid-text-editable="false" data-oid-text-source="expression:7e9aaa26d6b0|text">{pct}%</p>
@@ -32,7 +32,7 @@ export function ChecklistSection() {
             <div className="mt-ds-md h-3 overflow-hidden rounded-full bg-primary-foreground/15" data-oid="86b83f7f3a">
               <div className="h-full rounded-full bg-secondary transition-all duration-500" style={{ width: `${pct}%` }} data-oid="3b9e722cd5" data-oid-style-dynamic="width" />
             </div>
-            <p className="type-body mt-ds-md text-primary-foreground/80" data-oid="efbdfc63fb">
+            <p className="type-body mt-ds-md text-primary-foreground" data-oid="efbdfc63fb">
               {count === ITEMS.length ? "You’re on brand. Go publish it." : "Keep going — consistency is what makes us recognizable."}
             </p>
           </div>
@@ -71,8 +71,8 @@ export function ChecklistSection() {
 
       <footer className="mt-ds-3xl flex flex-wrap items-center justify-between gap-ds-lg border-t border-primary-foreground/20 pt-ds-xl" data-oid="ef74b9ee15">
         <Wordmark variant="white-gold2" className="h-12" />
-        <p className="type-body text-primary-foreground/80" data-oid="ed2cc8985b">Questions or asset requests? Contact <a href="mailto:design@leanderisd.org">Leander ISD School & Community Relations</a>.</p>
-        <p className="type-caption text-primary-foreground/60" data-oid="7e5ae594b3">Updated December 2026 · © Leander Independent School District</p>
+        <p className="type-body text-primary-foreground" data-oid="ed2cc8985b">Questions or asset requests? Contact <a href="mailto:design@leanderisd.org">Leander ISD School & Community Relations</a>.</p>
+        <p className="type-caption text-primary-foreground" data-oid="7e5ae594b3">Updated December 2026 · © Leander Independent School District</p>
       </footer>
     </section>
   )

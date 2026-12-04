@@ -16,7 +16,6 @@ export function TypographySection() {
 
   return (
     <section id="typography" className="relative overflow-hidden bg-foreground px-ds-md sm:px-ds-xl py-ds-3xl text-background xl:px-ds-3xl" data-oid="2e130460f6" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
-      <div className="pointer-events-none absolute -right-24 top-ds-xl select-none font-display text-[28rem] font-bold text-background/5" data-oid="6aa5c10a3e">Aa</div>
       <div className="relative" data-oid="d261227a0a">
         <p className="type-label uppercase text-secondary" data-oid="a9652e37e2">05 — Typography</p>
         <h2 className="type-display mt-ds-md text-[clamp(2.25rem,8vw,4rem)] lg:text-[4rem] uppercase" data-oid="46d91b560d">Bold Headings &amp; Clear Paragraphs</h2>
@@ -24,31 +23,33 @@ export function TypographySection() {
           Heavy geometric headlines give us a clear and confident voice. A warm serif font keeps longer reading friendly for families. In print, use Futura PT and Noto Serif; when those fonts are unavailable in Google Workspace or other digital tools, use the approved equivalents below.
         </p>
 
-        <div className="mt-ds-2xl grid grid-cols-1 gap-ds-lg xl:grid-cols-2" data-oid="91c623d38a">
-          <div className="rounded-lg bg-background/5 p-ds-md sm:p-ds-xl" data-oid="3cae886adf">
+        <div className="mt-ds-2xl grid grid-cols-1 gap-ds-lg xl:grid-cols-2 xl:gap-y-0" data-oid="91c623d38a">
+          <div className="rounded-lg bg-background/5 p-ds-md sm:p-ds-xl xl:row-span-6 xl:grid xl:grid-rows-subgrid" data-oid="3cae886adf">
             <p className="type-label uppercase text-secondary" data-oid="9d701e917c">Headlines</p>
-            <p className="mt-ds-md font-display text-[clamp(5rem,18vw,9rem)] lg:text-[9rem] font-bold tracking-[-0.04em]" data-oid="c37192f2bd">Aa</p>
+            <p className="mt-ds-md font-display text-[clamp(5rem,18vw,9rem)] lg:text-[9rem] font-bold leading-none! tracking-[-0.04em] xl:self-baseline" data-oid="c37192f2bd">Aa</p>
             <h3 className="type-heading mt-ds-md" data-oid="d43e1cd7ed">Futura PT Bold</h3>
-            <p className="type-caption mt-ds-xs text-background/60" data-oid="f426fa7d38">Google Workspace: Geologica ExtraBold</p>
-            <p className="mt-ds-lg font-display text-[1.5rem] font-bold tracking-[0.04em]" data-oid="e80ca4f947"><span className="block text-balance">ABCDE<wbr />FGHIJ<wbr />KLMNO<wbr />PQRST<wbr />UVWXYZ</span><span className="mt-ds-xs block">0123456789</span></p>
+            <p className="type-caption mt-ds-xs text-background" data-oid="f426fa7d38">Google Workspace: Geologica ExtraBold</p>
+            <p className="mt-ds-lg font-display text-[1.5rem] font-bold tracking-[0.04em] text-balance xl:self-baseline" data-oid="e80ca4f947">ABCDE<wbr />FGHIJ<wbr />KLMNO<wbr />PQRST<wbr />UVWXYZ</p>
+            <p className="mt-ds-xs font-display text-[1.5rem] font-bold tracking-[0.04em] xl:self-baseline">0123456789</p>
           </div>
-          <div className="rounded-lg bg-background/5 p-ds-md sm:p-ds-xl" data-oid="d80f4d5b83">
+          <div className="rounded-lg bg-background/5 p-ds-md sm:p-ds-xl xl:row-span-6 xl:grid xl:grid-rows-subgrid" data-oid="d80f4d5b83">
             <p className="type-label uppercase text-secondary" data-oid="5e81f5b22f">Body Copy</p>
-            <p className="mt-ds-md font-body text-[clamp(5rem,18vw,9rem)] lg:text-[9rem] leading-none" data-oid="e86e321df7">Aa</p>
+            <p className="mt-ds-md font-body text-[clamp(5rem,18vw,9rem)] lg:text-[9rem] leading-none xl:self-baseline" data-oid="e86e321df7">Aa</p>
             <h3 className="type-heading mt-ds-md" data-oid="b03b26699c">Noto Serif</h3>
-            <p className="type-caption mt-ds-xs text-background/60" data-oid="4d2daf102b">Google Workspace: Noto Serif Telugu</p>
-            <p className="mt-ds-lg font-body text-[1.5rem]" data-oid="c8588b8bb7"><span className="block text-balance">abcde<wbr />fghij<wbr />klmno<wbr />pqrst<wbr />uvwxyz</span><span className="mt-ds-xs block">0123456789</span></p>
+            <p className="type-caption mt-ds-xs text-background" data-oid="4d2daf102b">Google Workspace: Noto Serif Telugu</p>
+            <p className="mt-ds-lg font-body text-[1.5rem] text-balance xl:self-baseline" data-oid="c8588b8bb7">abcde<wbr />fghij<wbr />klmno<wbr />pqrst<wbr />uvwxyz</p>
+            <p className="mt-ds-xs font-body text-[1.5rem] xl:self-baseline">0123456789</p>
           </div>
         </div>
 
         <div className="mt-ds-lg grid grid-cols-1 gap-ds-md md:grid-cols-2">
           <div className="rounded-lg bg-background/5 p-ds-lg">
             <p className="type-label uppercase text-secondary">Canva</p>
-            <p className="type-body mt-ds-sm text-background/75">Use Futura ExtraBold for the closest match to Futura PT Bold. Noto Serif is available through the district Canva Brand Kit.</p>
+            <p className="type-body mt-ds-sm text-background">Use Futura ExtraBold for the closest match to Futura PT Bold. Noto Serif is available through the district Canva Brand Kit.</p>
           </div>
           <div className="rounded-lg bg-background/5 p-ds-lg">
             <p className="type-label uppercase text-secondary">Capitalization</p>
-            <p className="type-body mt-ds-sm text-background/75">All caps may be used for short editorial headlines. Keep body copy and longer subheads in sentence case.</p>
+            <p className="type-body mt-ds-sm text-background">All caps may be used for short editorial headlines. Keep body copy and longer subheads in sentence case.</p>
           </div>
         </div>
 
@@ -76,7 +77,7 @@ export function TypographySection() {
               {text || "Type a headline…"}
             </p>
           </div>
-          <p className="type-caption mt-ds-lg text-muted-foreground" data-oid="dbbfeb1143" data-oid-text-editable="false" data-oid-text-source="text|expression:cabca7caeae8|text|expression:1ec57a24652f">
+          <p className="type-caption mt-ds-lg text-foreground" data-oid="dbbfeb1143" data-oid-text-editable="false" data-oid-text-source="text|expression:cabca7caeae8|text|expression:1ec57a24652f">
             {STYLE_META[style].font}
           </p>
         </div>
@@ -86,28 +87,19 @@ export function TypographySection() {
           <div className="mt-ds-lg divide-y divide-background/15 border-y border-background/15" data-oid="1cc11745c9">
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="1df865a8d5">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="8575779e97">Display</p>
-              <p className="type-display md:col-span-7 max-lg:text-[clamp(2rem,7vw,5rem)] uppercase" data-oid="15a097c888">For Every Student. Always.</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="031cd51183">32–80px · 0.85 line height · −0.035em letter spacing</p>
+              <p className="type-display md:col-span-10 max-lg:text-[clamp(2rem,7vw,5rem)] uppercase" data-oid="15a097c888">For Every Student. Always.</p>
             </div>
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="3c95d87001">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="aa230b0a2c">Heading</p>
-              <p className="type-heading md:col-span-7" data-oid="4a36be36fb">Critical and Creative Thinkers</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="39726472d3">32px · 0.85 line height · −0.035em letter spacing</p>
+              <p className="type-heading md:col-span-10" data-oid="4a36be36fb">Critical and Creative Thinkers</p>
             </div>
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="8b48c1a5de">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="aa65271ae0">Body</p>
-              <p className="type-body md:col-span-7" data-oid="df73af8252">Skilled Communicators and Collaborators</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="418a31c7c9">18px · 1.4 line height · 0em letter spacing</p>
+              <p className="type-body md:col-span-10" data-oid="df73af8252">Skilled Communicators and Collaborators</p>
             </div>
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="c9097ab7a3">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="16e4237bc7">Label</p>
-              <p className="type-label md:col-span-7 uppercase" data-oid="3894a7fcb6">Athletics · Fine Arts · Academics</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="dee8bf0d99">13px · 1.2 line height · +0.05em letter spacing</p>
-            </div>
-            <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="2d6253b50c">
-              <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="660f00a511">Caption</p>
-              <p className="type-caption md:col-span-7" data-oid="5e4b0dbfeb">Photo: Students at a district STEM night.</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="a9a508d7b0">13px · 1.2 line height · +0.05em letter spacing</p>
+              <p className="type-label md:col-span-10 uppercase" data-oid="3894a7fcb6">Athletics · Fine Arts · Academics</p>
             </div>
           </div>
         </div>

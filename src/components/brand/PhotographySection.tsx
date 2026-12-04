@@ -8,7 +8,7 @@ export function PhotographySection() {
         <div className="xl:col-span-4" data-oid="6731fc0bd8">
           <p className="type-label uppercase text-primary" data-oid="9d4ac12a47">06 — Photography</p>
           <h2 className="type-display mt-ds-md text-[clamp(2.25rem,8vw,4rem)] lg:text-[4rem] uppercase text-foreground" data-oid="46c7c5b0d6">Real kids. Real moments.</h2>
-          <p className="type-body mt-ds-lg text-muted-foreground" data-oid="493fabd25f">
+          <p className="type-body mt-ds-lg text-foreground" data-oid="493fabd25f">
             Our photography captures the energy of learning in action. Get close, catch genuine expressions, and show students learning, creating, collaborating and taking ownership of their experience.
           </p>
           <ul className="mt-ds-xl flex flex-col gap-ds-md" data-oid="d443ce1d7a">

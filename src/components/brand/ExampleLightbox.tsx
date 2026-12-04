@@ -43,7 +43,7 @@ export function ExampleLightbox({ images, index, onChange, onClose }: {
       <div className="grid h-full min-h-0 grid-rows-[auto_minmax(0,1fr)_auto_auto]">
       <div className="flex items-start justify-between gap-ds-md px-ds-md py-ds-sm">
         <div className="min-w-0">
-          <p className="font-label text-xs uppercase tracking-widest text-white/70">{index + 1} / {images.length}</p>
+          <p className="font-label text-xs uppercase tracking-widest text-white">{index + 1} / {images.length}</p>
           <h3 id={titleId} className="mt-ds-xs font-heading text-xl font-bold sm:text-2xl">{image.title}</h3>
         </div>
         <button type="button" autoFocus onClick={onClose} aria-label="Close image viewer" className={control}><X aria-hidden="true" className="h-5 w-5" /></button>
@@ -51,7 +51,7 @@ export function ExampleLightbox({ images, index, onChange, onClose }: {
       <div key={image.src} tabIndex={0} aria-label="Example artwork" className="min-h-0 overflow-y-auto">
         {image.file ? <SvgDiagram file={image.file} alt={image.alt} className="min-h-px [&>svg]:h-auto!" /> : <img src={image.src} alt={image.alt} className="block h-auto w-full" />}
       </div>
-      <p id={descriptionId} tabIndex={0} className="type-body max-h-[20dvh] overflow-y-auto px-ds-md py-ds-sm text-white/85">{image.description}</p>
+      <p id={descriptionId} tabIndex={0} className="type-body max-h-[20dvh] overflow-y-auto px-ds-md py-ds-sm text-white">{image.description}</p>
       <div className="flex justify-end gap-ds-sm border-t border-white/20 px-ds-md py-ds-sm">
           <button type="button" onClick={previous} aria-label="Previous example" className={control}><ChevronLeft aria-hidden="true" className="h-5 w-5" /></button>
           <button type="button" onClick={next} aria-label="Next example" className={control}><ChevronRight aria-hidden="true" className="h-5 w-5" /></button>

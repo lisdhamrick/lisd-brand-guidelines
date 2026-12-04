@@ -27,7 +27,7 @@ export function Sidebar() {
         <a href="#intro" className="block" data-oid="afd362a13e">
           <Wordmark className="h-11" />
         </a>
-        <p className="type-label mt-ds-sm uppercase text-muted-foreground" data-oid="64b365b507">Brand Guidelines</p>
+        <p className="type-label mt-ds-sm uppercase text-foreground" data-oid="64b365b507">Brand Guidelines</p>
       </div>
       <nav className="flex-1 overflow-y-auto py-ds-md" aria-label="Guideline sections" data-oid="35d884d6fb">
         <ul className="flex flex-col gap-ds-xs" data-oid="ee3d03625f">
@@ -37,9 +37,9 @@ export function Sidebar() {
                 href={`#${s.id}`}
                 data-index={index}
                 aria-current={active === s.id ? "true" : undefined}
-                className="group flex items-center gap-ds-md border-r-5 border-transparent px-ds-md py-ds-sm font-heading text-[0.9375rem] font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-primary aria-[current=true]:border-secondary aria-[current=true]:bg-primary aria-[current=true]:text-primary-foreground" data-oid="13e437bed6" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="element:span|expression:b66d107c5223"
+                className="group flex items-center gap-ds-md border-r-5 border-transparent px-ds-md py-ds-sm font-heading text-[0.9375rem] font-semibold text-foreground transition-colors hover:bg-accent hover:text-primary aria-[current=true]:border-secondary aria-[current=true]:bg-primary aria-[current=true]:text-primary-foreground" data-oid="13e437bed6" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="element:span|expression:b66d107c5223"
               >
-                <span className="type-caption tabular-nums opacity-70" data-oid="17942fc7f0" data-oid-shared="true" data-oid-instance-targetable="true">{s.number}</span>
+                <span className="type-caption tabular-nums" data-oid="17942fc7f0" data-oid-shared="true" data-oid-instance-targetable="true">{s.number}</span>
                 {s.label}
               </a>
             </li>
@@ -47,7 +47,7 @@ export function Sidebar() {
         </ul>
       </nav>
       <div className="px-ds-lg py-ds-lg" data-oid="e11521e545">
-        <p className="type-caption text-muted-foreground" data-oid="3bb783e0de">Questions about brand use?</p>
+        <p className="type-caption text-foreground" data-oid="3bb783e0de">Questions about brand use?</p>
         <a href="mailto:design@leanderisd.org" target="_blank" rel="noreferrer" className="mt-ds-xs inline-flex items-center gap-ds-xs font-heading text-[0.9375rem] font-bold text-primary hover:underline" data-oid="7ec678700f">
           Contact Leander ISD Design
           <ArrowUpRight className="h-4 w-4" data-oid="794209becd" />

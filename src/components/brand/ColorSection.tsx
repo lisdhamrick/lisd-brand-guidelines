@@ -33,7 +33,7 @@ export function ColorSection() {
         <div data-oid="206c545e25">
           <p className="type-label uppercase text-primary" data-oid="b4e87f42b3">03 — Color</p>
           <h2 className="type-display mt-ds-md text-[clamp(2.25rem,5vw,4rem)] uppercase text-foreground" data-oid="d70281e95a">Blue Builds Trust. Unigold Brings Energy.</h2>
-          <p className="type-body mt-ds-md max-w-2xl text-muted-foreground" data-oid="d43510e623">
+          <p className="type-body mt-ds-md max-w-2xl text-foreground" data-oid="d43510e623">
             LISD Blue is our dominant color. LISD Unigold is a sharp accent — use it to point, highlight and celebrate, never as a background for long text. Click any swatch below to copy its value, or switch between HEX, RGB and CMYK values.
           </p>
         </div>
@@ -70,11 +70,11 @@ export function ColorSection() {
         <div className="grid grid-cols-3 gap-ds-md md:col-span-2" data-oid="1eb300c58b">
           <button type="button" onClick={() => copy("black")} className="flex flex-col justify-end rounded-lg bg-foreground p-ds-md text-left text-background transition-transform hover:-translate-y-1" data-oid="47761cca3b">
             <span className="font-label text-[0.9375rem] font-bold" data-oid="cb78838da0">Black</span>
-            <span className="type-caption break-all tabular-nums opacity-80" data-oid="a5de7817a4">{value("black")}</span>
+            <span className="type-caption break-all tabular-nums" data-oid="a5de7817a4">{value("black")}</span>
           </button>
           <button type="button" onClick={() => copy("white")} className="flex flex-col justify-end rounded-lg border border-border bg-background p-ds-md text-left text-foreground transition-transform hover:-translate-y-1" data-oid="c92e79154e">
             <span className="font-label text-[0.9375rem] font-bold" data-oid="7beb32889d">White</span>
-            <span className="type-caption break-all tabular-nums text-muted-foreground" data-oid="29ecd50f14">{value("white")}</span>
+            <span className="type-caption break-all tabular-nums text-foreground" data-oid="29ecd50f14">{value("white")}</span>
           </button>
           <button type="button" onClick={() => copy("gray")} className="flex flex-col justify-end rounded-lg bg-chart-4 p-ds-md text-left text-foreground transition-transform hover:-translate-y-1" data-oid="9d9bce7305">
             <span className="font-label text-[0.9375rem] font-bold" data-oid="9f2b538f66">Cool Gray</span>
@@ -85,12 +85,12 @@ export function ColorSection() {
 
       <div className="mt-ds-2xl rounded-lg bg-muted/40 p-ds-lg" data-oid="1d7a482148">
         <h3 className="type-heading text-foreground" data-oid="66d85aff15">Compass Rose Artwork Colors</h3>
-        <p className="type-body mt-ds-xs max-w-3xl text-muted-foreground">These two colors are embedded in approved two-color Compass Rose artwork. Do not use them as general-purpose palette colors or rebuild the artwork yourself.</p>
+        <p className="type-body mt-ds-xs max-w-3xl text-foreground">These two colors are embedded in approved two-color Compass Rose artwork. Do not use them as general-purpose palette colors or rebuild the artwork yourself.</p>
         <div className="mt-ds-md grid grid-cols-1 gap-ds-md sm:grid-cols-2">
           {(["deepGold", "brightYellow"] as const).map((key) => (
             <button key={key} type="button" onClick={() => copy(key)} className="group flex items-center justify-between rounded-lg bg-background p-ds-md text-left transition-transform hover:-translate-y-1">
-              <span className="flex items-center gap-ds-md"><span className={`h-12 w-12 rounded-md ${key === "deepGold" ? "bg-[#FCB01A]" : "bg-[#FFCB0C]"}`} /><span><span className="font-heading font-bold text-foreground">{COLORS[key].name}</span><span className="type-caption block text-muted-foreground">{value(key)}</span></span></span>
-              <Copy className="h-5 w-5 text-muted-foreground group-hover:text-primary" />
+              <span className="flex items-center gap-ds-md"><span className={`h-12 w-12 rounded-md ${key === "deepGold" ? "bg-[#FCB01A]" : "bg-[#FFCB0C]"}`} /><span><span className="font-heading font-bold text-foreground">{COLORS[key].name}</span><span className="type-caption block text-foreground">{value(key)}</span></span></span>
+              <Copy className="h-5 w-5 text-foreground group-hover:text-primary" />
             </button>
           ))}
         </div>
@@ -98,7 +98,7 @@ export function ColorSection() {
 
       <div className="mt-ds-2xl" data-oid="19616e99b5">
         <h3 className="type-heading text-foreground" data-oid="ed4b5d6f55">Accessible Pairings</h3>
-        <p className="type-body mt-ds-xs text-muted-foreground" data-oid="a9e1a56f7a">Use high-contrast combinations for legible communications. Unigold is an accent, not a body-text color.</p>
+        <p className="type-body mt-ds-xs text-foreground" data-oid="a9e1a56f7a">Use high-contrast combinations for legible communications. Unigold is an accent, not a body-text color.</p>
         <div className="mt-ds-lg grid grid-cols-1 gap-ds-md md:grid-cols-5" data-oid="1a984a242b">
           <div className="rounded-lg bg-primary p-ds-lg" data-oid="d27f1af49a">
             <p className="font-display text-[2rem] font-bold text-primary-foreground" data-oid="d79470b8c2">Aa</p>
