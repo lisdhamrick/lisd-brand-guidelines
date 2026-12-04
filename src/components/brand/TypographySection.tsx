@@ -20,7 +20,7 @@ export function TypographySection() {
       <div className="relative" data-oid="d261227a0a">
         <p className="type-label uppercase text-secondary" data-oid="a9652e37e2">05 — Typography</p>
         <h2 className="type-display mt-ds-md text-[clamp(2.25rem,8vw,4rem)] lg:text-[4rem] uppercase" data-oid="46d91b560d">Bold Headings &amp; Clear Paragraphs</h2>
-        <p className="type-body mt-ds-md max-w-2xl text-background/75" data-oid="c63e786ae9">
+        <p className="type-body mt-ds-md max-w-2xl text-background" data-oid="c63e786ae9">
           Heavy geometric headlines give us a clear and confident voice. A warm serif font keeps longer reading friendly for families. In print, use Futura PT and Noto Serif; when those fonts are unavailable in Google Workspace or other digital tools, use the approved equivalents below.
         </p>
 

@@ -22,8 +22,8 @@ export function Sidebar() {
   }, [])
 
   return (
-    <aside className="fixed inset-y-0 left-0 z-40 hidden w-72 flex-col border-r border-border bg-background lg:flex" data-oid="10ada8093c" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
-      <div className="border-b border-border px-ds-lg py-ds-lg" data-oid="78a81ebb9f">
+    <aside className="fixed inset-y-0 left-0 z-40 hidden w-72 flex-col shadow bg-background lg:flex" data-oid="10ada8093c" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
+      <div className="px-ds-lg py-ds-lg" data-oid="78a81ebb9f">
         <a href="#intro" className="block" data-oid="afd362a13e">
           <Wordmark className="h-11" />
         </a>
@@ -46,7 +46,7 @@ export function Sidebar() {
           ))}
         </ul>
       </nav>
-      <div className="border-t border-border px-ds-lg py-ds-lg" data-oid="e11521e545">
+      <div className="px-ds-lg py-ds-lg" data-oid="e11521e545">
         <p className="type-caption text-muted-foreground" data-oid="3bb783e0de">Questions about brand use?</p>
         <a href="mailto:design@leanderisd.org" target="_blank" rel="noreferrer" className="mt-ds-xs inline-flex items-center gap-ds-xs font-heading text-[0.9375rem] font-bold text-primary hover:underline" data-oid="7ec678700f">
           Contact Leander ISD Design

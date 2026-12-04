@@ -46,7 +46,7 @@ export function LogoMisuse() {
           </button>
           <div className="border-t-4 border-destructive p-ds-lg">
             <h4 className="font-heading text-xl font-bold text-foreground">{title}</h4>
-            <p className="type-caption mt-ds-sm text-muted-foreground">{description}</p>
+            <p className="type-body mt-ds-sm text-foreground">{description}</p>
           </div>
         </li>
       ))}
