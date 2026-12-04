@@ -97,6 +97,6 @@
         <path class="cls-2" d="M450.63,211h71l-13.24,13.24-57.76-13.24Z"/>
       </g>
     </g>
-    <path class="cls-8" d="M739,379l18,18M757,379l-18,18"/>
+    <g transform="translate(756 396)"><circle r="28" fill="hsl(0,68.2%,53.1%)"/><path d="M-8-8 8 8M8-8-8 8" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/></g>
   </g>
 </svg>

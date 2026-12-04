@@ -44,7 +44,7 @@ export function PhotographySection() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-6 md:grid-rows-[16rem_16rem_12rem] gap-ds-md xl:col-span-8" data-oid="31a2789e39">
-          <figure className="relative aspect-[4/3] md:aspect-auto md:col-span-4 md:row-span-2 overflow-hidden rounded-lg bg-accent" data-oid="31bb23a9a6">
+          <figure className="relative aspect-[4/3] md:aspect-auto md:col-span-4 md:row-span-3 overflow-hidden rounded-lg bg-accent" data-oid="31bb23a9a6">
             <img src={import.meta.env.BASE_URL + "mercury-attachments/52e3eb2d1f8d68f3b6152d322fef0b8c-First-Day_003__1_.jpg"}
 
             alt="Teacher leading an elementary class as students raise their hands"
@@ -77,10 +77,6 @@ export function PhotographySection() {
             
             <figcaption className="type-label absolute bottom-ds-md left-ds-md rounded-sm bg-primary px-ds-sm py-ds-xs uppercase text-primary-foreground" data-oid="fee4778950">Fine Arts</figcaption>
           </figure>
-          <div className="md:col-span-4 flex items-center gap-ds-lg rounded-lg bg-primary p-ds-md sm:p-ds-xl" data-oid="f94e681715">
-            <p className="font-display text-[clamp(2.25rem,8vw,4rem)] lg:text-[4rem] font-extrabold leading-none text-secondary" data-oid="26c6bf0cf6">“</p>
-            <p className="type-italic text-[2rem] type-light text-primary-foreground" data-oid="05d232ff33">If it doesn’t look like a Tuesday at one of our schools, it doesn’t belong in our brand.</p>
-          </div>
         </div>
       </div>
     </section>);

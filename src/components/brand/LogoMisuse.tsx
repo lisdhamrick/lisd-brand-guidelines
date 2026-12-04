@@ -45,7 +45,7 @@ export function LogoMisuse() {
             <img src={src} alt={alt} width={800} height={440} loading="lazy" className="block h-auto w-full" />
           </button>
           <div className="border-t-4 border-destructive p-ds-lg">
-            <h4 className="flex items-start gap-ds-sm font-heading text-xl font-bold text-foreground"><X aria-hidden="true" className="mt-1 h-5 w-5 shrink-0 text-destructive" />{title}</h4>
+            <h4 className="font-heading text-xl font-bold text-foreground">{title}</h4>
             <p className="type-caption mt-ds-sm text-muted-foreground">{description}</p>
           </div>
         </li>
@@ -56,9 +56,8 @@ export function LogoMisuse() {
   return (
     <div id="logo-misuse" className="mt-ds-2xl scroll-mt-24">
       <p className="type-label uppercase text-primary">Protect the Identity</p>
-      <h3 className="type-display mt-ds-sm text-[clamp(2.5rem,5vw,4rem)] uppercase text-foreground">Please Don’t</h3>
+      <h3 className="type-display mt-ds-sm text-[clamp(2.5rem,5vw,4rem)] uppercase text-foreground">Treatments to Avoid</h3>
       <p className="type-body mt-ds-md max-w-3xl text-muted-foreground">Small changes add up to a different identity. These are deliberately incorrect examples, made from our official artwork to show what to avoid.</p>
-      <p className="type-body mt-ds-sm text-muted-foreground">For the Compass Rose’s directional lighting and background-specific artwork, <a href="#compass-rose-lighting" className="font-semibold text-primary underline underline-offset-4">see the lighting model above</a>.</p>
       {renderExamples()}
       <div className="mt-ds-lg rounded-lg border border-border bg-background p-ds-lg">
         <h4 className="type-heading text-foreground">Use the Current Artwork — Don’t Recreate It</h4>

@@ -68,7 +68,7 @@
     <path class="cls-4" d="M592.63,211h-71l13.24-13.24,57.76,13.24Z"/>
     <path class="cls-4" d="M521.63,282v-71l13.24,13.24-13.24,57.76Z"/>
     <path class="cls-4" d="M450.63,211h71l-13.24,13.24-57.76-13.24Z"/>
-    <path class="cls-7" d="M739,379l18,18M757,379l-18,18"/>
+    <g transform="translate(756 396)"><circle r="28" fill="hsl(0,68.2%,53.1%)"/><path d="M-8-8 8 8M8-8-8 8" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/></g>
     <g class="cls-3">
       <path class="cls-5" d="M34.91,34v8h-2.08v-8h2.08Z"/>
       <path class="cls-5" d="M38.39,42v-8h2.08l3.83,4.89v-4.89h2.07v8h-2.07l-3.83-4.89v4.89h-2.08Z"/>

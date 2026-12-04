@@ -157,7 +157,7 @@ export function LogoSection() {
             </div>
           </div></div>
 
-          <div className="grid items-end" data-oid="4096bb3fc6">
+          <div className="mt-auto grid items-end" data-oid="4096bb3fc6">
             {/* Reserve the tallest note at this width so switching backgrounds never shifts the page. */}
             {(Object.keys(PREVIEW) as Bg[]).map((background) => (
               <p key={background} aria-hidden={bg !== background} className={`type-body col-start-1 row-start-1 text-muted-foreground ${bg === background ? "visible" : "invisible"}`}>{PREVIEW[background].note}</p>

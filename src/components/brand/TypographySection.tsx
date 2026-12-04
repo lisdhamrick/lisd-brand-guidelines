@@ -2,11 +2,11 @@ import { useState } from "react"
 
 type Style = "display" | "heading" | "body" | "label"
 
-const STYLE_META: Record<Style, { family: string; print: string; weight: string }> = {
-  display: { family: "font-display font-bold uppercase tracking-[-0.035em]", print: "Futura PT Bold", weight: "Futura PT Bold 700" },
-  heading: { family: "font-heading font-bold tracking-[-0.02em]", print: "Futura PT Bold", weight: "Futura PT Bold 700" },
-  body: { family: "font-body font-normal leading-[1.65]", print: "Noto Serif Regular", weight: "Noto Serif Regular 400" },
-  label: { family: "font-label font-semibold uppercase tracking-[0.08em] leading-[1.3]", print: "Futura PT Demi", weight: "Futura PT Demi 600" },
+const STYLE_META: Record<Style, { className: string; font: string }> = {
+  display: { className: "type-display uppercase", font: "Futura PT Bold" },
+  heading: { className: "type-heading", font: "Futura PT Bold" },
+  body: { className: "type-body", font: "Noto Serif Regular" },
+  label: { className: "type-label uppercase", font: "Futura PT Heavy" },
 }
 
 export function TypographySection() {
@@ -30,14 +30,14 @@ export function TypographySection() {
             <p className="mt-ds-md font-display text-[clamp(5rem,18vw,9rem)] lg:text-[9rem] font-bold tracking-[-0.04em]" data-oid="c37192f2bd">Aa</p>
             <h3 className="type-heading mt-ds-md" data-oid="d43e1cd7ed">Futura PT Bold</h3>
             <p className="type-caption mt-ds-xs text-background/60" data-oid="f426fa7d38">Google Workspace: Geologica ExtraBold</p>
-            <p className="mt-ds-lg break-all font-display text-[1.5rem] font-bold tracking-[0.04em]" data-oid="e80ca4f947">ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789</p>
+            <p className="mt-ds-lg font-display text-[1.5rem] font-bold tracking-[0.04em]" data-oid="e80ca4f947"><span className="block text-balance">ABCDE<wbr />FGHIJ<wbr />KLMNO<wbr />PQRST<wbr />UVWXYZ</span><span className="mt-ds-xs block">0123456789</span></p>
           </div>
           <div className="rounded-lg border border-background/15 p-ds-md sm:p-ds-xl" data-oid="d80f4d5b83">
             <p className="type-label uppercase text-secondary" data-oid="5e81f5b22f">Body Copy</p>
             <p className="mt-ds-md font-body text-[clamp(5rem,18vw,9rem)] lg:text-[9rem] leading-none" data-oid="e86e321df7">Aa</p>
             <h3 className="type-heading mt-ds-md" data-oid="b03b26699c">Noto Serif</h3>
             <p className="type-caption mt-ds-xs text-background/60" data-oid="4d2daf102b">Google Workspace: Noto Serif Telugu</p>
-            <p className="mt-ds-lg break-all font-body text-[1.5rem]" data-oid="c8588b8bb7">abcdefghijklmnopqrstuvwxyz 0123456789</p>
+            <p className="mt-ds-lg font-body text-[1.5rem]" data-oid="c8588b8bb7"><span className="block text-balance">abcde<wbr />fghij<wbr />klmno<wbr />pqrst<wbr />uvwxyz</span><span className="mt-ds-xs block">0123456789</span></p>
           </div>
         </div>
 
@@ -66,18 +66,18 @@ export function TypographySection() {
               <div className="ds-tab-list max-lg:flex-wrap" role="tablist" aria-label="Type style" data-oid="475d18dc1b">
                 <button type="button" role="tab" className="ds-tab uppercase" aria-selected={style === "display"} onClick={() => { setStyle("display"); setSize(72) }} data-oid="60e42e499f">Display</button>
                 <button type="button" role="tab" className="ds-tab uppercase" aria-selected={style === "heading"} onClick={() => { setStyle("heading"); setSize(32) }} data-oid="0dc78e48b7">Heading</button>
-                <button type="button" role="tab" className="ds-tab uppercase" aria-selected={style === "body"} onClick={() => { setStyle("body"); setSize(17) }} data-oid="9795d8d95c">Body</button>
+                <button type="button" role="tab" className="ds-tab uppercase" aria-selected={style === "body"} onClick={() => { setStyle("body"); setSize(18) }} data-oid="9795d8d95c">Body</button>
                 <button type="button" role="tab" className="ds-tab uppercase" aria-selected={style === "label"} onClick={() => { setStyle("label"); setSize(13) }} data-oid="806697ca23">Label</button>
               </div>
             </div>
           </div>
           <div className="mt-ds-xl min-h-[12rem] overflow-hidden border-t border-border pt-ds-xl" data-oid="1933e9a1fd">
-            <p className={`${STYLE_META[style].family} break-words max-lg:[overflow-wrap:anywhere] text-primary`} style={{ fontSize: `${size}px` }} data-oid="bdc2468b0b" data-oid-style-dynamic="fontSize" data-oid-classname-dynamic="true">
+            <p className={`${STYLE_META[style].className} break-words max-lg:[overflow-wrap:anywhere] text-primary`} style={{ fontSize: `${size}px` }} data-oid="bdc2468b0b" data-oid-style-dynamic="fontSize" data-oid-classname-dynamic="true">
               {text || "Type a headline…"}
             </p>
           </div>
           <p className="type-caption mt-ds-lg text-muted-foreground" data-oid="dbbfeb1143" data-oid-text-editable="false" data-oid-text-source="text|expression:cabca7caeae8|text|expression:1ec57a24652f">
-            Print: {STYLE_META[style].print} · Web: {STYLE_META[style].weight}
+            {STYLE_META[style].font}
           </p>
         </div>
 
@@ -87,27 +87,27 @@ export function TypographySection() {
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="1df865a8d5">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="8575779e97">Display</p>
               <p className="type-display md:col-span-7 max-lg:text-[clamp(2rem,7vw,5rem)] uppercase" data-oid="15a097c888">For Every Student. Always.</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="031cd51183">80px · 700 · 0.85</p>
+              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="031cd51183">32–80px · 0.85 line height · −0.035em letter spacing</p>
             </div>
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="3c95d87001">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="aa230b0a2c">Heading</p>
               <p className="type-heading md:col-span-7" data-oid="4a36be36fb">Critical and Creative Thinkers</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="39726472d3">32px · 700 · 0.85</p>
+              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="39726472d3">32px · 0.85 line height · −0.035em letter spacing</p>
             </div>
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="8b48c1a5de">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="aa65271ae0">Body</p>
               <p className="type-body md:col-span-7" data-oid="df73af8252">Skilled Communicators and Collaborators</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="418a31c7c9">17px · 400 · 1.65</p>
+              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="418a31c7c9">18px · 1.4 line height · 0em letter spacing</p>
             </div>
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="c9097ab7a3">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="16e4237bc7">Label</p>
               <p className="type-label md:col-span-7 uppercase" data-oid="3894a7fcb6">Athletics · Fine Arts · Academics</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="dee8bf0d99">13px · 600 · +8%</p>
+              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="dee8bf0d99">13px · 1.2 line height · +0.05em letter spacing</p>
             </div>
             <div className="grid grid-cols-1 gap-ds-xs md:grid-cols-12 md:items-baseline md:gap-ds-md py-ds-lg" data-oid="2d6253b50c">
               <p className="type-label md:col-span-2 uppercase text-secondary" data-oid="660f00a511">Caption</p>
               <p className="type-caption md:col-span-7" data-oid="5e4b0dbfeb">Photo: Students at a district STEM night.</p>
-              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="a9a508d7b0">12px · 400 · 1.45</p>
+              <p className="type-caption md:col-span-3 md:text-right text-background/60" data-oid="a9a508d7b0">13px · 1.2 line height · +0.05em letter spacing</p>
             </div>
           </div>
         </div>
