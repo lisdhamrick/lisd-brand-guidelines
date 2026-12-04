@@ -2,9 +2,9 @@ export function StorySection() {
   return (
     <section id="story" className="relative scroll-mt-0 border-b border-border bg-background px-ds-xl py-ds-3xl xl:px-ds-3xl" data-oid="53361f3264" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <div className="grid grid-cols-1 gap-ds-2xl xl:grid-cols-12" data-oid="fe705d94ae">
-        <div className="xl:col-span-4" data-oid="ccc49b843d">
+        <div className="xl:col-span-5" data-oid="ccc49b843d">
           <p className="type-label uppercase text-primary" data-oid="705f861120">02 — Our Story</p>
-          <h2 className="type-display mt-ds-md pb-2 text-[4rem] uppercase text-foreground border-b-8 border-secondary" data-oid="2d95ead4b8">Why the Brand Matters</h2>
+          <h2 className="type-display mt-ds-md text-[4rem] uppercase text-foreground" data-oid="2d95ead4b8">Why the Brand Matters</h2>
           {/*}<div className="mt-ds-sm h-2 w-100% bg-secondary" data-oid="0b595b4a06" />{*/}
         </div>
         <div className="xl:col-span-5 xl:col-start-7 mt-ds-lg" data-oid="f4ec57ca93">
@@ -20,7 +20,7 @@ export function StorySection() {
         </div>
       </div>
 
-      <div className="mt-ds-3xl grid grid-cols-1 md:grid-cols-3" data-oid="bfd4e912ba">
+      {/*}<div className="mt-ds-3xl grid grid-cols-1 md:grid-cols-3" data-oid="bfd4e912ba">
         <div className="border-border py-ds-xl md:border-r md:pr-ds-xl" data-oid="a5beedf9b3">
           <p className="font-label text-[4.5rem] font-extrabold leading-none text-secondary" data-oid="4612c0589e">01</p>
           <h3 className="type-heading mt-ds-md text-foreground" data-oid="83aec6b742">For Every Student</h3>
@@ -36,7 +36,7 @@ export function StorySection() {
           <h3 className="type-heading mt-ds-md text-foreground" data-oid="a9ce3a5010">Clear, Human and Useful</h3>
           <p className="type-body mt-ds-sm text-muted-foreground" data-oid="c21afffcd3">We respect people&apos;s time, make information easy to understand and help families know what comes next.</p>
         </div>
-      </div>
+      </div>{*/}
     </section>
   )
 }
