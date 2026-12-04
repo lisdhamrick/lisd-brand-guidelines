@@ -40,7 +40,7 @@ export function LogoMisuse() {
   const renderExamples = () => (
     <ul className="mt-ds-xl grid grid-cols-1 gap-ds-lg md:grid-cols-2 2xl:grid-cols-4">
       {misuseImages.map(({ src, title, description, alt }, index) => (
-        <li key={src} className="overflow-hidden rounded-lg border border-border bg-background">
+        <li key={src} className="overflow-hidden rounded-lg bg-background">
           <button type="button" onClick={() => setActive(index)} aria-haspopup="dialog" aria-label={`Enlarge incorrect example: ${title}`} className="group relative block w-full cursor-zoom-in focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-primary">
             <img src={src} alt={alt} width={800} height={440} loading="lazy" className="block h-auto w-full" />
           </button>
@@ -59,13 +59,13 @@ export function LogoMisuse() {
       <h3 className="type-display mt-ds-sm text-[clamp(2.5rem,5vw,4rem)] uppercase text-foreground">Treatments to Avoid</h3>
       <p className="type-body mt-ds-md max-w-3xl text-muted-foreground">Small changes add up to a different identity. These are deliberately incorrect examples, made from our official artwork to show what to avoid.</p>
       {renderExamples()}
-      <div className="mt-ds-lg rounded-lg border border-border bg-background p-ds-lg">
+      <div className="mt-ds-lg max-w-[calc(920px+2*var(--spacing-ds-lg))] rounded-lg bg-background p-ds-lg">
         <h4 className="type-heading text-foreground">Use the Current Artwork — Don’t Recreate It</h4>
         <p className="type-body mt-ds-sm max-w-4xl text-muted-foreground">Retire older Compass Rose files, even if they look familiar. Don’t substitute a similar star or compass, retype the wordmark in another font, or ask AI to redraw, embellish or “improve” the logo. Download the current approved files above.</p>
         <p id="ai-logo-examples" className="type-label mt-ds-lg uppercase text-muted-foreground">AI-generated examples to avoid</p>
         <ul aria-labelledby="ai-logo-examples" className="mt-ds-sm grid aspect-[92/62] w-full max-w-[920px] grid-cols-3 grid-rows-2 gap-x-[1.74%] gap-y-[2.58%]">
           {aiImages.map(({ src, alt, tile, crop }) => (
-            <li key={src} className={`relative min-w-0 overflow-hidden rounded-lg border border-border ${tile}`}>
+            <li key={src} className={`relative min-w-0 overflow-hidden rounded-lg ${tile}`}>
               <img src={src} alt={alt} loading="lazy" className={`absolute inset-0 block h-full w-full object-cover ${crop}`} />
               <span aria-hidden="true" className="absolute bottom-2 right-2 grid size-7 place-items-center rounded-full bg-destructive text-white shadow-sm">
                 <X className="size-4" />

@@ -44,7 +44,7 @@ export function ChecklistSection() {
                 type="button"
                 aria-pressed={done[index]}
                 onClick={() => setDone((d) => d.map((v, i) => (i === index ? !v : v)))}
-                className="group flex w-full items-center gap-ds-md rounded-lg border border-primary-foreground/20 bg-primary-foreground/5 p-ds-lg text-left transition-colors hover:bg-primary-foreground/10 aria-pressed:border-secondary aria-pressed:bg-secondary aria-pressed:text-secondary-foreground" data-oid="3a8e9dd2a6" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="expression:172a01df148e|element:span"
+                className="group flex w-full items-center gap-ds-md rounded-lg bg-primary-foreground/5 p-ds-lg text-left transition-colors hover:bg-primary-foreground/10 aria-pressed:border-secondary aria-pressed:bg-secondary aria-pressed:text-secondary-foreground" data-oid="3a8e9dd2a6" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="expression:172a01df148e|element:span"
               >
                 {done[index] ? <CheckCircle2 className="h-7 w-7 shrink-0" data-oid="4e0df9f439" data-oid-shared="true" /> : <Circle className="h-7 w-7 shrink-0 opacity-60" data-oid="8b6d79bfed" data-oid-shared="true" />}
                 <span className="type-body text-[1.125rem]" data-oid="bd32f273e3" data-oid-shared="true" data-oid-instance-targetable="true">{item}</span>
@@ -55,15 +55,15 @@ export function ChecklistSection() {
       </div>
 
       <div className="mt-ds-2xl grid grid-cols-1 gap-ds-md border-t border-primary-foreground/20 pt-ds-xl md:grid-cols-3">
-        <a href="#logo" className="group flex items-center justify-between rounded-lg border border-primary-foreground/20 bg-primary-foreground/5 p-ds-lg hover:bg-primary-foreground/10">
+        <a href="#logo" className="group flex items-center justify-between rounded-lg bg-primary-foreground/5 p-ds-lg hover:bg-primary-foreground/10">
           <span><span className="type-label uppercase text-secondary">Assets</span><span className="type-body mt-ds-xs block">Download approved logos</span></span>
           <Download className="h-6 w-6" />
         </a>
-        <a href="mailto:design@leanderisd.org?subject=Questions%20About%20the%20Leander%20ISD%20Brand" target="_blank" rel="noreferrer" className="group flex items-center justify-between rounded-lg border border-primary-foreground/20 bg-primary-foreground/5 p-ds-lg hover:bg-primary-foreground/10">
+        <a href="mailto:design@leanderisd.org?subject=Questions%20About%20the%20Leander%20ISD%20Brand" target="_blank" rel="noreferrer" className="group flex items-center justify-between rounded-lg bg-primary-foreground/5 p-ds-lg hover:bg-primary-foreground/10">
           <span><span className="type-label uppercase text-secondary">Support</span><span className="type-body mt-ds-xs block">Contact School & Community Relations</span></span>
           <ArrowUpRight className="h-6 w-6" />
         </a>
-        <a href="mailto:design@leanderisd.org?subject=Help%20Me%20Protect%20Leander%20ISD%20Brand%20Integrity" target="_blank" rel="noreferrer" className="group flex items-center justify-between rounded-lg border border-primary-foreground/20 bg-primary-foreground/5 p-ds-lg hover:bg-primary-foreground/10">
+        <a href="mailto:design@leanderisd.org?subject=Help%20Me%20Protect%20Leander%20ISD%20Brand%20Integrity" target="_blank" rel="noreferrer" className="group flex items-center justify-between rounded-lg bg-primary-foreground/5 p-ds-lg hover:bg-primary-foreground/10">
           <span><span className="type-label uppercase text-secondary">Review</span><span className="type-body mt-ds-xs block">Request help or report an outdated asset</span></span>
           <ArrowUpRight className="h-6 w-6" />
         </a>

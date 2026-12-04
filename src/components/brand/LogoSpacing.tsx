@@ -83,7 +83,7 @@ export function LogoSpacing() {
       <div className="mt-ds-xl grid max-w-[100rem] grid-cols-1 items-start gap-x-ds-lg gap-y-ds-2xl sm:grid-cols-2">
         {DIAGRAMS.map(({ id, file, title, description, alt, width, height }, index) => {
           return (
-            <figure key={id} id={id} className={`w-full scroll-mt-24 overflow-hidden rounded-lg border border-border bg-background ${width === 1600 ? "sm:col-span-2" : id === "compass-rose-space" ? "sm:col-span-2 sm:grid sm:grid-cols-2" : ""}`}>
+            <figure key={id} id={id} className={`w-full scroll-mt-24 overflow-hidden rounded-lg bg-background ${width === 1600 ? "sm:col-span-2" : id === "compass-rose-space" ? "sm:col-span-2 sm:grid sm:grid-cols-2" : ""}`}>
               <button type="button" onClick={() => setActive(index)} aria-haspopup="dialog" aria-label={`Enlarge ${title} diagram`} className="flex w-full cursor-zoom-in items-center justify-center self-start bg-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-secondary">
                 <SvgDiagram file={file} alt={alt} aspectRatio={width / height} />
               </button>

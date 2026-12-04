@@ -83,12 +83,12 @@ export function ColorSection() {
         </div>
       </div>
 
-      <div className="mt-ds-2xl rounded-lg border border-border bg-muted/40 p-ds-lg" data-oid="1d7a482148">
+      <div className="mt-ds-2xl rounded-lg bg-muted/40 p-ds-lg" data-oid="1d7a482148">
         <h3 className="type-heading text-foreground" data-oid="66d85aff15">Compass Rose Artwork Colors</h3>
         <p className="type-body mt-ds-xs max-w-3xl text-muted-foreground">These two colors are embedded in approved two-color Compass Rose artwork. Do not use them as general-purpose palette colors or rebuild the artwork yourself.</p>
         <div className="mt-ds-md grid grid-cols-1 gap-ds-md sm:grid-cols-2">
           {(["deepGold", "brightYellow"] as const).map((key) => (
-            <button key={key} type="button" onClick={() => copy(key)} className="group flex items-center justify-between rounded-lg border border-border bg-background p-ds-md text-left transition-transform hover:-translate-y-1">
+            <button key={key} type="button" onClick={() => copy(key)} className="group flex items-center justify-between rounded-lg bg-background p-ds-md text-left transition-transform hover:-translate-y-1">
               <span className="flex items-center gap-ds-md"><span className={`h-12 w-12 rounded-md ${key === "deepGold" ? "bg-[#FCB01A]" : "bg-[#FFCB0C]"}`} /><span><span className="font-heading font-bold text-foreground">{COLORS[key].name}</span><span className="type-caption block text-muted-foreground">{value(key)}</span></span></span>
               <Copy className="h-5 w-5 text-muted-foreground group-hover:text-primary" />
             </button>

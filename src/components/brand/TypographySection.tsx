@@ -25,14 +25,14 @@ export function TypographySection() {
         </p>
 
         <div className="mt-ds-2xl grid grid-cols-1 gap-ds-lg xl:grid-cols-2" data-oid="91c623d38a">
-          <div className="rounded-lg border border-background/15 p-ds-md sm:p-ds-xl" data-oid="3cae886adf">
+          <div className="rounded-lg bg-background/5 p-ds-md sm:p-ds-xl" data-oid="3cae886adf">
             <p className="type-label uppercase text-secondary" data-oid="9d701e917c">Headlines</p>
             <p className="mt-ds-md font-display text-[clamp(5rem,18vw,9rem)] lg:text-[9rem] font-bold tracking-[-0.04em]" data-oid="c37192f2bd">Aa</p>
             <h3 className="type-heading mt-ds-md" data-oid="d43e1cd7ed">Futura PT Bold</h3>
             <p className="type-caption mt-ds-xs text-background/60" data-oid="f426fa7d38">Google Workspace: Geologica ExtraBold</p>
             <p className="mt-ds-lg font-display text-[1.5rem] font-bold tracking-[0.04em]" data-oid="e80ca4f947"><span className="block text-balance">ABCDE<wbr />FGHIJ<wbr />KLMNO<wbr />PQRST<wbr />UVWXYZ</span><span className="mt-ds-xs block">0123456789</span></p>
           </div>
-          <div className="rounded-lg border border-background/15 p-ds-md sm:p-ds-xl" data-oid="d80f4d5b83">
+          <div className="rounded-lg bg-background/5 p-ds-md sm:p-ds-xl" data-oid="d80f4d5b83">
             <p className="type-label uppercase text-secondary" data-oid="5e81f5b22f">Body Copy</p>
             <p className="mt-ds-md font-body text-[clamp(5rem,18vw,9rem)] lg:text-[9rem] leading-none" data-oid="e86e321df7">Aa</p>
             <h3 className="type-heading mt-ds-md" data-oid="b03b26699c">Noto Serif</h3>
@@ -42,11 +42,11 @@ export function TypographySection() {
         </div>
 
         <div className="mt-ds-lg grid grid-cols-1 gap-ds-md md:grid-cols-2">
-          <div className="rounded-lg border border-background/15 p-ds-lg">
+          <div className="rounded-lg bg-background/5 p-ds-lg">
             <p className="type-label uppercase text-secondary">Canva</p>
             <p className="type-body mt-ds-sm text-background/75">Use Futura ExtraBold for the closest match to Futura PT Bold. Noto Serif is available through the district Canva Brand Kit.</p>
           </div>
-          <div className="rounded-lg border border-background/15 p-ds-lg">
+          <div className="rounded-lg bg-background/5 p-ds-lg">
             <p className="type-label uppercase text-secondary">Capitalization</p>
             <p className="type-body mt-ds-sm text-background/75">All caps may be used for short editorial headlines. Keep body copy and longer subheads in sentence case.</p>
           </div>

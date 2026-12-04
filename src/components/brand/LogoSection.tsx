@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { AlertTriangle, Download } from "lucide-react"
+import { Info, Download } from "lucide-react"
 import { assetPath } from "../../lib/assetPath"
 import { LOGO_FILES, type LogoVariant } from "./Wordmark"
 
@@ -108,7 +108,7 @@ export function LogoSection() {
       <div className="mt-ds-2xl grid grid-cols-1 gap-ds-lg xl:grid-cols-12" data-oid="2f0cf81aa2">
         <div
           data-bg={bg}
-          className="relative flex min-h-[26rem] flex-col items-center justify-center rounded-lg border border-border bg-background transition-colors duration-300 data-[bg=black]:bg-foreground data-[bg=blue]:bg-primary data-[bg=gold]:bg-secondary xl:col-span-8" data-oid="67d462b43c" data-oid-text-editable="false" data-oid-text-source="expression:06c3349982b5|element:p"
+          className="relative flex min-h-[26rem] flex-col items-center justify-center rounded-lg bg-background transition-colors duration-300 data-[bg=black]:bg-foreground data-[bg=blue]:bg-primary data-[bg=gold]:bg-secondary xl:col-span-8" data-oid="67d462b43c" data-oid-text-editable="false" data-oid-text-source="expression:06c3349982b5|element:p"
         >
           <LogoPreview configuration={layout} file={layout === "horizontal" ? LOGO_FILES[variant] : `mercury-attachments/lisd-stacked-${variant}.svg`} alt={`Leander ISD ${layout} lockup`} />
           <p
@@ -179,7 +179,7 @@ export function LogoSection() {
         </div>
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="289648a2f8">
           {LIBRARY.map((item, index) => (
-            <li key={item.variant} data-index={index} className="flex flex-col overflow-hidden rounded-lg border border-border bg-background" data-oid="5e6ed90dab" data-oid-shared="true" data-oid-instance-targetable="true">
+            <li key={item.variant} data-index={index} className="flex flex-col overflow-hidden rounded-lg bg-background" data-oid="5e6ed90dab" data-oid-shared="true" data-oid-instance-targetable="true">
               <LogoPreview configuration="horizontal" file={LOGO_FILES[item.variant]} alt={`${item.name}, ${item.rose} Leander ISD horizontal logo`} className={item.tile} />
               <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="6fe7c59082" data-oid-shared="true" data-oid-instance-targetable="true">
                 <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="d49a42e036" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
@@ -201,7 +201,7 @@ export function LogoSection() {
         </div>
         <ul className="mt-ds-lg grid grid-cols-[repeat(auto-fit,minmax(min(100%,14rem),1fr))] gap-ds-lg" data-oid="0cd5bed7ea">
           {ROSES.map((item, index) => (
-            <li key={item.file} data-index={index} className="flex flex-col overflow-hidden rounded-lg border border-border bg-background" data-oid="21fc7de784" data-oid-shared="true" data-oid-instance-targetable="true">
+            <li key={item.file} data-index={index} className="flex flex-col overflow-hidden rounded-lg bg-background" data-oid="21fc7de784" data-oid-shared="true" data-oid-instance-targetable="true">
               <LogoPreview configuration="rose" file={item.file} alt={`Leander ISD Compass Rose, ${item.name}`} className={item.tile} />
               <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="3d1ef414ea" data-oid-shared="true" data-oid-instance-targetable="true">
                 <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="c3868eeb26" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
@@ -220,7 +220,7 @@ export function LogoSection() {
         </div>
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="7faf031f23">
           {STACKED.map((item, index) => (
-            <li key={item.file} data-index={index} className="flex flex-col overflow-hidden rounded-lg border border-border bg-background" data-oid="de938b1c0f" data-oid-shared="true" data-oid-instance-targetable="true">
+            <li key={item.file} data-index={index} className="flex flex-col overflow-hidden rounded-lg bg-background" data-oid="de938b1c0f" data-oid-shared="true" data-oid-instance-targetable="true">
               <LogoPreview configuration="stacked" file={item.file} alt={`Leander ISD stacked lockup, ${item.name}, ${item.rose}`} className={item.tile} />
               <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="e775d9972f" data-oid-shared="true" data-oid-instance-targetable="true">
                 <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="a6bceba7fd" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
@@ -240,8 +240,8 @@ export function LogoSection() {
           </div>
           <p className="type-caption max-w-xl text-muted-foreground" data-oid="f01724d0c5">A shorthand version of our identity. It is not a substitute for the full LEANDER ISD lockup.</p>
         </div>
-        <div className="mt-ds-lg flex items-start gap-ds-md rounded-lg border border-border border-l-4 border-l-secondary bg-background p-ds-lg" data-oid="4659274b43">
-          <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-foreground" data-oid="9fcb4d5019" />
+        <div className="mt-ds-lg flex items-start gap-ds-md rounded-lg bg-background p-ds-lg" data-oid="4659274b43">
+          <Info aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-foreground" data-oid="9fcb4d5019" />
           <div data-oid="c9a1adb653">
             <h4 className="type-label uppercase text-foreground" data-oid="d55546cef5">Use Sparingly</h4>
             <p className="type-body mt-ds-xs max-w-4xl text-muted-foreground" data-oid="f1dfbf7c3b">Reserve the LISD lockup for internal materials, or for pieces where the full Leander ISD identity is already established nearby, such as a second page, a slide footer, or the back of a shirt that has the full logo on the front. Public-facing, first-impression, and official communications always use the full lockup.</p>
@@ -249,7 +249,7 @@ export function LogoSection() {
         </div>
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-4" data-oid="139b8769e0">
           {SHORT.map((item, index) => (
-            <li key={item.file} data-index={index} className="flex flex-col overflow-hidden rounded-lg border border-border bg-background" data-oid="1392234461" data-oid-shared="true" data-oid-instance-targetable="true">
+            <li key={item.file} data-index={index} className="flex flex-col overflow-hidden rounded-lg bg-background" data-oid="1392234461" data-oid-shared="true" data-oid-instance-targetable="true">
               <LogoPreview configuration="abbreviated" file={item.file} alt={`LISD abbreviated lockup, ${item.name}, ${item.rose}`} className={item.tile} />
               <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="64c829f1db" data-oid-shared="true" data-oid-instance-targetable="true">
                 <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="e398880564" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
@@ -269,8 +269,8 @@ export function LogoSection() {
           </div>
           <p className="type-caption max-w-xl text-muted-foreground" data-oid="3d65b63e35">Includes our tagline, “Leading to a Bright Future.” Kept on file for existing materials and approved requests.</p>
         </div>
-        <div className="mt-ds-lg flex items-start gap-ds-md rounded-lg border border-border border-l-4 border-l-input bg-background p-ds-lg" data-oid="e1acb1b1fe">
-          <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-muted-foreground" data-oid="2c4eb42fe1" />
+        <div className="mt-ds-lg flex items-start gap-ds-md rounded-lg bg-background p-ds-lg" data-oid="e1acb1b1fe">
+          <Info aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-muted-foreground" data-oid="2c4eb42fe1" />
           <div data-oid="ca7de3bdd1">
             <h4 className="type-label uppercase text-foreground" data-oid="215ce4de86">De-Prioritized</h4>
             <p className="type-body mt-ds-xs max-w-4xl text-muted-foreground" data-oid="466c308a6d">Going forward, default to the lockup without the tagline for all new work. The tagline version is still allowed, but only for updating materials that already use it, or when Communications specifically approves it. Don’t add the tagline to new designs on your own, and never set the tagline as separate text next to the logo.</p>
@@ -278,7 +278,7 @@ export function LogoSection() {
         </div>
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-3" data-oid="501f2718c8">
           {TAGLINE.map((item, index) => (
-            <li key={item.file} data-index={index} className="flex flex-col overflow-hidden rounded-lg border border-border bg-background" data-oid="e5c9447832" data-oid-shared="true" data-oid-instance-targetable="true">
+            <li key={item.file} data-index={index} className="flex flex-col overflow-hidden rounded-lg bg-background" data-oid="e5c9447832" data-oid-shared="true" data-oid-instance-targetable="true">
               <LogoPreview configuration="tagline" file={item.file} alt={`Leander ISD horizontal lockup with tagline, ${item.name}, ${item.rose}`} className={item.tile} />
               <div className="flex flex-1 flex-col gap-ds-sm border-t border-border p-ds-md" data-oid="ea60b1b964" data-oid-shared="true" data-oid-instance-targetable="true">
                 <p className="font-heading text-[1rem] font-bold text-foreground" data-oid="26f49c1551" data-oid-shared="true" data-oid-instance-targetable="true">{item.name}</p>
