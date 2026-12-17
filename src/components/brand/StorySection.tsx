@@ -1,13 +1,23 @@
+import { assetPath } from "../../lib/assetPath"
+
 export function StorySection() {
   return (
     <section id="story" className="relative scroll-mt-0 border-b border-border bg-background px-ds-md py-ds-3xl sm:px-ds-xl xl:px-ds-3xl" data-oid="53361f3264" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
-      <div className="grid items-start gap-ds-lg xl:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] xl:gap-ds-2xl" data-oid="fe705d94ae">
-        <div className="max-w-md" data-oid="ccc49b843d">
+      <div className="grid items-start gap-y-ds-xl xl:grid-cols-2 xl:grid-rows-[auto_1fr] xl:gap-x-ds-2xl" data-oid="fe705d94ae">
+        <div className="min-w-0 xl:col-start-1 xl:row-start-1" data-oid="ccc49b843d">
           <p className="type-label uppercase text-primary" data-oid="705f861120">02 — Our Story</p>
           <h2 className="type-display mt-ds-md text-[clamp(2.5rem,6vw,4rem)] uppercase text-foreground" data-oid="2d95ead4b8">Why the Brand Matters</h2>
           {/*}<div className="mt-ds-sm h-2 w-100% bg-secondary" data-oid="0b595b4a06" />{*/}
         </div>
-        <div className="min-w-0 max-w-[58ch] font-body text-body" data-oid="f4ec57ca93">
+        <img
+          src={assetPath("mercury-attachments/Begin Site on Mac.jpeg")}
+          alt="The Leander ISD Begin website displayed on a MacBook"
+          width={2336}
+          height={1752}
+          loading="lazy"
+          className="h-auto w-full rounded-lg xl:col-start-2 xl:row-span-2 xl:row-start-1 xl:self-center"
+        />
+        <div className="min-w-0 max-w-[58ch] font-body text-body xl:col-start-1 xl:row-start-2" data-oid="f4ec57ca93">
           <p className="type-italic text-[2rem] leading-none tracking-[-0.02em] text-primary" data-oid="a558ec511c">
             Leander ISD serves many distinct communities, united by one shared commitment: knowing and appreciating each student.
           </p>
