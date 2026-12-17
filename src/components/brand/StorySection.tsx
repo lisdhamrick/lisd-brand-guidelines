@@ -17,7 +17,7 @@ export function StorySection() {
           loading="lazy"
           className="h-auto w-full rounded-lg xl:col-start-2 xl:row-span-2 xl:row-start-1 xl:self-center"
         />
-        <div className="min-w-0 max-w-[58ch] font-body text-body xl:col-start-1 xl:row-start-2" data-oid="f4ec57ca93">
+        <div className="min-w-0 max-w-[72ch] font-body text-body xl:col-start-1 xl:row-start-2" data-oid="f4ec57ca93">
           <p className="type-italic text-[2rem] leading-none tracking-[-0.02em] text-primary" data-oid="a558ec511c">
             Leander ISD serves many distinct communities, united by one shared commitment: knowing and appreciating each student.
           </p>

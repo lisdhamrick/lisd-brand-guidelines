@@ -37,25 +37,32 @@ export function ExampleLightbox({ images, index, onChange, onClose }: {
 
   return (
     <dialog ref={dialog} aria-labelledby={titleId} aria-describedby={descriptionId}
-      className="fixed inset-0 m-auto h-dvh max-h-none w-full max-w-none overflow-hidden bg-black p-0 text-white backdrop:bg-black/85"
+      className="fixed inset-0 m-auto h-[calc(100dvh-1.5rem)] max-h-none w-[calc(100%-1.5rem)] max-w-none overflow-hidden rounded-lg bg-black p-3 text-white shadow-2xl backdrop:bg-black/85 sm:h-[calc(100dvh-3rem)] sm:w-[calc(100%-3rem)] sm:p-5"
       onCancel={(event) => { event.preventDefault(); onClose() }}
+      onClick={(event) => {
+        if (event.target !== event.currentTarget) return
+        const bounds = event.currentTarget.getBoundingClientRect()
+        if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) onClose()
+      }}
       onKeyDown={(event) => { if (event.key === "ArrowLeft") { event.preventDefault(); previous() } if (event.key === "ArrowRight") { event.preventDefault(); next() } }}>
-      <div className="grid h-full min-h-0 grid-rows-[auto_minmax(0,1fr)_auto_auto]">
-      <div className="flex items-start justify-between gap-ds-md px-ds-md py-ds-sm">
-        <div className="min-w-0">
-          <p className="font-label text-xs uppercase tracking-widest text-white">{index + 1} / {images.length}</p>
-          <h3 id={titleId} className="mt-ds-xs font-heading text-xl font-bold sm:text-2xl">{image.title}</h3>
+      <div className="grid h-full min-h-0 grid-rows-[auto_minmax(0,1fr)_auto] gap-3 sm:gap-4">
+        <div className="flex items-start justify-between gap-3">
+          <div className="min-w-0">
+            <p className="font-label text-xs uppercase tracking-widest">{index + 1} / {images.length}</p>
+            <h3 id={titleId} className="mt-ds-xs font-heading text-xl font-bold sm:text-2xl">{image.title}</h3>
+          </div>
+          <button type="button" autoFocus onClick={onClose} aria-label="Close image viewer" className={control}><X aria-hidden="true" className="h-5 w-5" /></button>
         </div>
-        <button type="button" autoFocus onClick={onClose} aria-label="Close image viewer" className={control}><X aria-hidden="true" className="h-5 w-5" /></button>
-      </div>
-      <div key={image.src} tabIndex={0} aria-label="Example artwork" className="min-h-0 overflow-y-auto">
-        {image.file ? <SvgDiagram file={image.file} alt={image.alt} className="min-h-px [&>svg]:h-auto!" /> : <img src={image.src} alt={image.alt} className="block h-auto w-full" />}
-      </div>
-      <p id={descriptionId} tabIndex={0} className="type-body max-h-[20dvh] overflow-y-auto px-ds-md py-ds-sm text-white">{image.description}</p>
-      <div className="flex justify-end gap-ds-sm border-t border-white/20 px-ds-md py-ds-sm">
-          <button type="button" onClick={previous} aria-label="Previous example" className={control}><ChevronLeft aria-hidden="true" className="h-5 w-5" /></button>
-          <button type="button" onClick={next} aria-label="Next example" className={control}><ChevronRight aria-hidden="true" className="h-5 w-5" /></button>
-      </div>
+        <div key={image.src} className="min-h-0 min-w-0">
+          {image.file ? <SvgDiagram file={image.file} alt={image.alt} className="h-full" /> : <img src={image.src} alt={image.alt} className="block h-full w-full object-contain" />}
+        </div>
+        <div className="grid grid-cols-1 items-end gap-3 border-t border-white/20 pt-3 sm:grid-cols-[minmax(0,1fr)_auto] sm:gap-5">
+          <p id={descriptionId} className="font-body text-sm leading-snug sm:text-base">{image.description}</p>
+          <div className="flex justify-end gap-ds-sm">
+            <button type="button" onClick={previous} aria-label="Previous example" className={control}><ChevronLeft aria-hidden="true" className="h-5 w-5" /></button>
+            <button type="button" onClick={next} aria-label="Next example" className={control}><ChevronRight aria-hidden="true" className="h-5 w-5" /></button>
+          </div>
+        </div>
       </div>
     </dialog>
   )
