@@ -22,8 +22,8 @@ export function ChecklistSection() {
       <div className="grid grid-cols-1 gap-ds-2xl xl:grid-cols-12" data-oid="70c145f669">
         <div className="xl:col-span-5" data-oid="fd3d799450">
           <p className="type-label uppercase text-secondary" data-oid="f8e36d5050">07 — Checklist &amp; Resources</p>
-          <h2 className="type-display mt-ds-md text-[4rem] uppercase" data-oid="62c8d64c6d">Before you hit send</h2>
-          <p className="type-body mt-ds-lg text-primary-foreground" data-oid="95ee6c862b">Run through these checks before anything goes to print, social media or the website. Completion is a quality check, not a substitute for Communications approval when one is required.</p>
+          <h2 className="type-display mt-ds-md text-[4rem] uppercase" data-oid="62c8d64c6d">Before You Share</h2>
+          <p className="type-body mt-ds-lg text-primary-foreground" data-oid="95ee6c862b">Run through these checks before anything goes to print, social media or the website. Completion is a quality check, not a substitute for SCR approval when one is required.</p>
           <div className="mt-ds-2xl" data-oid="2099fd82f2">
             <div className="flex items-end justify-between" data-oid="9412de3bfa">
               <p className="font-label text-[6rem] font-extrabold leading-none text-secondary tabular-nums" data-oid="226ffae786" data-oid-text-editable="false" data-oid-text-source="expression:7e9aaa26d6b0|text">{pct}%</p>

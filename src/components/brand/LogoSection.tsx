@@ -273,7 +273,7 @@ export function LogoSection() {
           <Info aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-foreground" data-oid="2c4eb42fe1" />
           <div data-oid="ca7de3bdd1">
             <h4 className="type-label uppercase text-foreground" data-oid="215ce4de86">De-Prioritized</h4>
-            <p className="type-body mt-ds-xs max-w-4xl text-foreground" data-oid="466c308a6d">Going forward, default to the lockup without the tagline for all new work. The tagline version is still allowed, but only for updating materials that already use it, or when Communications specifically approves it. Don’t add the tagline to new designs on your own, and never set the tagline as separate text next to the logo.</p>
+            <p className="type-body mt-ds-xs max-w-4xl text-foreground" data-oid="466c308a6d">Going forward, default to the lockup without the tagline for all new work. The tagline version is still allowed, but only for updating materials that already use it, or when SCR specifically approves it. Don’t add the tagline to new designs on your own, and never set the tagline as separate text next to the logo.</p>
           </div>
         </div>
         <ul className="mt-ds-lg grid grid-cols-1 gap-ds-lg md:grid-cols-2 xl:grid-cols-3" data-oid="501f2718c8">
